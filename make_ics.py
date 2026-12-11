@@ -3,7 +3,7 @@
 
 Felder je Session:
   id, title, start, end (lokale Zeit Europe/Berlin, "YYYY-MM-DDTHH:MM"),
-  location, tv, note, status ("geplant" | "gespielt" | "abgesagt"), details (Paarungen/Ergebnisse, Zeilen mit \n)
+  location, tv, note, status ("geplant" | "gespielt" | "abgesagt"), matches [{p1,p2,score}], details (Zusatztext)
 """
 import json, datetime as dt, pathlib
 
@@ -39,22 +39,51 @@ now = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
 lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//SaschaGrimm//PDC Darts//DE", "CALSCALE:GREGORIAN",
          "METHOD:PUBLISH", "X-WR-CALNAME:PDC Darts", "X-WR-TIMEZONE:Europe/Berlin",
          "REFRESH-INTERVAL;VALUE=DURATION:PT1H", "X-PUBLISHED-TTL:PT1H"] + VTZ
-for s in sorted(sessions, key=lambda x: x["start"]):
-    title = s["title"]
-    if s.get("status") == "gespielt" and not title.startswith("✅"):
-        title = "✅ " + title
-    if s.get("status") == "abgesagt":
-        title = "❌ " + title
-    desc = ""
+SEP = "─────────────────"
+
+def render(s):
+    start = dt.datetime.fromisoformat(s["start"])
+    played = s.get("status") == "gespielt"
+    out = []
+    ms = s.get("matches") or []
+    if ms:
+        if played:
+            out.append("✅ ERGEBNISSE")
+        else:
+            out.append(f"🎯 SPIELPLAN · ab {start:%H:%M} Uhr")
+        for i, m in enumerate(ms, 1):
+            line = f"{i}. {m['p1']} – {m['p2']}"
+            if m.get("score"):
+                line = f"{i}. {m['p1']}  {m['score']}  {m['p2']}"
+            out.append(line)
     if s.get("details"):
-        desc += s["details"].strip() + "\n\n"
-    desc += "TV/Stream (DE): " + s["tv"]
+        if out:
+            out.append("")
+        out.append(s["details"].strip())
+    if out:
+        out += ["", SEP, ""]
+    tv = s["tv"] if isinstance(s["tv"], list) else [x.strip() for x in s["tv"].split("·")]
+    out.append("📺 TV & STREAM")
+    out += [f"• {x}" for x in tv]
+    out += ["", f"📍 {s['location']}"]
     if s.get("note"):
-        desc += "\n" + s["note"]
+        out += ["", f"ℹ️ {s['note']}"]
+    return "\n".join(out)
+
+def icon(s):
+    if s.get("status") == "gespielt":
+        return "✅"
+    if s.get("status") == "abgesagt":
+        return "❌"
+    return "🏆" if "FINAL" in s["title"].upper().replace("FINALE ·", "FINAL") and ("FINALE" in s["title"] or "Finals Night" in s["title"] or "FINALS" in s["title"]) else "🎯"
+
+for s in sorted(sessions, key=lambda x: x["start"]):
+    title = s["title"].lstrip("✅❌🎯🏆 ")
+    title = f"{icon(s)} {title}"
     lines += ["BEGIN:VEVENT", f"UID:{s['id']}@pdc-darts-saschagrimm", f"DTSTAMP:{now}",
               f"DTSTART;TZID=Europe/Berlin:{ts(s['start'])}", f"DTEND;TZID=Europe/Berlin:{ts(s['end'])}",
               "TRANSP:OPAQUE", f"SUMMARY:{esc(title)}", f"LOCATION:{esc(s['location'])}",
-              f"DESCRIPTION:{esc(desc)}", "END:VEVENT"]
+              f"DESCRIPTION:{esc(render(s))}", "END:VEVENT"]
 lines.append("END:VCALENDAR")
 (HERE / "pdc-darts.ics").write_text("\r\n".join(fold(l) for l in lines) + "\r\n", encoding="utf-8", newline="")
 print(f"{len(sessions)} Sessions -> pdc-darts.ics")

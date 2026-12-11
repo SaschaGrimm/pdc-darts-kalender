@@ -26,2667 +26,2920 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:1c09ffc76437@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20261211T200000
 DTEND;TZID=Europe/Berlin:20261212T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 Darts-WM: 1. Runde (Abend) – SPORT1/DAZN
+SUMMARY:🎯 Darts-WM · 1. Runde (Abend) · SPORT1/DAZN
 LOCATION:Alexandra Palace\, London
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV\, Vorberichte ca. 30 Min. vorhe
- r) · DAZN · Pluto TV (DAZN-Darts-Kanal\, gratis) · Joyn (Stream)\nZeite
- n = deutsche Zeit\, Spielplan laut PDC/Wettfreunde\, Stand 11.12.2026.
+DESCRIPTION:🎯 SPIELPLAN · ab 20:00 Uhr\n1. Joe Cullen – Tommy Morris\
+ n2. Max Hopp – Greg Ritchie\n3. Luke Littler – Christian Kist\n4. Jeff
+ rey de Graaf – David Fidler\n\n─────────────
+ ────\n\n📺 TV & STREAM\n• SPORT1 (Free-TV\, Vorberichte ca. 30
+  Min. vorher)\n• DAZN\n• Pluto TV (DAZN-Darts-Kanal\, gratis)\n• Joy
+ n (Stream)\n\n📍 Alexandra Palace\, London\n\nℹ️ Spielplan laut PDC\
+ , Stand 11.12.2026.
 END:VEVENT
 BEGIN:VEVENT
 UID:d263dc3d08b4@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20261212T133000
 DTEND;TZID=Europe/Berlin:20261212T173000
 TRANSP:OPAQUE
-SUMMARY:🎯 Darts-WM: 1. Runde (Nachmittag) – SPORT1/DAZN
+SUMMARY:🎯 Darts-WM · 1. Runde (Nachmittag) · SPORT1/DAZN
 LOCATION:Alexandra Palace\, London
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV\, Vorberichte ca. 30 Min. vorhe
- r) · DAZN · Pluto TV (DAZN-Darts-Kanal\, gratis) · Joyn (Stream)\nZeite
- n = deutsche Zeit\, Spielplan laut PDC/Wettfreunde\, Stand 11.12.2026.
+DESCRIPTION:🎯 SPIELPLAN · ab 13:30 Uhr\n1. Scott Williams – Jeffrey d
+ e Zwaan\n2. Cameron Menzies – Jack Drayton\n3. Callan Rydz – Kaya Bays
+ al\n4. Wessel Nijman – Jurjen van den Herik\n\n────────
+ ─────────\n\n📺 TV & STREAM\n• SPORT1 (Free-TV\, Vor
+ berichte ca. 30 Min. vorher)\n• DAZN\n• Pluto TV (DAZN-Darts-Kanal\, g
+ ratis)\n• Joyn (Stream)\n\n📍 Alexandra Palace\, London\n\nℹ️ Spie
+ lplan laut PDC\, Stand 11.12.2026.
 END:VEVENT
 BEGIN:VEVENT
 UID:0a59868f0b80@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20261212T200000
 DTEND;TZID=Europe/Berlin:20261213T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 Darts-WM: 1. Runde (Abend) – SPORT1/DAZN
+SUMMARY:🎯 Darts-WM · 1. Runde (Abend) · SPORT1/DAZN
 LOCATION:Alexandra Palace\, London
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV\, Vorberichte ca. 30 Min. vorhe
- r) · DAZN · Pluto TV (DAZN-Darts-Kanal\, gratis) · Joyn (Stream)\nZeite
- n = deutsche Zeit\, Spielplan laut PDC/Wettfreunde\, Stand 11.12.2026.
+DESCRIPTION:🎯 SPIELPLAN · ab 20:00 Uhr\n1. Maik Kuivenhoven – Adam Se
+ vada\n2. Niels Zonneveld – Gary Mawson\n3. James Wade – Beau Greaves\n
+ 4. Gabriel Clemens – Mal Cuming\n\n────────────
+ ─────\n\n📺 TV & STREAM\n• SPORT1 (Free-TV\, Vorberichte ca.
+  30 Min. vorher)\n• DAZN\n• Pluto TV (DAZN-Darts-Kanal\, gratis)\n• 
+ Joyn (Stream)\n\n📍 Alexandra Palace\, London\n\nℹ️ Spielplan laut P
+ DC\, Stand 11.12.2026.
 END:VEVENT
 BEGIN:VEVENT
 UID:9779324d0ade@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20261213T133000
 DTEND;TZID=Europe/Berlin:20261213T173000
 TRANSP:OPAQUE
-SUMMARY:🎯 Darts-WM: 1. Runde (Nachmittag) – SPORT1/DAZN
+SUMMARY:🎯 Darts-WM · 1. Runde (Nachmittag) · SPORT1/DAZN
 LOCATION:Alexandra Palace\, London
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV\, Vorberichte ca. 30 Min. vorhe
- r) · DAZN · Pluto TV (DAZN-Darts-Kanal\, gratis) · Joyn (Stream)\nZeite
- n = deutsche Zeit\, Spielplan laut PDC/Wettfreunde\, Stand 11.12.2026.
+DESCRIPTION:🎯 SPIELPLAN · ab 13:30 Uhr\n1. Ian White – Kam Weng Cheng
+ \n2. Connor Scutt – Carl Wilson\n3. Andrew Gilding – Lok Yin Lee\n4. C
+ hris Dobey – Cor Dekker\n\n───────────────
+ ──\n\n📺 TV & STREAM\n• SPORT1 (Free-TV\, Vorberichte ca. 30 Min. 
+ vorher)\n• DAZN\n• Pluto TV (DAZN-Darts-Kanal\, gratis)\n• Joyn (Str
+ eam)\n\n📍 Alexandra Palace\, London\n\nℹ️ Spielplan laut PDC\, Stan
+ d 11.12.2026.
 END:VEVENT
 BEGIN:VEVENT
 UID:746cf84c4c47@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20261213T200000
 DTEND;TZID=Europe/Berlin:20261214T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 Darts-WM: 1. Runde (Abend) – SPORT1/DAZN
+SUMMARY:🎯 Darts-WM · 1. Runde (Abend) · SPORT1/DAZN
 LOCATION:Alexandra Palace\, London
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV\, Vorberichte ca. 30 Min. vorhe
- r) · DAZN · Pluto TV (DAZN-Darts-Kanal\, gratis) · Joyn (Stream)\nZeite
- n = deutsche Zeit\, Spielplan laut PDC/Wettfreunde\, Stand 11.12.2026.
+DESCRIPTION:🎯 SPIELPLAN · ab 20:00 Uhr\n1. Madars Razma – Paolo Nebri
+ da\n2. Lukas Wenig – Vicky Pruim\n3. Gian van Veen – Fred Krueger\n4. 
+ Gary Anderson – J. van der Velde\n\n────────────
+ ─────\n\n📺 TV & STREAM\n• SPORT1 (Free-TV\, Vorberichte ca.
+  30 Min. vorher)\n• DAZN\n• Pluto TV (DAZN-Darts-Kanal\, gratis)\n• 
+ Joyn (Stream)\n\n📍 Alexandra Palace\, London\n\nℹ️ Spielplan laut P
+ DC\, Stand 11.12.2026.
 END:VEVENT
 BEGIN:VEVENT
 UID:0adf557e8cc2@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20261214T200000
 DTEND;TZID=Europe/Berlin:20261215T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 Darts-WM: 1. Runde (Abend) – SPORT1/DAZN
+SUMMARY:🎯 Darts-WM · 1. Runde (Abend) · SPORT1/DAZN
 LOCATION:Alexandra Palace\, London
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV\, Vorberichte ca. 30 Min. vorhe
- r) · DAZN · Pluto TV (DAZN-Darts-Kanal\, gratis) · Joyn (Stream)\nZeite
- n = deutsche Zeit\, Spielplan laut PDC/Wettfreunde\, Stand 11.12.2026.
+DESCRIPTION:🎯 SPIELPLAN · ab 20:00 Uhr\n1. Kim Huybrechts – Haruki Mu
+ ramatsu\n2. Rob Cross – Derek Coulson\n3. Ross Smith – Rusty-Jake Rodr
+ iguez\n4. Michael Smith – Brody Klinge\n\n──────────
+ ───────\n\n📺 TV & STREAM\n• SPORT1 (Free-TV\, Vorberich
+ te ca. 30 Min. vorher)\n• DAZN\n• Pluto TV (DAZN-Darts-Kanal\, gratis)
+ \n• Joyn (Stream)\n\n📍 Alexandra Palace\, London\n\nℹ️ Spielplan 
+ laut PDC\, Stand 11.12.2026.
 END:VEVENT
 BEGIN:VEVENT
 UID:5f7ac71331f2@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20261215T133000
 DTEND;TZID=Europe/Berlin:20261215T173000
 TRANSP:OPAQUE
-SUMMARY:🎯 Darts-WM: 1. Runde (Nachmittag) – SPORT1/DAZN
+SUMMARY:🎯 Darts-WM · 1. Runde (Nachmittag) · SPORT1/DAZN
 LOCATION:Alexandra Palace\, London
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV\, Vorberichte ca. 30 Min. vorhe
- r) · DAZN · Pluto TV (DAZN-Darts-Kanal\, gratis) · Joyn (Stream)\nZeite
- n = deutsche Zeit\, Spielplan laut PDC/Wettfreunde\, Stand 11.12.2026.
+DESCRIPTION:🎯 SPIELPLAN · ab 13:30 Uhr\n1. Justin Hood – Daniel Larss
+ on\n2. Daryl Gurney – Andras Borbely\n3. Alan Soutar – Alexander Merkx
+ \n4. Ryan Searle – Tom Sykes\n\n─────────────
+ ────\n\n📺 TV & STREAM\n• SPORT1 (Free-TV\, Vorberichte ca. 30
+  Min. vorher)\n• DAZN\n• Pluto TV (DAZN-Darts-Kanal\, gratis)\n• Joy
+ n (Stream)\n\n📍 Alexandra Palace\, London\n\nℹ️ Spielplan laut PDC\
+ , Stand 11.12.2026.
 END:VEVENT
 BEGIN:VEVENT
 UID:535d8cc7ae37@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20261215T200000
 DTEND;TZID=Europe/Berlin:20261216T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 Darts-WM: 1. Runde (Abend) – SPORT1/DAZN
+SUMMARY:🎯 Darts-WM · 1. Runde (Abend) · SPORT1/DAZN
 LOCATION:Alexandra Palace\, London
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV\, Vorberichte ca. 30 Min. vorhe
- r) · DAZN · Pluto TV (DAZN-Darts-Kanal\, gratis) · Joyn (Stream)\nZeite
- n = deutsche Zeit\, Spielplan laut PDC/Wettfreunde\, Stand 11.12.2026.
+DESCRIPTION:🎯 SPIELPLAN · ab 20:00 Uhr\n1. Cristo Reyes – Archie Self
+ \n2. James Hurrell – Charlie Manby\n3. Jonny Clayton – Joe Hunt\n4. Da
+ mon Heta – Anton Östlund\n\n──────────────
+ ───\n\n📺 TV & STREAM\n• SPORT1 (Free-TV\, Vorberichte ca. 30 Mi
+ n. vorher)\n• DAZN\n• Pluto TV (DAZN-Darts-Kanal\, gratis)\n• Joyn (
+ Stream)\n\n📍 Alexandra Palace\, London\n\nℹ️ Spielplan laut PDC\, S
+ tand 11.12.2026.
 END:VEVENT
 BEGIN:VEVENT
 UID:647982e15869@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20261216T133000
 DTEND;TZID=Europe/Berlin:20261216T173000
 TRANSP:OPAQUE
-SUMMARY:🎯 Darts-WM: 1. Runde (Nachmittag) – SPORT1/DAZN
+SUMMARY:🎯 Darts-WM · 1. Runde (Nachmittag) · SPORT1/DAZN
 LOCATION:Alexandra Palace\, London
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV\, Vorberichte ca. 30 Min. vorhe
- r) · DAZN · Pluto TV (DAZN-Darts-Kanal\, gratis) · Joyn (Stream)\nZeite
- n = deutsche Zeit\, Spielplan laut PDC/Wettfreunde\, Stand 11.12.2026.
+DESCRIPTION:🎯 SPIELPLAN · ab 13:30 Uhr\n1. Sebastian Bialecki – Chris
+ tian Perez\n2. Rob Owen – David Cameron\n3. Kevin Doets – Dawid Herber
+ g\n4. Josh Rock – Adam Gawlas\n\n─────────────
+ ────\n\n📺 TV & STREAM\n• SPORT1 (Free-TV\, Vorberichte ca. 30
+  Min. vorher)\n• DAZN\n• Pluto TV (DAZN-Darts-Kanal\, gratis)\n• Joy
+ n (Stream)\n\n📍 Alexandra Palace\, London\n\nℹ️ Spielplan laut PDC\
+ , Stand 11.12.2026.
 END:VEVENT
 BEGIN:VEVENT
 UID:9f84910cafdf@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20261216T200000
 DTEND;TZID=Europe/Berlin:20261217T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 Darts-WM: 1. Runde (Abend) – SPORT1/DAZN
+SUMMARY:🎯 Darts-WM · 1. Runde (Abend) · SPORT1/DAZN
 LOCATION:Alexandra Palace\, London
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV\, Vorberichte ca. 30 Min. vorhe
- r) · DAZN · Pluto TV (DAZN-Darts-Kanal\, gratis) · Joyn (Stream)\nZeite
- n = deutsche Zeit\, Spielplan laut PDC/Wettfreunde\, Stand 11.12.2026.
+DESCRIPTION:🎯 SPIELPLAN · ab 20:00 Uhr\n1. Karel Sedlacek – David Mun
+ yua\n2. Raymond van Barneveld – Gemma Hayter\n3. Luke Humphries – Owen
+  Bates\n4. Niko Springer – Tom Bissell\n\n──────────
+ ───────\n\n📺 TV & STREAM\n• SPORT1 (Free-TV\, Vorberich
+ te ca. 30 Min. vorher)\n• DAZN\n• Pluto TV (DAZN-Darts-Kanal\, gratis)
+ \n• Joyn (Stream)\n\n📍 Alexandra Palace\, London\n\nℹ️ Spielplan 
+ laut PDC\, Stand 11.12.2026.
 END:VEVENT
 BEGIN:VEVENT
 UID:af36c5db2d78@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20261217T133000
 DTEND;TZID=Europe/Berlin:20261217T173000
 TRANSP:OPAQUE
-SUMMARY:🎯 Darts-WM: 1. Runde (Nachmittag) – SPORT1/DAZN
+SUMMARY:🎯 Darts-WM · 1. Runde (Nachmittag) · SPORT1/DAZN
 LOCATION:Alexandra Palace\, London
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV\, Vorberichte ca. 30 Min. vorhe
- r) · DAZN · Pluto TV (DAZN-Darts-Kanal\, gratis) · Joyn (Stream)\nZeite
- n = deutsche Zeit\, Spielplan laut PDC/Wettfreunde\, Stand 11.12.2026.
+DESCRIPTION:🎯 SPIELPLAN · ab 13:30 Uhr\n1. Mensur Suljovic – Stef Kos
+ ters\n2. Ritchie Edhouse – Darius Labanauskas\n3. Dirk van Duijvenbode 
+ – Rudie van Staden\n4. Stephen Bunting – Motomu Sakai\n\n────
+ ─────────────\n\n📺 TV & STREAM\n• SPORT1 (F
+ ree-TV\, Vorberichte ca. 30 Min. vorher)\n• DAZN\n• Pluto TV (DAZN-Dar
+ ts-Kanal\, gratis)\n• Joyn (Stream)\n\n📍 Alexandra Palace\, London\n\
+ nℹ️ Spielplan laut PDC\, Stand 11.12.2026.
 END:VEVENT
 BEGIN:VEVENT
 UID:72bb763f0907@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20261217T200000
 DTEND;TZID=Europe/Berlin:20261218T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 Darts-WM: 1. Runde (Abend) – SPORT1/DAZN
+SUMMARY:🎯 Darts-WM · 1. Runde (Abend) · SPORT1/DAZN
 LOCATION:Alexandra Palace\, London
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV\, Vorberichte ca. 30 Min. vorhe
- r) · DAZN · Pluto TV (DAZN-Darts-Kanal\, gratis) · Joyn (Stream)\nZeite
- n = deutsche Zeit\, Spielplan laut PDC/Wettfreunde\, Stand 11.12.2026.
+DESCRIPTION:🎯 SPIELPLAN · ab 20:00 Uhr\n1. Bradley Brooks – Paul Kroh
+ ne\n2. Jermaine Wattimena – Jesus Salate\n3. Gerwyn Price – Raymond Sm
+ ith\n4. Ricky Evans – Darryl Pilgrim\n\n──────────
+ ───────\n\n📺 TV & STREAM\n• SPORT1 (Free-TV\, Vorberich
+ te ca. 30 Min. vorher)\n• DAZN\n• Pluto TV (DAZN-Darts-Kanal\, gratis)
+ \n• Joyn (Stream)\n\n📍 Alexandra Palace\, London\n\nℹ️ Spielplan 
+ laut PDC\, Stand 11.12.2026.
 END:VEVENT
 BEGIN:VEVENT
 UID:d4e13e693583@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20261218T133000
 DTEND;TZID=Europe/Berlin:20261218T173000
 TRANSP:OPAQUE
-SUMMARY:🎯 Darts-WM: 1. Runde (Nachmittag) – SPORT1/DAZN
+SUMMARY:🎯 Darts-WM · 1. Runde (Nachmittag) · SPORT1/DAZN
 LOCATION:Alexandra Palace\, London
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV\, Vorberichte ca. 30 Min. vorhe
- r) · DAZN · Pluto TV (DAZN-Darts-Kanal\, gratis) · Joyn (Stream)\nZeite
- n = deutsche Zeit\, Spielplan laut PDC/Wettfreunde\, Stand 11.12.2026.
+DESCRIPTION:🎯 SPIELPLAN · ab 13:30 Uhr\n1. Brendan Dolan – Ryuta Arih
+ ara\n2. Ryan Joyce – Leon Weber\n3. Peter Wright – Henry Coates\n4. Ma
+ rtin Schindler – Mike Vandenbogaerde\n\n──────────
+ ───────\n\n📺 TV & STREAM\n• SPORT1 (Free-TV\, Vorberich
+ te ca. 30 Min. vorher)\n• DAZN\n• Pluto TV (DAZN-Darts-Kanal\, gratis)
+ \n• Joyn (Stream)\n\n📍 Alexandra Palace\, London\n\nℹ️ Spielplan 
+ laut PDC\, Stand 11.12.2026.
 END:VEVENT
 BEGIN:VEVENT
 UID:81a79ca3c91a@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20261218T200000
 DTEND;TZID=Europe/Berlin:20261219T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 Darts-WM: 1. Runde (Abend) – SPORT1/DAZN
+SUMMARY:🎯 Darts-WM · 1. Runde (Abend) · SPORT1/DAZN
 LOCATION:Alexandra Palace\, London
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV\, Vorberichte ca. 30 Min. vorhe
- r) · DAZN · Pluto TV (DAZN-Darts-Kanal\, gratis) · Joyn (Stream)\nZeite
- n = deutsche Zeit\, Spielplan laut PDC/Wettfreunde\, Stand 11.12.2026.
+DESCRIPTION:🎯 SPIELPLAN · ab 20:00 Uhr\n1. Mickey Mansell – Cam Crabt
+ ree\n2. Keane Barry – Fallon Sherrock\n3. Michael van Gerwen – Jose Ma
+ rques\n4. William O'Connor – Lihao Wen\n\n──────────
+ ───────\n\n📺 TV & STREAM\n• SPORT1 (Free-TV\, Vorberich
+ te ca. 30 Min. vorher)\n• DAZN\n• Pluto TV (DAZN-Darts-Kanal\, gratis)
+ \n• Joyn (Stream)\n\n📍 Alexandra Palace\, London\n\nℹ️ Spielplan 
+ laut PDC\, Stand 11.12.2026.
 END:VEVENT
 BEGIN:VEVENT
 UID:5fe745e6ddbe@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20261219T133000
 DTEND;TZID=Europe/Berlin:20261219T173000
 TRANSP:OPAQUE
-SUMMARY:🎯 Darts-WM: 1. Runde (Nachmittag) – SPORT1/DAZN
+SUMMARY:🎯 Darts-WM · 1. Runde (Nachmittag) · SPORT1/DAZN
 LOCATION:Alexandra Palace\, London
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV\, Vorberichte ca. 30 Min. vorhe
- r) · DAZN · Pluto TV (DAZN-Darts-Kanal\, gratis) · Joyn (Stream)\nZeite
- n = deutsche Zeit\, Spielplan laut PDC/Wettfreunde\, Stand 11.12.2026.
+DESCRIPTION:🎯 SPIELPLAN · ab 13:30 Uhr\n1. Richard Veenstra – Man Lok
+  Leung\n2. Dave Chisnall – Lisa Ashton\n3. Krzysztof Ratajski – Jim Lo
+ ng\n4. Danny Noppert – Brayden Hall\n\n───────────
+ ──────\n\n📺 TV & STREAM\n• SPORT1 (Free-TV\, Vorberichte 
+ ca. 30 Min. vorher)\n• DAZN\n• Pluto TV (DAZN-Darts-Kanal\, gratis)\n
+ • Joyn (Stream)\n\n📍 Alexandra Palace\, London\n\nℹ️ Spielplan la
+ ut PDC\, Stand 11.12.2026.
 END:VEVENT
 BEGIN:VEVENT
 UID:3e5fadd48b70@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20261219T200000
 DTEND;TZID=Europe/Berlin:20261220T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 Darts-WM: 1. Runde (Abend) – SPORT1/DAZN
+SUMMARY:🎯 Darts-WM · 1. Runde (Abend) · SPORT1/DAZN
 LOCATION:Alexandra Palace\, London
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV\, Vorberichte ca. 30 Min. vorhe
- r) · DAZN · Pluto TV (DAZN-Darts-Kanal\, gratis) · Joyn (Stream)\nZeite
- n = deutsche Zeit\, Spielplan laut PDC/Wettfreunde\, Stand 11.12.2026.
+DESCRIPTION:🎯 SPIELPLAN · ab 20:00 Uhr\n1. Mike De Decker – Nitin Kum
+ ar\n2. Ricardo Pietreczko – Daniel Klose\n3. Nathan Aspinall – Jimmy v
+ an Schie\n4. Luke Woodhouse – Ben Robb\n\n──────────
+ ───────\n\n📺 TV & STREAM\n• SPORT1 (Free-TV\, Vorberich
+ te ca. 30 Min. vorher)\n• DAZN\n• Pluto TV (DAZN-Darts-Kanal\, gratis)
+ \n• Joyn (Stream)\n\n📍 Alexandra Palace\, London\n\nℹ️ Spielplan 
+ laut PDC\, Stand 11.12.2026.
 END:VEVENT
 BEGIN:VEVENT
 UID:3027f26de9dd@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20261220T133000
 DTEND;TZID=Europe/Berlin:20261220T173000
 TRANSP:OPAQUE
-SUMMARY:🎯 Darts-WM: 2. Runde (Nachmittag) – SPORT1/DAZN
+SUMMARY:🎯 Darts-WM · 2. Runde (Nachmittag) · SPORT1/DAZN
 LOCATION:Alexandra Palace\, London
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV\, Vorberichte ca. 30 Min. vorhe
- r) · DAZN · Pluto TV (DAZN-Darts-Kanal\, gratis) · Joyn (Stream)\nZeite
- n = deutsche Zeit\, Spielplan laut PDC/Wettfreunde\, Stand 11.12.2026.
+DESCRIPTION:🎯 SPIELPLAN · ab 13:30 Uhr\n1. Littler/Kist – Kuivenhoven
+ /Sevada\n2. Cullen/Morris – Williams/de Zwaan\n3. Dobey/Dekker – White
+ /Cheng\n4. Doets/Herberg – Scutt/Wilson\n\n─────────
+ ────────\n\n📺 TV & STREAM\n• SPORT1 (Free-TV\, Vorber
+ ichte ca. 30 Min. vorher)\n• DAZN\n• Pluto TV (DAZN-Darts-Kanal\, grat
+ is)\n• Joyn (Stream)\n\n📍 Alexandra Palace\, London\n\nℹ️ Spielpl
+ an laut PDC\, Stand 11.12.2026.
 END:VEVENT
 BEGIN:VEVENT
 UID:1eb4111a9c80@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20261220T200000
 DTEND;TZID=Europe/Berlin:20261221T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 Darts-WM: 2. Runde (Abend) – SPORT1/DAZN
+SUMMARY:🎯 Darts-WM · 2. Runde (Abend) · SPORT1/DAZN
 LOCATION:Alexandra Palace\, London
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV\, Vorberichte ca. 30 Min. vorhe
- r) · DAZN · Pluto TV (DAZN-Darts-Kanal\, gratis) · Joyn (Stream)\nZeite
- n = deutsche Zeit\, Spielplan laut PDC/Wettfreunde\, Stand 11.12.2026.
+DESCRIPTION:🎯 SPIELPLAN · ab 20:00 Uhr\n1. Wade/Greaves – Clemens/Cum
+ ing\n2. Menzies/Drayton – de Graaf/Fidler\n3. Aspinall/van Schie – Ryd
+ z/Baysal\n4. Cross/Coulson – Pietreczko/Klose\n\n───────
+ ──────────\n\n📺 TV & STREAM\n• SPORT1 (Free-TV\, 
+ Vorberichte ca. 30 Min. vorher)\n• DAZN\n• Pluto TV (DAZN-Darts-Kanal\
+ , gratis)\n• Joyn (Stream)\n\n📍 Alexandra Palace\, London\n\nℹ️ S
+ pielplan laut PDC\, Stand 11.12.2026.
 END:VEVENT
 BEGIN:VEVENT
 UID:e60718b97c19@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20261221T133000
 DTEND;TZID=Europe/Berlin:20261221T173000
 TRANSP:OPAQUE
-SUMMARY:🎯 Darts-WM: 2. Runde (Nachmittag) – SPORT1/DAZN
+SUMMARY:🎯 Darts-WM · 2. Runde (Nachmittag) · SPORT1/DAZN
 LOCATION:Alexandra Palace\, London
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV\, Vorberichte ca. 30 Min. vorhe
- r) · DAZN · Pluto TV (DAZN-Darts-Kanal\, gratis) · Joyn (Stream)\nZeite
- n = deutsche Zeit\, Spielplan laut PDC/Wettfreunde\, Stand 11.12.2026.
+DESCRIPTION:🎯 SPIELPLAN · ab 13:30 Uhr\n1. Humphries/Bates – Brooks/K
+ rohne\n2. O'Connor/Wen – Edhouse/Labanauskas\n3. Rock/Gawlas – Hurrell
+ /Manby\n4. Wattimena/Salate – Evans/Pilgrim\n\n────────
+ ─────────\n\n📺 TV & STREAM\n• SPORT1 (Free-TV\, Vor
+ berichte ca. 30 Min. vorher)\n• DAZN\n• Pluto TV (DAZN-Darts-Kanal\, g
+ ratis)\n• Joyn (Stream)\n\n📍 Alexandra Palace\, London\n\nℹ️ Spie
+ lplan laut PDC\, Stand 11.12.2026.
 END:VEVENT
 BEGIN:VEVENT
 UID:d01755946c60@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20261221T200000
 DTEND;TZID=Europe/Berlin:20261222T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 Darts-WM: 2. Runde (Abend) – SPORT1/DAZN
+SUMMARY:🎯 Darts-WM · 2. Runde (Abend) · SPORT1/DAZN
 LOCATION:Alexandra Palace\, London
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV\, Vorberichte ca. 30 Min. vorhe
- r) · DAZN · Pluto TV (DAZN-Darts-Kanal\, gratis) · Joyn (Stream)\nZeite
- n = deutsche Zeit\, Spielplan laut PDC/Wettfreunde\, Stand 11.12.2026.
+DESCRIPTION:🎯 SPIELPLAN · ab 20:00 Uhr\n1. Clayton/Hunt – Reyes/Self\
+ n2. Gilding/Lee – Huybrechts/Muramatsu\n3. Schindler/Vandenbogaerde – 
+ Sedlacek/Munyua\n4. Ratajski/Long – Bialecki/Perez\n\n──────
+ ───────────\n\n📺 TV & STREAM\n• SPORT1 (Free-TV
+ \, Vorberichte ca. 30 Min. vorher)\n• DAZN\n• Pluto TV (DAZN-Darts-Kan
+ al\, gratis)\n• Joyn (Stream)\n\n📍 Alexandra Palace\, London\n\nℹ
+ ️ Spielplan laut PDC\, Stand 11.12.2026.
 END:VEVENT
 BEGIN:VEVENT
 UID:7c0560f153df@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20261222T133000
 DTEND;TZID=Europe/Berlin:20261222T173000
 TRANSP:OPAQUE
-SUMMARY:🎯 Darts-WM: 2. Runde (Nachmittag) – SPORT1/DAZN
+SUMMARY:🎯 Darts-WM · 2. Runde (Nachmittag) · SPORT1/DAZN
 LOCATION:Alexandra Palace\, London
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV\, Vorberichte ca. 30 Min. vorhe
- r) · DAZN · Pluto TV (DAZN-Darts-Kanal\, gratis) · Joyn (Stream)\nZeite
- n = deutsche Zeit\, Spielplan laut PDC/Wettfreunde\, Stand 11.12.2026.
+DESCRIPTION:🎯 SPIELPLAN · ab 13:30 Uhr\n1. van Veen/Krueger – Wright/
+ Coates\n2. Gurney/Borbely – Suljovic/Kosters\n3. Noppert/Hall – Hood/L
+ arsson\n4. Anderson/van der Velde – M. Smith/Klinge\n\n─────
+ ────────────\n\n📺 TV & STREAM\n• SPORT1 (Free
+ -TV\, Vorberichte ca. 30 Min. vorher)\n• DAZN\n• Pluto TV (DAZN-Darts-
+ Kanal\, gratis)\n• Joyn (Stream)\n\n📍 Alexandra Palace\, London\n\n
+ ℹ️ Spielplan laut PDC\, Stand 11.12.2026.
 END:VEVENT
 BEGIN:VEVENT
 UID:171942c3479c@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20261222T200000
 DTEND;TZID=Europe/Berlin:20261223T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 Darts-WM: 2. Runde (Abend) – SPORT1/DAZN
+SUMMARY:🎯 Darts-WM · 2. Runde (Abend) · SPORT1/DAZN
 LOCATION:Alexandra Palace\, London
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV\, Vorberichte ca. 30 Min. vorhe
- r) · DAZN · Pluto TV (DAZN-Darts-Kanal\, gratis) · Joyn (Stream)\nZeite
- n = deutsche Zeit\, Spielplan laut PDC/Wettfreunde\, Stand 11.12.2026.
+DESCRIPTION:🎯 SPIELPLAN · ab 20:00 Uhr\n1. Ro. Smith/Rodriguez – Owen
+ /Cameron\n2. Zonneveld/Mawson – Razma/Nebrida\n3. Bunting/Sakai – Weni
+ g/Pruim\n4. van Duijvenbode/van Staden – van Barneveld/Hayter\n\n──
+ ───────────────\n\n📺 TV & STREAM\n• SPO
+ RT1 (Free-TV\, Vorberichte ca. 30 Min. vorher)\n• DAZN\n• Pluto TV (DA
+ ZN-Darts-Kanal\, gratis)\n• Joyn (Stream)\n\n📍 Alexandra Palace\, Lon
+ don\n\nℹ️ Spielplan laut PDC\, Stand 11.12.2026.
 END:VEVENT
 BEGIN:VEVENT
 UID:b460727703dc@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20261223T133000
 DTEND;TZID=Europe/Berlin:20261223T173000
 TRANSP:OPAQUE
-SUMMARY:🎯 Darts-WM: 2. Runde (Nachmittag) – SPORT1/DAZN
+SUMMARY:🎯 Darts-WM · 2. Runde (Nachmittag) · SPORT1/DAZN
 LOCATION:Alexandra Palace\, London
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV\, Vorberichte ca. 30 Min. vorhe
- r) · DAZN · Pluto TV (DAZN-Darts-Kanal\, gratis) · Joyn (Stream)\nZeite
- n = deutsche Zeit\, Spielplan laut PDC/Wettfreunde\, Stand 11.12.2026.
+DESCRIPTION:🎯 SPIELPLAN · ab 13:30 Uhr\n1. Price/Ra. Smith – Soutar/M
+ erkx\n2. Springer/Bissell – Dolan/Arihara\n3. Searle/Sykes – Mansell/C
+ rabtree\n4. Woodhouse/Robb – Veenstra/Leung\n\n────────
+ ─────────\n\n📺 TV & STREAM\n• SPORT1 (Free-TV\, Vor
+ berichte ca. 30 Min. vorher)\n• DAZN\n• Pluto TV (DAZN-Darts-Kanal\, g
+ ratis)\n• Joyn (Stream)\n\n📍 Alexandra Palace\, London\n\nℹ️ Spie
+ lplan laut PDC\, Stand 11.12.2026.
 END:VEVENT
 BEGIN:VEVENT
 UID:723b29a6523d@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20261223T200000
 DTEND;TZID=Europe/Berlin:20261224T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 Darts-WM: 2. Runde (Abend) – SPORT1/DAZN
+SUMMARY:🎯 Darts-WM · 2. Runde (Abend) · SPORT1/DAZN
 LOCATION:Alexandra Palace\, London
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV\, Vorberichte ca. 30 Min. vorhe
- r) · DAZN · Pluto TV (DAZN-Darts-Kanal\, gratis) · Joyn (Stream)\nZeite
- n = deutsche Zeit\, Spielplan laut PDC/Wettfreunde\, Stand 11.12.2026.
+DESCRIPTION:🎯 SPIELPLAN · ab 20:00 Uhr\n1. van Gerwen/Marques – Barry
+ /Sherrock\n2. Joyce/Weber – De Decker/Kumar\n3. Nijman/van den Herik –
+  Hopp/Ritchie\n4. Heta/Östlund – Chisnall/Ashton\n\n──────
+ ───────────\n\n📺 TV & STREAM\n• SPORT1 (Free-TV
+ \, Vorberichte ca. 30 Min. vorher)\n• DAZN\n• Pluto TV (DAZN-Darts-Kan
+ al\, gratis)\n• Joyn (Stream)\n\n📍 Alexandra Palace\, London\n\nℹ
+ ️ Spielplan laut PDC\, Stand 11.12.2026.
 END:VEVENT
 BEGIN:VEVENT
 UID:747fee7568d1@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20261227T133000
 DTEND;TZID=Europe/Berlin:20261227T173000
 TRANSP:OPAQUE
-SUMMARY:🎯 Darts-WM: 3. Runde (Nachmittag) – SPORT1/DAZN
+SUMMARY:🎯 Darts-WM · 3. Runde (Nachmittag) · SPORT1/DAZN
 LOCATION:Alexandra Palace\, London
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV\, Vorberichte ca. 30 Min. vorhe
- r) · DAZN · Pluto TV (DAZN-Darts-Kanal\, gratis) · Joyn (Stream)\nZeite
- n = deutsche Zeit\, Spielplan laut PDC/Wettfreunde\, Stand 11.12.2026.
+DESCRIPTION:Paarungen ergeben sich aus den Vorrunden und werden laufend erg
+ änzt.\n\n─────────────────\n\n📺 TV &
+  STREAM\n• SPORT1 (Free-TV\, Vorberichte ca. 30 Min. vorher)\n• DAZN\n
+ • Pluto TV (DAZN-Darts-Kanal\, gratis)\n• Joyn (Stream)\n\n📍 Alexan
+ dra Palace\, London\n\nℹ️ Spielplan laut PDC\, Stand 11.12.2026.
 END:VEVENT
 BEGIN:VEVENT
 UID:a312bebd9858@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20261227T200000
 DTEND;TZID=Europe/Berlin:20261228T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 Darts-WM: 3. Runde (Abend) – SPORT1/DAZN
+SUMMARY:🎯 Darts-WM · 3. Runde (Abend) · SPORT1/DAZN
 LOCATION:Alexandra Palace\, London
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV\, Vorberichte ca. 30 Min. vorhe
- r) · DAZN · Pluto TV (DAZN-Darts-Kanal\, gratis) · Joyn (Stream)\nZeite
- n = deutsche Zeit\, Spielplan laut PDC/Wettfreunde\, Stand 11.12.2026.
+DESCRIPTION:Paarungen ergeben sich aus den Vorrunden und werden laufend erg
+ änzt.\n\n─────────────────\n\n📺 TV &
+  STREAM\n• SPORT1 (Free-TV\, Vorberichte ca. 30 Min. vorher)\n• DAZN\n
+ • Pluto TV (DAZN-Darts-Kanal\, gratis)\n• Joyn (Stream)\n\n📍 Alexan
+ dra Palace\, London\n\nℹ️ Spielplan laut PDC\, Stand 11.12.2026.
 END:VEVENT
 BEGIN:VEVENT
 UID:a76f44ded06f@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20261228T133000
 DTEND;TZID=Europe/Berlin:20261228T173000
 TRANSP:OPAQUE
-SUMMARY:🎯 Darts-WM: 3. Runde (Nachmittag) – SPORT1/DAZN
+SUMMARY:🎯 Darts-WM · 3. Runde (Nachmittag) · SPORT1/DAZN
 LOCATION:Alexandra Palace\, London
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV\, Vorberichte ca. 30 Min. vorhe
- r) · DAZN · Pluto TV (DAZN-Darts-Kanal\, gratis) · Joyn (Stream)\nZeite
- n = deutsche Zeit\, Spielplan laut PDC/Wettfreunde\, Stand 11.12.2026.
+DESCRIPTION:Paarungen ergeben sich aus den Vorrunden und werden laufend erg
+ änzt.\n\n─────────────────\n\n📺 TV &
+  STREAM\n• SPORT1 (Free-TV\, Vorberichte ca. 30 Min. vorher)\n• DAZN\n
+ • Pluto TV (DAZN-Darts-Kanal\, gratis)\n• Joyn (Stream)\n\n📍 Alexan
+ dra Palace\, London\n\nℹ️ Spielplan laut PDC\, Stand 11.12.2026.
 END:VEVENT
 BEGIN:VEVENT
 UID:c106a5ec60ab@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20261228T200000
 DTEND;TZID=Europe/Berlin:20261229T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 Darts-WM: 3. Runde (Abend) – SPORT1/DAZN
+SUMMARY:🎯 Darts-WM · 3. Runde (Abend) · SPORT1/DAZN
 LOCATION:Alexandra Palace\, London
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV\, Vorberichte ca. 30 Min. vorhe
- r) · DAZN · Pluto TV (DAZN-Darts-Kanal\, gratis) · Joyn (Stream)\nZeite
- n = deutsche Zeit\, Spielplan laut PDC/Wettfreunde\, Stand 11.12.2026.
+DESCRIPTION:Paarungen ergeben sich aus den Vorrunden und werden laufend erg
+ änzt.\n\n─────────────────\n\n📺 TV &
+  STREAM\n• SPORT1 (Free-TV\, Vorberichte ca. 30 Min. vorher)\n• DAZN\n
+ • Pluto TV (DAZN-Darts-Kanal\, gratis)\n• Joyn (Stream)\n\n📍 Alexan
+ dra Palace\, London\n\nℹ️ Spielplan laut PDC\, Stand 11.12.2026.
 END:VEVENT
 BEGIN:VEVENT
 UID:5bcc0bde868d@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20261229T133000
 DTEND;TZID=Europe/Berlin:20261229T173000
 TRANSP:OPAQUE
-SUMMARY:🎯 Darts-WM: 3. Runde / Achtelfinale (Nachmittag) – SPORT1/DAZN
+SUMMARY:🎯 Darts-WM · 3. Runde / Achtelfinale (Nachmittag) · SPORT1/DAZ
+ N
 LOCATION:Alexandra Palace\, London
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV\, Vorberichte ca. 30 Min. vorhe
- r) · DAZN · Pluto TV (DAZN-Darts-Kanal\, gratis) · Joyn (Stream)\nZeite
- n = deutsche Zeit\, Spielplan laut PDC/Wettfreunde\, Stand 11.12.2026.
+DESCRIPTION:Paarungen ergeben sich aus den Vorrunden und werden laufend erg
+ änzt.\n\n─────────────────\n\n📺 TV &
+  STREAM\n• SPORT1 (Free-TV\, Vorberichte ca. 30 Min. vorher)\n• DAZN\n
+ • Pluto TV (DAZN-Darts-Kanal\, gratis)\n• Joyn (Stream)\n\n📍 Alexan
+ dra Palace\, London\n\nℹ️ Spielplan laut PDC\, Stand 11.12.2026.
 END:VEVENT
 BEGIN:VEVENT
 UID:42c71a996310@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20261229T200000
 DTEND;TZID=Europe/Berlin:20261230T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 Darts-WM: 3. Runde / Achtelfinale (Abend) – SPORT1/DAZN
+SUMMARY:🎯 Darts-WM · 3. Runde / Achtelfinale (Abend) · SPORT1/DAZN
 LOCATION:Alexandra Palace\, London
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV\, Vorberichte ca. 30 Min. vorhe
- r) · DAZN · Pluto TV (DAZN-Darts-Kanal\, gratis) · Joyn (Stream)\nZeite
- n = deutsche Zeit\, Spielplan laut PDC/Wettfreunde\, Stand 11.12.2026.
+DESCRIPTION:Paarungen ergeben sich aus den Vorrunden und werden laufend erg
+ änzt.\n\n─────────────────\n\n📺 TV &
+  STREAM\n• SPORT1 (Free-TV\, Vorberichte ca. 30 Min. vorher)\n• DAZN\n
+ • Pluto TV (DAZN-Darts-Kanal\, gratis)\n• Joyn (Stream)\n\n📍 Alexan
+ dra Palace\, London\n\nℹ️ Spielplan laut PDC\, Stand 11.12.2026.
 END:VEVENT
 BEGIN:VEVENT
 UID:3ba5d79f517f@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20261230T133000
 DTEND;TZID=Europe/Berlin:20261230T173000
 TRANSP:OPAQUE
-SUMMARY:🎯 Darts-WM: Achtelfinale (Nachmittag) – SPORT1/DAZN
+SUMMARY:🎯 Darts-WM · Achtelfinale (Nachmittag) · SPORT1/DAZN
 LOCATION:Alexandra Palace\, London
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV\, Vorberichte ca. 30 Min. vorhe
- r) · DAZN · Pluto TV (DAZN-Darts-Kanal\, gratis) · Joyn (Stream)\nZeite
- n = deutsche Zeit\, Spielplan laut PDC/Wettfreunde\, Stand 11.12.2026.
+DESCRIPTION:Paarungen ergeben sich aus den Vorrunden und werden laufend erg
+ änzt.\n\n─────────────────\n\n📺 TV &
+  STREAM\n• SPORT1 (Free-TV\, Vorberichte ca. 30 Min. vorher)\n• DAZN\n
+ • Pluto TV (DAZN-Darts-Kanal\, gratis)\n• Joyn (Stream)\n\n📍 Alexan
+ dra Palace\, London\n\nℹ️ Spielplan laut PDC\, Stand 11.12.2026.
 END:VEVENT
 BEGIN:VEVENT
 UID:2b57bb05a707@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20261230T200000
 DTEND;TZID=Europe/Berlin:20261231T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 Darts-WM: Achtelfinale (Abend) – SPORT1/DAZN
+SUMMARY:🎯 Darts-WM · Achtelfinale (Abend) · SPORT1/DAZN
 LOCATION:Alexandra Palace\, London
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV\, Vorberichte ca. 30 Min. vorhe
- r) · DAZN · Pluto TV (DAZN-Darts-Kanal\, gratis) · Joyn (Stream)\nZeite
- n = deutsche Zeit\, Spielplan laut PDC/Wettfreunde\, Stand 11.12.2026.
+DESCRIPTION:Paarungen ergeben sich aus den Vorrunden und werden laufend erg
+ änzt.\n\n─────────────────\n\n📺 TV &
+  STREAM\n• SPORT1 (Free-TV\, Vorberichte ca. 30 Min. vorher)\n• DAZN\n
+ • Pluto TV (DAZN-Darts-Kanal\, gratis)\n• Joyn (Stream)\n\n📍 Alexan
+ dra Palace\, London\n\nℹ️ Spielplan laut PDC\, Stand 11.12.2026.
 END:VEVENT
 BEGIN:VEVENT
 UID:b749bfe1e000@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270101T133000
 DTEND;TZID=Europe/Berlin:20270101T173000
 TRANSP:OPAQUE
-SUMMARY:🎯 Darts-WM: Viertelfinale (Nachmittag) – SPORT1/DAZN
+SUMMARY:🎯 Darts-WM · Viertelfinale (Nachmittag) · SPORT1/DAZN
 LOCATION:Alexandra Palace\, London
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV\, Vorberichte ca. 30 Min. vorhe
- r) · DAZN · Pluto TV (DAZN-Darts-Kanal\, gratis) · Joyn (Stream)\nZeite
- n = deutsche Zeit\, Spielplan laut PDC/Wettfreunde\, Stand 11.12.2026.
+DESCRIPTION:Paarungen ergeben sich aus den Vorrunden und werden laufend erg
+ änzt.\n\n─────────────────\n\n📺 TV &
+  STREAM\n• SPORT1 (Free-TV\, Vorberichte ca. 30 Min. vorher)\n• DAZN\n
+ • Pluto TV (DAZN-Darts-Kanal\, gratis)\n• Joyn (Stream)\n\n📍 Alexan
+ dra Palace\, London\n\nℹ️ Spielplan laut PDC\, Stand 11.12.2026.
 END:VEVENT
 BEGIN:VEVENT
 UID:d7b84edb26fd@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270101T200000
 DTEND;TZID=Europe/Berlin:20270102T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 Darts-WM: Viertelfinale (Abend) – SPORT1/DAZN
+SUMMARY:🎯 Darts-WM · Viertelfinale (Abend) · SPORT1/DAZN
 LOCATION:Alexandra Palace\, London
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV\, Vorberichte ca. 30 Min. vorhe
- r) · DAZN · Pluto TV (DAZN-Darts-Kanal\, gratis) · Joyn (Stream)\nZeite
- n = deutsche Zeit\, Spielplan laut PDC/Wettfreunde\, Stand 11.12.2026.
+DESCRIPTION:Paarungen ergeben sich aus den Vorrunden und werden laufend erg
+ änzt.\n\n─────────────────\n\n📺 TV &
+  STREAM\n• SPORT1 (Free-TV\, Vorberichte ca. 30 Min. vorher)\n• DAZN\n
+ • Pluto TV (DAZN-Darts-Kanal\, gratis)\n• Joyn (Stream)\n\n📍 Alexan
+ dra Palace\, London\n\nℹ️ Spielplan laut PDC\, Stand 11.12.2026.
 END:VEVENT
 BEGIN:VEVENT
 UID:94f37f58838b@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270102T203000
 DTEND;TZID=Europe/Berlin:20270103T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 Darts-WM: Halbfinale – SPORT1/DAZN
+SUMMARY:🎯 Darts-WM · Halbfinale · SPORT1/DAZN
 LOCATION:Alexandra Palace\, London
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV\, Vorberichte ca. 30 Min. vorhe
- r) · DAZN · Pluto TV (DAZN-Darts-Kanal\, gratis) · Joyn (Stream)\nZeite
- n = deutsche Zeit\, Spielplan laut PDC/Wettfreunde\, Stand 11.12.2026.
+DESCRIPTION:Paarungen ergeben sich aus den Vorrunden und werden laufend erg
+ änzt.\n\n─────────────────\n\n📺 TV &
+  STREAM\n• SPORT1 (Free-TV\, Vorberichte ca. 30 Min. vorher)\n• DAZN\n
+ • Pluto TV (DAZN-Darts-Kanal\, gratis)\n• Joyn (Stream)\n\n📍 Alexan
+ dra Palace\, London\n\nℹ️ Spielplan laut PDC\, Stand 11.12.2026.
 END:VEVENT
 BEGIN:VEVENT
 UID:607513aa667b@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270103T210000
 DTEND;TZID=Europe/Berlin:20270104T000000
 TRANSP:OPAQUE
-SUMMARY:🏆 Darts-WM: FINALE – SPORT1/DAZN
+SUMMARY:🏆 Darts-WM · FINALE · SPORT1/DAZN
 LOCATION:Alexandra Palace\, London
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV\, Vorberichte ca. 30 Min. vorhe
- r) · DAZN · Pluto TV (DAZN-Darts-Kanal\, gratis) · Joyn (Stream)\nZeite
- n = deutsche Zeit\, Spielplan laut PDC/Wettfreunde\, Stand 11.12.2026.
+DESCRIPTION:Paarungen ergeben sich aus den Vorrunden und werden laufend erg
+ änzt.\n\n─────────────────\n\n📺 TV &
+  STREAM\n• SPORT1 (Free-TV\, Vorberichte ca. 30 Min. vorher)\n• DAZN\n
+ • Pluto TV (DAZN-Darts-Kanal\, gratis)\n• Joyn (Stream)\n\n📍 Alexan
+ dra Palace\, London\n\nℹ️ Spielplan laut PDC\, Stand 11.12.2026.
 END:VEVENT
 BEGIN:VEVENT
 UID:bb0e21810504@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270127T200000
 DTEND;TZID=Europe/Berlin:20270128T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 World Masters: Tag 1 – SPORT1/DAZN
+SUMMARY:🎯 World Masters · Tag 1 · SPORT1/DAZN
 LOCATION:Marshall Arena\, Milton Keynes
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 Marshall Arena\, Milton Keynes\n\nℹ️ Uhrzeit vorläufig (üb
+ liches Session-Schema). Genauen Spielplan kurz vor Turnierbeginn prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:9d456f984042@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270128T200000
 DTEND;TZID=Europe/Berlin:20270129T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 World Masters: Tag 2 – SPORT1/DAZN
+SUMMARY:🎯 World Masters · Tag 2 · SPORT1/DAZN
 LOCATION:Marshall Arena\, Milton Keynes
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 Marshall Arena\, Milton Keynes\n\nℹ️ Uhrzeit vorläufig (üb
+ liches Session-Schema). Genauen Spielplan kurz vor Turnierbeginn prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:5367f1d424ba@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270129T200000
 DTEND;TZID=Europe/Berlin:20270130T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 World Masters: Tag 3 – SPORT1/DAZN
+SUMMARY:🎯 World Masters · Tag 3 · SPORT1/DAZN
 LOCATION:Marshall Arena\, Milton Keynes
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 Marshall Arena\, Milton Keynes\n\nℹ️ Uhrzeit vorläufig (üb
+ liches Session-Schema). Genauen Spielplan kurz vor Turnierbeginn prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:04aa5b268106@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270130T140000
 DTEND;TZID=Europe/Berlin:20270130T180000
 TRANSP:OPAQUE
-SUMMARY:🎯 World Masters: Viertelfinale (Nachmittag) – SPORT1/DAZN
+SUMMARY:🎯 World Masters · Viertelfinale (Nachmittag) · SPORT1/DAZN
 LOCATION:Marshall Arena\, Milton Keynes
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 Marshall Arena\, Milton Keynes\n\nℹ️ Uhrzeit vorläufig (üb
+ liches Session-Schema). Genauen Spielplan kurz vor Turnierbeginn prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:b1d2e203106b@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270130T200000
 DTEND;TZID=Europe/Berlin:20270131T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 World Masters: Viertelfinale (Abend) – SPORT1/DAZN
+SUMMARY:🎯 World Masters · Viertelfinale (Abend) · SPORT1/DAZN
 LOCATION:Marshall Arena\, Milton Keynes
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 Marshall Arena\, Milton Keynes\n\nℹ️ Uhrzeit vorläufig (üb
+ liches Session-Schema). Genauen Spielplan kurz vor Turnierbeginn prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:b99f16bc7619@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270131T140000
 DTEND;TZID=Europe/Berlin:20270131T180000
 TRANSP:OPAQUE
-SUMMARY:🎯 World Masters: Halbfinale & Finale (Nachmittag) – SPORT1/DAZ
- N
+SUMMARY:🎯 World Masters · Halbfinale & Finale (Nachmittag) · SPORT1/DA
+ ZN
 LOCATION:Marshall Arena\, Milton Keynes
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 Marshall Arena\, Milton Keynes\n\nℹ️ Uhrzeit vorläufig (üb
+ liches Session-Schema). Genauen Spielplan kurz vor Turnierbeginn prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:cc76e747c718@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270131T200000
 DTEND;TZID=Europe/Berlin:20270201T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 World Masters: Halbfinale & Finale (Abend) – SPORT1/DAZN
+SUMMARY:🎯 World Masters · Halbfinale & Finale (Abend) · SPORT1/DAZN
 LOCATION:Marshall Arena\, Milton Keynes
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 Marshall Arena\, Milton Keynes\n\nℹ️ Uhrzeit vorläufig (üb
+ liches Session-Schema). Genauen Spielplan kurz vor Turnierbeginn prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:f7c5192c33b2@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270204T200000
 DTEND;TZID=Europe/Berlin:20270204T233000
 TRANSP:OPAQUE
-SUMMARY:🎯 Premier League Darts – Abend 1 (Glasgow) – SPORT1/DAZN
+SUMMARY:🎯 Premier League Darts · Abend 1 (Glasgow) · SPORT1/DAZN
 LOCATION:Glasgow\, OVO Hydro
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 Glasgow\, OVO Hydro\n\nℹ️ Uhrzeit vorläufig (übliches Sess
+ ion-Schema). Genauen Spielplan kurz vor Turnierbeginn prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:3c46a0370ee3@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270211T200000
 DTEND;TZID=Europe/Berlin:20270211T233000
 TRANSP:OPAQUE
-SUMMARY:🎯 Premier League Darts – Abend 2 (Berlin) – SPORT1/DAZN
+SUMMARY:🎯 Premier League Darts · Abend 2 (Berlin) · SPORT1/DAZN
 LOCATION:Berlin\, Uber Arena
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 Berlin\, Uber Arena\n\nℹ️ Uhrzeit vorläufig (übliches Sess
+ ion-Schema). Genauen Spielplan kurz vor Turnierbeginn prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:7eba18a63077@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270212T130000
 DTEND;TZID=Europe/Berlin:20270212T170000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET1 Baltic Sea Darts Open: Tag 1 (Nachmittag) – DAZN
+SUMMARY:🎯 ET1 Baltic Sea Darts Open · Tag 1 (Nachmittag) · DAZN
 LOCATION:Kiel\, Wunderino Arena (Ostseehalle)
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Kiel\, Wunderino Arena (Ostseehalle)\n\nℹ
+ ️ Sessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:
+ 00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tou
+ r-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:18b394558b6a@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270212T190000
 DTEND;TZID=Europe/Berlin:20270212T230000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET1 Baltic Sea Darts Open: Tag 1 (Abend) – DAZN
+SUMMARY:🎯 ET1 Baltic Sea Darts Open · Tag 1 (Abend) · DAZN
 LOCATION:Kiel\, Wunderino Arena (Ostseehalle)
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Kiel\, Wunderino Arena (Ostseehalle)\n\nℹ
+ ️ Sessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:
+ 00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tou
+ r-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:6ff08f7fac73@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270213T130000
 DTEND;TZID=Europe/Berlin:20270213T170000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET1 Baltic Sea Darts Open: Tag 2 (Nachmittag) – DAZN
+SUMMARY:🎯 ET1 Baltic Sea Darts Open · Tag 2 (Nachmittag) · DAZN
 LOCATION:Kiel\, Wunderino Arena (Ostseehalle)
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Kiel\, Wunderino Arena (Ostseehalle)\n\nℹ
+ ️ Sessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:
+ 00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tou
+ r-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:781cfed7d68a@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270213T190000
 DTEND;TZID=Europe/Berlin:20270213T230000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET1 Baltic Sea Darts Open: Tag 2 (Abend) – DAZN
+SUMMARY:🎯 ET1 Baltic Sea Darts Open · Tag 2 (Abend) · DAZN
 LOCATION:Kiel\, Wunderino Arena (Ostseehalle)
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Kiel\, Wunderino Arena (Ostseehalle)\n\nℹ
+ ️ Sessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:
+ 00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tou
+ r-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:f5b5e2a1d38b@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270214T120000
 DTEND;TZID=Europe/Berlin:20270214T160000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET1 Baltic Sea Darts Open: Finaltag (Nachmittag) – DAZN
+SUMMARY:🎯 ET1 Baltic Sea Darts Open · Finaltag (Nachmittag) · DAZN
 LOCATION:Kiel\, Wunderino Arena (Ostseehalle)
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Kiel\, Wunderino Arena (Ostseehalle)\n\nℹ
+ ️ Sessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:
+ 00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tou
+ r-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:2fe3a4debc82@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270214T180000
 DTEND;TZID=Europe/Berlin:20270214T220000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET1 Baltic Sea Darts Open: Finaltag (Abend) – DAZN
+SUMMARY:🎯 ET1 Baltic Sea Darts Open · Finaltag (Abend) · DAZN
 LOCATION:Kiel\, Wunderino Arena (Ostseehalle)
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Kiel\, Wunderino Arena (Ostseehalle)\n\nℹ
+ ️ Sessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:
+ 00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tou
+ r-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:0ea98bb4f7d0@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270218T200000
 DTEND;TZID=Europe/Berlin:20270218T233000
 TRANSP:OPAQUE
-SUMMARY:🎯 Premier League Darts – Abend 3 (Newcastle) – SPORT1/DAZN
+SUMMARY:🎯 Premier League Darts · Abend 3 (Newcastle) · SPORT1/DAZN
 LOCATION:Newcastle\, Utilita Arena
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 Newcastle\, Utilita Arena\n\nℹ️ Uhrzeit vorläufig (übliche
+ s Session-Schema). Genauen Spielplan kurz vor Turnierbeginn prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:28f8edfb8069@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270219T130000
 DTEND;TZID=Europe/Berlin:20270219T170000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET2 Poland Darts Open: Tag 1 (Nachmittag) – DAZN
+SUMMARY:🎯 ET2 Poland Darts Open · Tag 1 (Nachmittag) · DAZN
 LOCATION:Krakau\, EXPO Kraków
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Krakau\, EXPO Kraków\n\nℹ️ Sessions laut
+  PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ortsz
+ eit = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Free-
+ TV – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:41106f3a5241@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270219T190000
 DTEND;TZID=Europe/Berlin:20270219T230000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET2 Poland Darts Open: Tag 1 (Abend) – DAZN
+SUMMARY:🎯 ET2 Poland Darts Open · Tag 1 (Abend) · DAZN
 LOCATION:Krakau\, EXPO Kraków
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Krakau\, EXPO Kraków\n\nℹ️ Sessions laut
+  PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ortsz
+ eit = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Free-
+ TV – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:62ad9a50c9c5@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270220T130000
 DTEND;TZID=Europe/Berlin:20270220T170000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET2 Poland Darts Open: Tag 2 (Nachmittag) – DAZN
+SUMMARY:🎯 ET2 Poland Darts Open · Tag 2 (Nachmittag) · DAZN
 LOCATION:Krakau\, EXPO Kraków
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Krakau\, EXPO Kraków\n\nℹ️ Sessions laut
+  PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ortsz
+ eit = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Free-
+ TV – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:a588bacf7d0d@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270220T190000
 DTEND;TZID=Europe/Berlin:20270220T230000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET2 Poland Darts Open: Tag 2 (Abend) – DAZN
+SUMMARY:🎯 ET2 Poland Darts Open · Tag 2 (Abend) · DAZN
 LOCATION:Krakau\, EXPO Kraków
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Krakau\, EXPO Kraków\n\nℹ️ Sessions laut
+  PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ortsz
+ eit = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Free-
+ TV – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:394bf1c30aa2@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270221T120000
 DTEND;TZID=Europe/Berlin:20270221T160000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET2 Poland Darts Open: Finaltag (Nachmittag) – DAZN
+SUMMARY:🎯 ET2 Poland Darts Open · Finaltag (Nachmittag) · DAZN
 LOCATION:Krakau\, EXPO Kraków
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Krakau\, EXPO Kraków\n\nℹ️ Sessions laut
+  PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ortsz
+ eit = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Free-
+ TV – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:824196e4f01a@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270221T180000
 DTEND;TZID=Europe/Berlin:20270221T220000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET2 Poland Darts Open: Finaltag (Abend) – DAZN
+SUMMARY:🎯 ET2 Poland Darts Open · Finaltag (Abend) · DAZN
 LOCATION:Krakau\, EXPO Kraków
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Krakau\, EXPO Kraków\n\nℹ️ Sessions laut
+  PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ortsz
+ eit = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Free-
+ TV – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:c6ac9a1d012d@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270225T200000
 DTEND;TZID=Europe/Berlin:20270225T233000
 TRANSP:OPAQUE
-SUMMARY:🎯 Premier League Darts – Abend 4 (Belfast) – SPORT1/DAZN
+SUMMARY:🎯 Premier League Darts · Abend 4 (Belfast) · SPORT1/DAZN
 LOCATION:Belfast\, The SSE Arena
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 Belfast\, The SSE Arena\n\nℹ️ Uhrzeit vorläufig (übliches 
+ Session-Schema). Genauen Spielplan kurz vor Turnierbeginn prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:bd816d20b97f@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270226T130000
 DTEND;TZID=Europe/Berlin:20270226T170000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET3 International Darts Open: Tag 1 (Nachmittag) – DAZN
+SUMMARY:🎯 ET3 International Darts Open · Tag 1 (Nachmittag) · DAZN
 LOCATION:Riesa\, WT Energiesysteme Arena
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Riesa\, WT Energiesysteme Arena\n\nℹ️ Ses
+ sions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18
+ :00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Event
+ s im Free-TV – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:ce0007fb2317@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270226T190000
 DTEND;TZID=Europe/Berlin:20270226T230000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET3 International Darts Open: Tag 1 (Abend) – DAZN
+SUMMARY:🎯 ET3 International Darts Open · Tag 1 (Abend) · DAZN
 LOCATION:Riesa\, WT Energiesysteme Arena
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Riesa\, WT Energiesysteme Arena\n\nℹ️ Ses
+ sions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18
+ :00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Event
+ s im Free-TV – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:c6a23be2c011@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270227T130000
 DTEND;TZID=Europe/Berlin:20270227T170000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET3 International Darts Open: Tag 2 (Nachmittag) – DAZN
+SUMMARY:🎯 ET3 International Darts Open · Tag 2 (Nachmittag) · DAZN
 LOCATION:Riesa\, WT Energiesysteme Arena
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Riesa\, WT Energiesysteme Arena\n\nℹ️ Ses
+ sions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18
+ :00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Event
+ s im Free-TV – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:ecdae2f5d6ac@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270227T190000
 DTEND;TZID=Europe/Berlin:20270227T230000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET3 International Darts Open: Tag 2 (Abend) – DAZN
+SUMMARY:🎯 ET3 International Darts Open · Tag 2 (Abend) · DAZN
 LOCATION:Riesa\, WT Energiesysteme Arena
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Riesa\, WT Energiesysteme Arena\n\nℹ️ Ses
+ sions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18
+ :00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Event
+ s im Free-TV – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:6b13a84a77b6@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270228T120000
 DTEND;TZID=Europe/Berlin:20270228T160000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET3 International Darts Open: Finaltag (Nachmittag) – DAZN
+SUMMARY:🎯 ET3 International Darts Open · Finaltag (Nachmittag) · DAZN
 LOCATION:Riesa\, WT Energiesysteme Arena
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Riesa\, WT Energiesysteme Arena\n\nℹ️ Ses
+ sions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18
+ :00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Event
+ s im Free-TV – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:0c168ede8358@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270228T180000
 DTEND;TZID=Europe/Berlin:20270228T220000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET3 International Darts Open: Finaltag (Abend) – DAZN
+SUMMARY:🎯 ET3 International Darts Open · Finaltag (Abend) · DAZN
 LOCATION:Riesa\, WT Energiesysteme Arena
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Riesa\, WT Energiesysteme Arena\n\nℹ️ Ses
+ sions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18
+ :00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Event
+ s im Free-TV – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:f7f2c215d36a@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270304T200000
 DTEND;TZID=Europe/Berlin:20270304T233000
 TRANSP:OPAQUE
-SUMMARY:🎯 Premier League Darts – Abend 5 (Cardiff) – SPORT1/DAZN
+SUMMARY:🎯 Premier League Darts · Abend 5 (Cardiff) · SPORT1/DAZN
 LOCATION:Cardiff\, Utilita Arena
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 Cardiff\, Utilita Arena\n\nℹ️ Uhrzeit vorläufig (übliches 
+ Session-Schema). Genauen Spielplan kurz vor Turnierbeginn prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:28260de1c01e@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270305T120000
 DTEND;TZID=Europe/Berlin:20270305T160000
 TRANSP:OPAQUE
-SUMMARY:🎯 UK Open: Tag 1 (Nachmittag) – SPORT1/DAZN
+SUMMARY:🎯 UK Open · Tag 1 (Nachmittag) · SPORT1/DAZN
 LOCATION:Butlin's Resort\, Minehead
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 Butlin's Resort\, Minehead\n\nℹ️ Uhrzeit vorläufig (üblich
+ es Session-Schema). Genauen Spielplan kurz vor Turnierbeginn prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:adad30807eda@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270305T200000
 DTEND;TZID=Europe/Berlin:20270306T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 UK Open: Tag 1 (Abend) – SPORT1/DAZN
+SUMMARY:🎯 UK Open · Tag 1 (Abend) · SPORT1/DAZN
 LOCATION:Butlin's Resort\, Minehead
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 Butlin's Resort\, Minehead\n\nℹ️ Uhrzeit vorläufig (üblich
+ es Session-Schema). Genauen Spielplan kurz vor Turnierbeginn prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:957c37746831@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270306T120000
 DTEND;TZID=Europe/Berlin:20270306T160000
 TRANSP:OPAQUE
-SUMMARY:🎯 UK Open: Tag 2 (Nachmittag) – SPORT1/DAZN
+SUMMARY:🎯 UK Open · Tag 2 (Nachmittag) · SPORT1/DAZN
 LOCATION:Butlin's Resort\, Minehead
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 Butlin's Resort\, Minehead\n\nℹ️ Uhrzeit vorläufig (üblich
+ es Session-Schema). Genauen Spielplan kurz vor Turnierbeginn prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:cb8863bad2a7@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270306T200000
 DTEND;TZID=Europe/Berlin:20270307T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 UK Open: Tag 2 (Abend) – SPORT1/DAZN
+SUMMARY:🎯 UK Open · Tag 2 (Abend) · SPORT1/DAZN
 LOCATION:Butlin's Resort\, Minehead
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 Butlin's Resort\, Minehead\n\nℹ️ Uhrzeit vorläufig (üblich
+ es Session-Schema). Genauen Spielplan kurz vor Turnierbeginn prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:0adceb1c7908@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270307T140000
 DTEND;TZID=Europe/Berlin:20270307T180000
 TRANSP:OPAQUE
-SUMMARY:🎯 UK Open: Viertelfinale bis Finale (Nachmittag) – SPORT1/DAZN
+SUMMARY:🎯 UK Open · Viertelfinale bis Finale (Nachmittag) · SPORT1/DAZ
+ N
 LOCATION:Butlin's Resort\, Minehead
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 Butlin's Resort\, Minehead\n\nℹ️ Uhrzeit vorläufig (üblich
+ es Session-Schema). Genauen Spielplan kurz vor Turnierbeginn prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:f85f52543b4b@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270307T200000
 DTEND;TZID=Europe/Berlin:20270308T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 UK Open: Viertelfinale bis Finale (Abend) – SPORT1/DAZN
+SUMMARY:🎯 UK Open · Viertelfinale bis Finale (Abend) · SPORT1/DAZN
 LOCATION:Butlin's Resort\, Minehead
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 Butlin's Resort\, Minehead\n\nℹ️ Uhrzeit vorläufig (üblich
+ es Session-Schema). Genauen Spielplan kurz vor Turnierbeginn prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:7310f69c6504@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270311T200000
 DTEND;TZID=Europe/Berlin:20270311T233000
 TRANSP:OPAQUE
-SUMMARY:🎯 Premier League Darts – Abend 6 (Nottingham) – SPORT1/DAZN
+SUMMARY:🎯 Premier League Darts · Abend 6 (Nottingham) · SPORT1/DAZN
 LOCATION:Nottingham\, Motorpoint Arena
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 Nottingham\, Motorpoint Arena\n\nℹ️ Uhrzeit vorläufig (übl
+ iches Session-Schema). Genauen Spielplan kurz vor Turnierbeginn prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:a55db3479694@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270318T200000
 DTEND;TZID=Europe/Berlin:20270318T233000
 TRANSP:OPAQUE
-SUMMARY:🎯 Premier League Darts – Abend 7 (Dublin) – SPORT1/DAZN
+SUMMARY:🎯 Premier League Darts · Abend 7 (Dublin) · SPORT1/DAZN
 LOCATION:Dublin\, 3Arena
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 Dublin\, 3Arena\n\nℹ️ Uhrzeit vorläufig (übliches Session-
+ Schema). Genauen Spielplan kurz vor Turnierbeginn prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:5aa4382db48c@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270319T130000
 DTEND;TZID=Europe/Berlin:20270319T170000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET4 Darts Grand Prix de France: Tag 1 (Nachmittag) – DAZN
+SUMMARY:🎯 ET4 Darts Grand Prix de France · Tag 1 (Nachmittag) · DAZN
 LOCATION:Liévin\, Arena Stade Couvert
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Liévin\, Arena Stade Couvert\n\nℹ️ Sessi
+ ons laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:0
+ 0 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events 
+ im Free-TV – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:814bd7990682@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270319T190000
 DTEND;TZID=Europe/Berlin:20270319T230000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET4 Darts Grand Prix de France: Tag 1 (Abend) – DAZN
+SUMMARY:🎯 ET4 Darts Grand Prix de France · Tag 1 (Abend) · DAZN
 LOCATION:Liévin\, Arena Stade Couvert
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Liévin\, Arena Stade Couvert\n\nℹ️ Sessi
+ ons laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:0
+ 0 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events 
+ im Free-TV – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:6598800a9422@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270320T130000
 DTEND;TZID=Europe/Berlin:20270320T170000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET4 Darts Grand Prix de France: Tag 2 (Nachmittag) – DAZN
+SUMMARY:🎯 ET4 Darts Grand Prix de France · Tag 2 (Nachmittag) · DAZN
 LOCATION:Liévin\, Arena Stade Couvert
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Liévin\, Arena Stade Couvert\n\nℹ️ Sessi
+ ons laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:0
+ 0 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events 
+ im Free-TV – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:da491f869226@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270320T190000
 DTEND;TZID=Europe/Berlin:20270320T230000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET4 Darts Grand Prix de France: Tag 2 (Abend) – DAZN
+SUMMARY:🎯 ET4 Darts Grand Prix de France · Tag 2 (Abend) · DAZN
 LOCATION:Liévin\, Arena Stade Couvert
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Liévin\, Arena Stade Couvert\n\nℹ️ Sessi
+ ons laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:0
+ 0 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events 
+ im Free-TV – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:7bead3091d9e@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270321T120000
 DTEND;TZID=Europe/Berlin:20270321T160000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET4 Darts Grand Prix de France: Finaltag (Nachmittag) – DAZN
+SUMMARY:🎯 ET4 Darts Grand Prix de France · Finaltag (Nachmittag) · DAZ
+ N
 LOCATION:Liévin\, Arena Stade Couvert
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Liévin\, Arena Stade Couvert\n\nℹ️ Sessi
+ ons laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:0
+ 0 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events 
+ im Free-TV – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:8332bdca49be@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270321T180000
 DTEND;TZID=Europe/Berlin:20270321T220000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET4 Darts Grand Prix de France: Finaltag (Abend) – DAZN
+SUMMARY:🎯 ET4 Darts Grand Prix de France · Finaltag (Abend) · DAZN
 LOCATION:Liévin\, Arena Stade Couvert
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Liévin\, Arena Stade Couvert\n\nℹ️ Sessi
+ ons laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:0
+ 0 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events 
+ im Free-TV – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:2d72f93bc85d@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270325T200000
 DTEND;TZID=Europe/Berlin:20270325T233000
 TRANSP:OPAQUE
-SUMMARY:🎯 Premier League Darts – Abend 8 (Antwerpen) – SPORT1/DAZN
+SUMMARY:🎯 Premier League Darts · Abend 8 (Antwerpen) · SPORT1/DAZN
 LOCATION:Antwerpen\, AFAS Dome
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 Antwerpen\, AFAS Dome\n\nℹ️ Uhrzeit vorläufig (übliches Se
+ ssion-Schema). Genauen Spielplan kurz vor Turnierbeginn prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:06f2af081883@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270327T130000
 DTEND;TZID=Europe/Berlin:20270327T170000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET5 German Darts Grand Prix: Tag 1 (Nachmittag) – ProSieben/
- Joyn/DAZN
+SUMMARY:🎯 ET5 German Darts Grand Prix · Tag 1 (Nachmittag) · ProSieben
+ /Joyn/DAZN
 LOCATION:München\, Zenith
-DESCRIPTION:TV/Stream (DE): ProSiebenSat.1 / Joyn (Free-TV) · DAZN (alle S
- essions)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter T
- ag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Europe
- an-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• ProSiebenSat.1 / Joyn (Free-TV)\n• DAZN
+  (alle Sessions)\n\n📍 München\, Zenith\n\nℹ️ Sessions laut PDC Eur
+ ope-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ortszeit = de
+ utsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Free-TV – w
+ elche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:b1ea4a11bcf1@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270327T190000
 DTEND;TZID=Europe/Berlin:20270327T230000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET5 German Darts Grand Prix: Tag 1 (Abend) – ProSieben/Joyn/
- DAZN
+SUMMARY:🎯 ET5 German Darts Grand Prix · Tag 1 (Abend) · ProSieben/Joyn
+ /DAZN
 LOCATION:München\, Zenith
-DESCRIPTION:TV/Stream (DE): ProSiebenSat.1 / Joyn (Free-TV) · DAZN (alle S
- essions)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter T
- ag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Europe
- an-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• ProSiebenSat.1 / Joyn (Free-TV)\n• DAZN
+  (alle Sessions)\n\n📍 München\, Zenith\n\nℹ️ Sessions laut PDC Eur
+ ope-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ortszeit = de
+ utsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Free-TV – w
+ elche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:faf0adc88546@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270328T130000
 DTEND;TZID=Europe/Berlin:20270328T170000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET5 German Darts Grand Prix: Tag 2 (Nachmittag) – ProSieben/
- Joyn/DAZN
+SUMMARY:🎯 ET5 German Darts Grand Prix · Tag 2 (Nachmittag) · ProSieben
+ /Joyn/DAZN
 LOCATION:München\, Zenith
-DESCRIPTION:TV/Stream (DE): ProSiebenSat.1 / Joyn (Free-TV) · DAZN (alle S
- essions)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter T
- ag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Europe
- an-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• ProSiebenSat.1 / Joyn (Free-TV)\n• DAZN
+  (alle Sessions)\n\n📍 München\, Zenith\n\nℹ️ Sessions laut PDC Eur
+ ope-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ortszeit = de
+ utsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Free-TV – w
+ elche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:ebf1e065dd1f@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270328T190000
 DTEND;TZID=Europe/Berlin:20270328T230000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET5 German Darts Grand Prix: Tag 2 (Abend) – ProSieben/Joyn/
- DAZN
+SUMMARY:🎯 ET5 German Darts Grand Prix · Tag 2 (Abend) · ProSieben/Joyn
+ /DAZN
 LOCATION:München\, Zenith
-DESCRIPTION:TV/Stream (DE): ProSiebenSat.1 / Joyn (Free-TV) · DAZN (alle S
- essions)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter T
- ag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Europe
- an-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• ProSiebenSat.1 / Joyn (Free-TV)\n• DAZN
+  (alle Sessions)\n\n📍 München\, Zenith\n\nℹ️ Sessions laut PDC Eur
+ ope-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ortszeit = de
+ utsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Free-TV – w
+ elche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:f2eb71488f76@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270329T120000
 DTEND;TZID=Europe/Berlin:20270329T160000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET5 German Darts Grand Prix: Finaltag (Nachmittag) – ProSieb
- en/Joyn/DAZN
+SUMMARY:🎯 ET5 German Darts Grand Prix · Finaltag (Nachmittag) · ProSie
+ ben/Joyn/DAZN
 LOCATION:München\, Zenith
-DESCRIPTION:TV/Stream (DE): ProSiebenSat.1 / Joyn (Free-TV) · DAZN (alle S
- essions)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter T
- ag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Europe
- an-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• ProSiebenSat.1 / Joyn (Free-TV)\n• DAZN
+  (alle Sessions)\n\n📍 München\, Zenith\n\nℹ️ Sessions laut PDC Eur
+ ope-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ortszeit = de
+ utsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Free-TV – w
+ elche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:335ce5e07c5e@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270329T180000
 DTEND;TZID=Europe/Berlin:20270329T220000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET5 German Darts Grand Prix: Finaltag (Abend) – ProSieben/Jo
- yn/DAZN
+SUMMARY:🎯 ET5 German Darts Grand Prix · Finaltag (Abend) · ProSieben/J
+ oyn/DAZN
 LOCATION:München\, Zenith
-DESCRIPTION:TV/Stream (DE): ProSiebenSat.1 / Joyn (Free-TV) · DAZN (alle S
- essions)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter T
- ag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Europe
- an-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• ProSiebenSat.1 / Joyn (Free-TV)\n• DAZN
+  (alle Sessions)\n\n📍 München\, Zenith\n\nℹ️ Sessions laut PDC Eur
+ ope-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ortszeit = de
+ utsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Free-TV – w
+ elche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:93c0051b65cc@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270401T200000
 DTEND;TZID=Europe/Berlin:20270401T233000
 TRANSP:OPAQUE
-SUMMARY:🎯 Premier League Darts – Abend 9 (Brighton) – SPORT1/DAZN
+SUMMARY:🎯 Premier League Darts · Abend 9 (Brighton) · SPORT1/DAZN
 LOCATION:Brighton\, Brighton Centre
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 Brighton\, Brighton Centre\n\nℹ️ Uhrzeit vorläufig (üblich
+ es Session-Schema). Genauen Spielplan kurz vor Turnierbeginn prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:5ebb39410314@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270402T130000
 DTEND;TZID=Europe/Berlin:20270402T170000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET6 European Darts Grand Prix: Tag 1 (Nachmittag) – DAZN
+SUMMARY:🎯 ET6 European Darts Grand Prix · Tag 1 (Nachmittag) · DAZN
 LOCATION:Sindelfingen\, Glaspalast
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Sindelfingen\, Glaspalast\n\nℹ️ Sessions 
+ laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (O
+ rtszeit = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im F
+ ree-TV – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:6dfc5e3086f7@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270402T190000
 DTEND;TZID=Europe/Berlin:20270402T230000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET6 European Darts Grand Prix: Tag 1 (Abend) – DAZN
+SUMMARY:🎯 ET6 European Darts Grand Prix · Tag 1 (Abend) · DAZN
 LOCATION:Sindelfingen\, Glaspalast
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Sindelfingen\, Glaspalast\n\nℹ️ Sessions 
+ laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (O
+ rtszeit = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im F
+ ree-TV – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:d39fd0ac55b4@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270403T130000
 DTEND;TZID=Europe/Berlin:20270403T170000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET6 European Darts Grand Prix: Tag 2 (Nachmittag) – DAZN
+SUMMARY:🎯 ET6 European Darts Grand Prix · Tag 2 (Nachmittag) · DAZN
 LOCATION:Sindelfingen\, Glaspalast
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Sindelfingen\, Glaspalast\n\nℹ️ Sessions 
+ laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (O
+ rtszeit = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im F
+ ree-TV – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:86d956be8e47@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270403T190000
 DTEND;TZID=Europe/Berlin:20270403T230000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET6 European Darts Grand Prix: Tag 2 (Abend) – DAZN
+SUMMARY:🎯 ET6 European Darts Grand Prix · Tag 2 (Abend) · DAZN
 LOCATION:Sindelfingen\, Glaspalast
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Sindelfingen\, Glaspalast\n\nℹ️ Sessions 
+ laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (O
+ rtszeit = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im F
+ ree-TV – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:02269d871e8d@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270404T120000
 DTEND;TZID=Europe/Berlin:20270404T160000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET6 European Darts Grand Prix: Finaltag (Nachmittag) – DAZN
+SUMMARY:🎯 ET6 European Darts Grand Prix · Finaltag (Nachmittag) · DAZN
 LOCATION:Sindelfingen\, Glaspalast
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Sindelfingen\, Glaspalast\n\nℹ️ Sessions 
+ laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (O
+ rtszeit = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im F
+ ree-TV – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:da33d69201bb@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270404T180000
 DTEND;TZID=Europe/Berlin:20270404T220000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET6 European Darts Grand Prix: Finaltag (Abend) – DAZN
+SUMMARY:🎯 ET6 European Darts Grand Prix · Finaltag (Abend) · DAZN
 LOCATION:Sindelfingen\, Glaspalast
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Sindelfingen\, Glaspalast\n\nℹ️ Sessions 
+ laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (O
+ rtszeit = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im F
+ ree-TV – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:40e90f463802@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270408T200000
 DTEND;TZID=Europe/Berlin:20270408T233000
 TRANSP:OPAQUE
-SUMMARY:🎯 Premier League Darts – Abend 10 (Manchester) – SPORT1/DAZN
+SUMMARY:🎯 Premier League Darts · Abend 10 (Manchester) · SPORT1/DAZN
 LOCATION:Manchester\, AO Arena
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 Manchester\, AO Arena\n\nℹ️ Uhrzeit vorläufig (übliches Se
+ ssion-Schema). Genauen Spielplan kurz vor Turnierbeginn prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:afd30bda8dee@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270415T200000
 DTEND;TZID=Europe/Berlin:20270415T233000
 TRANSP:OPAQUE
-SUMMARY:🎯 Premier League Darts – Abend 11 (Rotterdam) – SPORT1/DAZN
+SUMMARY:🎯 Premier League Darts · Abend 11 (Rotterdam) · SPORT1/DAZN
 LOCATION:Rotterdam\, Ahoy
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 Rotterdam\, Ahoy\n\nℹ️ Uhrzeit vorläufig (übliches Session
+ -Schema). Genauen Spielplan kurz vor Turnierbeginn prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:c00ec9c3b768@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270416T130000
 DTEND;TZID=Europe/Berlin:20270416T170000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET7 European Darts Trophy: Tag 1 (Nachmittag) – DAZN
+SUMMARY:🎯 ET7 European Darts Trophy · Tag 1 (Nachmittag) · DAZN
 LOCATION:Göttingen\, Lokhalle
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Göttingen\, Lokhalle\n\nℹ️ Sessions laut
+  PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ortsz
+ eit = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Free-
+ TV – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:f8975cd55bd8@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270416T190000
 DTEND;TZID=Europe/Berlin:20270416T230000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET7 European Darts Trophy: Tag 1 (Abend) – DAZN
+SUMMARY:🎯 ET7 European Darts Trophy · Tag 1 (Abend) · DAZN
 LOCATION:Göttingen\, Lokhalle
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Göttingen\, Lokhalle\n\nℹ️ Sessions laut
+  PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ortsz
+ eit = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Free-
+ TV – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:01c0fdf4e75b@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270417T130000
 DTEND;TZID=Europe/Berlin:20270417T170000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET7 European Darts Trophy: Tag 2 (Nachmittag) – DAZN
+SUMMARY:🎯 ET7 European Darts Trophy · Tag 2 (Nachmittag) · DAZN
 LOCATION:Göttingen\, Lokhalle
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Göttingen\, Lokhalle\n\nℹ️ Sessions laut
+  PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ortsz
+ eit = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Free-
+ TV – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:36e70780e7ca@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270417T190000
 DTEND;TZID=Europe/Berlin:20270417T230000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET7 European Darts Trophy: Tag 2 (Abend) – DAZN
+SUMMARY:🎯 ET7 European Darts Trophy · Tag 2 (Abend) · DAZN
 LOCATION:Göttingen\, Lokhalle
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Göttingen\, Lokhalle\n\nℹ️ Sessions laut
+  PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ortsz
+ eit = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Free-
+ TV – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:fd113cfd8504@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270418T120000
 DTEND;TZID=Europe/Berlin:20270418T160000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET7 European Darts Trophy: Finaltag (Nachmittag) – DAZN
+SUMMARY:🎯 ET7 European Darts Trophy · Finaltag (Nachmittag) · DAZN
 LOCATION:Göttingen\, Lokhalle
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Göttingen\, Lokhalle\n\nℹ️ Sessions laut
+  PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ortsz
+ eit = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Free-
+ TV – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:43c2b4bc24fc@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270418T180000
 DTEND;TZID=Europe/Berlin:20270418T220000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET7 European Darts Trophy: Finaltag (Abend) – DAZN
+SUMMARY:🎯 ET7 European Darts Trophy · Finaltag (Abend) · DAZN
 LOCATION:Göttingen\, Lokhalle
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Göttingen\, Lokhalle\n\nℹ️ Sessions laut
+  PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ortsz
+ eit = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Free-
+ TV – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:dcaffc7d9bbd@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270422T200000
 DTEND;TZID=Europe/Berlin:20270422T233000
 TRANSP:OPAQUE
-SUMMARY:🎯 Premier League Darts – Abend 12 (Liverpool) – SPORT1/DAZN
+SUMMARY:🎯 Premier League Darts · Abend 12 (Liverpool) · SPORT1/DAZN
 LOCATION:Liverpool\, M&S Bank Arena
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 Liverpool\, M&S Bank Arena\n\nℹ️ Uhrzeit vorläufig (üblich
+ es Session-Schema). Genauen Spielplan kurz vor Turnierbeginn prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:57fb0947cb79@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270429T200000
 DTEND;TZID=Europe/Berlin:20270429T233000
 TRANSP:OPAQUE
-SUMMARY:🎯 Premier League Darts – Abend 13 (Birmingham) – SPORT1/DAZN
+SUMMARY:🎯 Premier League Darts · Abend 13 (Birmingham) · SPORT1/DAZN
 LOCATION:Birmingham\, Utilita Arena
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 Birmingham\, Utilita Arena\n\nℹ️ Uhrzeit vorläufig (üblich
+ es Session-Schema). Genauen Spielplan kurz vor Turnierbeginn prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:5d50dd8c61ef@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270506T200000
 DTEND;TZID=Europe/Berlin:20270506T233000
 TRANSP:OPAQUE
-SUMMARY:🎯 Premier League Darts – Abend 14 (Leeds) – SPORT1/DAZN
+SUMMARY:🎯 Premier League Darts · Abend 14 (Leeds) · SPORT1/DAZN
 LOCATION:Leeds\, First Direct Arena
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 Leeds\, First Direct Arena\n\nℹ️ Uhrzeit vorläufig (üblich
+ es Session-Schema). Genauen Spielplan kurz vor Turnierbeginn prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:fd7e9211851a@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270507T130000
 DTEND;TZID=Europe/Berlin:20270507T170000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET8 Austrian Darts Open: Tag 1 (Nachmittag) – DAZN
+SUMMARY:🎯 ET8 Austrian Darts Open · Tag 1 (Nachmittag) · DAZN
 LOCATION:Graz\, Stadthalle
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Graz\, Stadthalle\n\nℹ️ Sessions laut PDC
+  Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ortszeit 
+ = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Free-TV 
+ – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:5be391f704df@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270507T190000
 DTEND;TZID=Europe/Berlin:20270507T230000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET8 Austrian Darts Open: Tag 1 (Abend) – DAZN
+SUMMARY:🎯 ET8 Austrian Darts Open · Tag 1 (Abend) · DAZN
 LOCATION:Graz\, Stadthalle
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Graz\, Stadthalle\n\nℹ️ Sessions laut PDC
+  Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ortszeit 
+ = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Free-TV 
+ – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:f763d0a3be5a@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270508T130000
 DTEND;TZID=Europe/Berlin:20270508T170000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET8 Austrian Darts Open: Tag 2 (Nachmittag) – DAZN
+SUMMARY:🎯 ET8 Austrian Darts Open · Tag 2 (Nachmittag) · DAZN
 LOCATION:Graz\, Stadthalle
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Graz\, Stadthalle\n\nℹ️ Sessions laut PDC
+  Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ortszeit 
+ = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Free-TV 
+ – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:1a16aa6f3f76@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270508T190000
 DTEND;TZID=Europe/Berlin:20270508T230000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET8 Austrian Darts Open: Tag 2 (Abend) – DAZN
+SUMMARY:🎯 ET8 Austrian Darts Open · Tag 2 (Abend) · DAZN
 LOCATION:Graz\, Stadthalle
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Graz\, Stadthalle\n\nℹ️ Sessions laut PDC
+  Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ortszeit 
+ = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Free-TV 
+ – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:c881b1e0b094@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270509T120000
 DTEND;TZID=Europe/Berlin:20270509T160000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET8 Austrian Darts Open: Finaltag (Nachmittag) – DAZN
+SUMMARY:🎯 ET8 Austrian Darts Open · Finaltag (Nachmittag) · DAZN
 LOCATION:Graz\, Stadthalle
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Graz\, Stadthalle\n\nℹ️ Sessions laut PDC
+  Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ortszeit 
+ = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Free-TV 
+ – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:b91674c2d426@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270509T180000
 DTEND;TZID=Europe/Berlin:20270509T220000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET8 Austrian Darts Open: Finaltag (Abend) – DAZN
+SUMMARY:🎯 ET8 Austrian Darts Open · Finaltag (Abend) · DAZN
 LOCATION:Graz\, Stadthalle
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Graz\, Stadthalle\n\nℹ️ Sessions laut PDC
+  Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ortszeit 
+ = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Free-TV 
+ – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:6003937abac5@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270513T200000
 DTEND;TZID=Europe/Berlin:20270513T233000
 TRANSP:OPAQUE
-SUMMARY:🎯 Premier League Darts – Abend 15 (Aberdeen) – SPORT1/DAZN
+SUMMARY:🎯 Premier League Darts · Abend 15 (Aberdeen) · SPORT1/DAZN
 LOCATION:Aberdeen\, P&J Live
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 Aberdeen\, P&J Live\n\nℹ️ Uhrzeit vorläufig (übliches Sess
+ ion-Schema). Genauen Spielplan kurz vor Turnierbeginn prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:457616685f2a@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270520T200000
 DTEND;TZID=Europe/Berlin:20270520T233000
 TRANSP:OPAQUE
-SUMMARY:🎯 Premier League Darts – Abend 16 (Sheffield) – SPORT1/DAZN
+SUMMARY:🎯 Premier League Darts · Abend 16 (Sheffield) · SPORT1/DAZN
 LOCATION:Sheffield\, Utilita Arena
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 Sheffield\, Utilita Arena\n\nℹ️ Uhrzeit vorläufig (übliche
+ s Session-Schema). Genauen Spielplan kurz vor Turnierbeginn prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:c6d21bdb4529@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270521T130000
 DTEND;TZID=Europe/Berlin:20270521T170000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET9 Czech Darts Open: Tag 1 (Nachmittag) – DAZN
+SUMMARY:🎯 ET9 Czech Darts Open · Tag 1 (Nachmittag) · DAZN
 LOCATION:Prag\, PVA Expo
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Prag\, PVA Expo\n\nℹ️ Sessions laut PDC E
+ urope-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ortszeit = 
+ deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Free-TV –
+  welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:f29e72ee95d3@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270521T190000
 DTEND;TZID=Europe/Berlin:20270521T230000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET9 Czech Darts Open: Tag 1 (Abend) – DAZN
+SUMMARY:🎯 ET9 Czech Darts Open · Tag 1 (Abend) · DAZN
 LOCATION:Prag\, PVA Expo
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Prag\, PVA Expo\n\nℹ️ Sessions laut PDC E
+ urope-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ortszeit = 
+ deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Free-TV –
+  welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:436966d5fab2@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270522T130000
 DTEND;TZID=Europe/Berlin:20270522T170000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET9 Czech Darts Open: Tag 2 (Nachmittag) – DAZN
+SUMMARY:🎯 ET9 Czech Darts Open · Tag 2 (Nachmittag) · DAZN
 LOCATION:Prag\, PVA Expo
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Prag\, PVA Expo\n\nℹ️ Sessions laut PDC E
+ urope-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ortszeit = 
+ deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Free-TV –
+  welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:5bb8a8be45d0@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270522T190000
 DTEND;TZID=Europe/Berlin:20270522T230000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET9 Czech Darts Open: Tag 2 (Abend) – DAZN
+SUMMARY:🎯 ET9 Czech Darts Open · Tag 2 (Abend) · DAZN
 LOCATION:Prag\, PVA Expo
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Prag\, PVA Expo\n\nℹ️ Sessions laut PDC E
+ urope-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ortszeit = 
+ deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Free-TV –
+  welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:f51aa15f58c3@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270523T120000
 DTEND;TZID=Europe/Berlin:20270523T160000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET9 Czech Darts Open: Finaltag (Nachmittag) – DAZN
+SUMMARY:🎯 ET9 Czech Darts Open · Finaltag (Nachmittag) · DAZN
 LOCATION:Prag\, PVA Expo
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Prag\, PVA Expo\n\nℹ️ Sessions laut PDC E
+ urope-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ortszeit = 
+ deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Free-TV –
+  welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:bf831fdffde1@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270523T180000
 DTEND;TZID=Europe/Berlin:20270523T220000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET9 Czech Darts Open: Finaltag (Abend) – DAZN
+SUMMARY:🎯 ET9 Czech Darts Open · Finaltag (Abend) · DAZN
 LOCATION:Prag\, PVA Expo
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Prag\, PVA Expo\n\nℹ️ Sessions laut PDC E
+ urope-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ortszeit = 
+ deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Free-TV –
+  welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:d71a76dca271@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270527T200000
 DTEND;TZID=Europe/Berlin:20270528T000000
 TRANSP:OPAQUE
-SUMMARY:🏆 Premier League Darts – FINALS NIGHT (London) – SPORT1/DAZN
+SUMMARY:🏆 Premier League Darts · FINALS NIGHT (London) · SPORT1/DAZN
 LOCATION:The O2\, London
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 The O2\, London\n\nℹ️ Uhrzeit vorläufig (übliches Session-
+ Schema). Genauen Spielplan kurz vor Turnierbeginn prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:5bdb5224f257@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270610T190000
 DTEND;TZID=Europe/Berlin:20270610T230000
 TRANSP:OPAQUE
-SUMMARY:🎯 World Cup of Darts: Gruppenphase – ProSieben/Joyn/DAZN
+SUMMARY:🎯 World Cup of Darts · Gruppenphase · ProSieben/Joyn/DAZN
 LOCATION:Eissporthalle\, Frankfurt
-DESCRIPTION:TV/Stream (DE): ProSiebenSat.1 / Joyn (Free-TV) · DAZN (alle S
- essions)\nUhrzeit vorläufig (übliches Session-Schema). Genauen Spielplan
-  kurz vor Turnierbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• ProSiebenSat.1 / Joyn (Free-TV)\n• DAZN
+  (alle Sessions)\n\n📍 Eissporthalle\, Frankfurt\n\nℹ️ Uhrzeit vorl
+ äufig (übliches Session-Schema). Genauen Spielplan kurz vor Turnierbegin
+ n prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:ecf0b9bbdf2c@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270611T190000
 DTEND;TZID=Europe/Berlin:20270611T230000
 TRANSP:OPAQUE
-SUMMARY:🎯 World Cup of Darts: Gruppenphase – ProSieben/Joyn/DAZN
+SUMMARY:🎯 World Cup of Darts · Gruppenphase · ProSieben/Joyn/DAZN
 LOCATION:Eissporthalle\, Frankfurt
-DESCRIPTION:TV/Stream (DE): ProSiebenSat.1 / Joyn (Free-TV) · DAZN (alle S
- essions)\nUhrzeit vorläufig (übliches Session-Schema). Genauen Spielplan
-  kurz vor Turnierbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• ProSiebenSat.1 / Joyn (Free-TV)\n• DAZN
+  (alle Sessions)\n\n📍 Eissporthalle\, Frankfurt\n\nℹ️ Uhrzeit vorl
+ äufig (übliches Session-Schema). Genauen Spielplan kurz vor Turnierbegin
+ n prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:6c94d4c929d9@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270612T130000
 DTEND;TZID=Europe/Berlin:20270612T170000
 TRANSP:OPAQUE
-SUMMARY:🎯 World Cup of Darts: Achtelfinale (Nachmittag) – ProSieben/Jo
- yn/DAZN
+SUMMARY:🎯 World Cup of Darts · Achtelfinale (Nachmittag) · ProSieben/J
+ oyn/DAZN
 LOCATION:Eissporthalle\, Frankfurt
-DESCRIPTION:TV/Stream (DE): ProSiebenSat.1 / Joyn (Free-TV) · DAZN (alle S
- essions)\nUhrzeit vorläufig (übliches Session-Schema). Genauen Spielplan
-  kurz vor Turnierbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• ProSiebenSat.1 / Joyn (Free-TV)\n• DAZN
+  (alle Sessions)\n\n📍 Eissporthalle\, Frankfurt\n\nℹ️ Uhrzeit vorl
+ äufig (übliches Session-Schema). Genauen Spielplan kurz vor Turnierbegin
+ n prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:54f7398710af@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270612T190000
 DTEND;TZID=Europe/Berlin:20270612T230000
 TRANSP:OPAQUE
-SUMMARY:🎯 World Cup of Darts: Achtelfinale (Abend) – ProSieben/Joyn/DA
- ZN
+SUMMARY:🎯 World Cup of Darts · Achtelfinale (Abend) · ProSieben/Joyn/D
+ AZN
 LOCATION:Eissporthalle\, Frankfurt
-DESCRIPTION:TV/Stream (DE): ProSiebenSat.1 / Joyn (Free-TV) · DAZN (alle S
- essions)\nUhrzeit vorläufig (übliches Session-Schema). Genauen Spielplan
-  kurz vor Turnierbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• ProSiebenSat.1 / Joyn (Free-TV)\n• DAZN
+  (alle Sessions)\n\n📍 Eissporthalle\, Frankfurt\n\nℹ️ Uhrzeit vorl
+ äufig (übliches Session-Schema). Genauen Spielplan kurz vor Turnierbegin
+ n prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:2931fbc602dd@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270613T130000
 DTEND;TZID=Europe/Berlin:20270613T170000
 TRANSP:OPAQUE
-SUMMARY:🎯 World Cup of Darts: Viertelfinale bis Finale (Nachmittag) – 
- ProSieben/Joyn/DAZN
+SUMMARY:🎯 World Cup of Darts · Viertelfinale bis Finale (Nachmittag) ·
+  ProSieben/Joyn/DAZN
 LOCATION:Eissporthalle\, Frankfurt
-DESCRIPTION:TV/Stream (DE): ProSiebenSat.1 / Joyn (Free-TV) · DAZN (alle S
- essions)\nUhrzeit vorläufig (übliches Session-Schema). Genauen Spielplan
-  kurz vor Turnierbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• ProSiebenSat.1 / Joyn (Free-TV)\n• DAZN
+  (alle Sessions)\n\n📍 Eissporthalle\, Frankfurt\n\nℹ️ Uhrzeit vorl
+ äufig (übliches Session-Schema). Genauen Spielplan kurz vor Turnierbegin
+ n prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:e8499ea1905e@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270613T190000
 DTEND;TZID=Europe/Berlin:20270613T230000
 TRANSP:OPAQUE
-SUMMARY:🎯 World Cup of Darts: Viertelfinale bis Finale (Abend) – ProSi
- eben/Joyn/DAZN
+SUMMARY:🎯 World Cup of Darts · Viertelfinale bis Finale (Abend) · ProS
+ ieben/Joyn/DAZN
 LOCATION:Eissporthalle\, Frankfurt
-DESCRIPTION:TV/Stream (DE): ProSiebenSat.1 / Joyn (Free-TV) · DAZN (alle S
- essions)\nUhrzeit vorläufig (übliches Session-Schema). Genauen Spielplan
-  kurz vor Turnierbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• ProSiebenSat.1 / Joyn (Free-TV)\n• DAZN
+  (alle Sessions)\n\n📍 Eissporthalle\, Frankfurt\n\nℹ️ Uhrzeit vorl
+ äufig (übliches Session-Schema). Genauen Spielplan kurz vor Turnierbegin
+ n prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:ce76dfd95488@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270618T130000
 DTEND;TZID=Europe/Berlin:20270618T170000
 TRANSP:OPAQUE
-SUMMARY:🎯 European Open: Tag 1 (Nachmittag) – DAZN
+SUMMARY:🎯 European Open · Tag 1 (Nachmittag) · DAZN
 LOCATION:Salzburg
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · Free-TV-Sender noch nic
- ht bekannt\nUhrzeit vorläufig (übliches Session-Schema). Genauen Spielpl
- an kurz vor Turnierbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• Free-TV-Sender 
+ noch nicht bekannt\n\n📍 Salzburg\n\nℹ️ Uhrzeit vorläufig (übliche
+ s Session-Schema). Genauen Spielplan kurz vor Turnierbeginn prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:5dc65dfe0fad@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270618T190000
 DTEND;TZID=Europe/Berlin:20270618T230000
 TRANSP:OPAQUE
-SUMMARY:🎯 European Open: Tag 1 (Abend) – DAZN
+SUMMARY:🎯 European Open · Tag 1 (Abend) · DAZN
 LOCATION:Salzburg
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · Free-TV-Sender noch nic
- ht bekannt\nUhrzeit vorläufig (übliches Session-Schema). Genauen Spielpl
- an kurz vor Turnierbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• Free-TV-Sender 
+ noch nicht bekannt\n\n📍 Salzburg\n\nℹ️ Uhrzeit vorläufig (übliche
+ s Session-Schema). Genauen Spielplan kurz vor Turnierbeginn prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:3761b28d7fd1@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270619T130000
 DTEND;TZID=Europe/Berlin:20270619T170000
 TRANSP:OPAQUE
-SUMMARY:🎯 European Open: Tag 2 (Nachmittag) – DAZN
+SUMMARY:🎯 European Open · Tag 2 (Nachmittag) · DAZN
 LOCATION:Salzburg
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · Free-TV-Sender noch nic
- ht bekannt\nUhrzeit vorläufig (übliches Session-Schema). Genauen Spielpl
- an kurz vor Turnierbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• Free-TV-Sender 
+ noch nicht bekannt\n\n📍 Salzburg\n\nℹ️ Uhrzeit vorläufig (übliche
+ s Session-Schema). Genauen Spielplan kurz vor Turnierbeginn prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:fde8cfbf8489@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270619T190000
 DTEND;TZID=Europe/Berlin:20270619T230000
 TRANSP:OPAQUE
-SUMMARY:🎯 European Open: Tag 2 (Abend) – DAZN
+SUMMARY:🎯 European Open · Tag 2 (Abend) · DAZN
 LOCATION:Salzburg
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · Free-TV-Sender noch nic
- ht bekannt\nUhrzeit vorläufig (übliches Session-Schema). Genauen Spielpl
- an kurz vor Turnierbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• Free-TV-Sender 
+ noch nicht bekannt\n\n📍 Salzburg\n\nℹ️ Uhrzeit vorläufig (übliche
+ s Session-Schema). Genauen Spielplan kurz vor Turnierbeginn prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:e1848a79f0e5@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270620T120000
 DTEND;TZID=Europe/Berlin:20270620T160000
 TRANSP:OPAQUE
-SUMMARY:🎯 European Open: Finaltag (Nachmittag) – DAZN
+SUMMARY:🎯 European Open · Finaltag (Nachmittag) · DAZN
 LOCATION:Salzburg
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · Free-TV-Sender noch nic
- ht bekannt\nUhrzeit vorläufig (übliches Session-Schema). Genauen Spielpl
- an kurz vor Turnierbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• Free-TV-Sender 
+ noch nicht bekannt\n\n📍 Salzburg\n\nℹ️ Uhrzeit vorläufig (übliche
+ s Session-Schema). Genauen Spielplan kurz vor Turnierbeginn prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:53a502cacfc9@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270620T180000
 DTEND;TZID=Europe/Berlin:20270620T220000
 TRANSP:OPAQUE
-SUMMARY:🎯 European Open: Finaltag (Abend) – DAZN
+SUMMARY:🎯 European Open · Finaltag (Abend) · DAZN
 LOCATION:Salzburg
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · Free-TV-Sender noch nic
- ht bekannt\nUhrzeit vorläufig (übliches Session-Schema). Genauen Spielpl
- an kurz vor Turnierbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• Free-TV-Sender 
+ noch nicht bekannt\n\n📍 Salzburg\n\nℹ️ Uhrzeit vorläufig (übliche
+ s Session-Schema). Genauen Spielplan kurz vor Turnierbeginn prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:21a26c5e5376@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270709T130000
 DTEND;TZID=Europe/Berlin:20270709T170000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET10 German Darts Open: Tag 1 (Nachmittag) – SPORT1/DAZN
+SUMMARY:🎯 ET10 German Darts Open · Tag 1 (Nachmittag) · SPORT1/DAZN
 LOCATION:Leverkusen\, Ostermann-Arena
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nSessi
- ons laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:0
- 0 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events 
- im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 Leverkusen\, Ostermann-Arena\n\nℹ️ Sessions laut PDC Europe-
+ Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ortszeit = deutsc
+ he Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Free-TV – welch
+ e\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:7122a2140834@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270709T190000
 DTEND;TZID=Europe/Berlin:20270709T230000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET10 German Darts Open: Tag 1 (Abend) – SPORT1/DAZN
+SUMMARY:🎯 ET10 German Darts Open · Tag 1 (Abend) · SPORT1/DAZN
 LOCATION:Leverkusen\, Ostermann-Arena
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nSessi
- ons laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:0
- 0 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events 
- im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 Leverkusen\, Ostermann-Arena\n\nℹ️ Sessions laut PDC Europe-
+ Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ortszeit = deutsc
+ he Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Free-TV – welch
+ e\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:06f8d5d19840@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270710T130000
 DTEND;TZID=Europe/Berlin:20270710T170000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET10 German Darts Open: Tag 2 (Nachmittag) – SPORT1/DAZN
+SUMMARY:🎯 ET10 German Darts Open · Tag 2 (Nachmittag) · SPORT1/DAZN
 LOCATION:Leverkusen\, Ostermann-Arena
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nSessi
- ons laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:0
- 0 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events 
- im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 Leverkusen\, Ostermann-Arena\n\nℹ️ Sessions laut PDC Europe-
+ Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ortszeit = deutsc
+ he Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Free-TV – welch
+ e\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:1f82ad950335@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270710T190000
 DTEND;TZID=Europe/Berlin:20270710T230000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET10 German Darts Open: Tag 2 (Abend) – SPORT1/DAZN
+SUMMARY:🎯 ET10 German Darts Open · Tag 2 (Abend) · SPORT1/DAZN
 LOCATION:Leverkusen\, Ostermann-Arena
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nSessi
- ons laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:0
- 0 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events 
- im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 Leverkusen\, Ostermann-Arena\n\nℹ️ Sessions laut PDC Europe-
+ Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ortszeit = deutsc
+ he Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Free-TV – welch
+ e\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:295d7f32f867@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270711T120000
 DTEND;TZID=Europe/Berlin:20270711T160000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET10 German Darts Open: Finaltag (Nachmittag) – SPORT1/DAZN
+SUMMARY:🎯 ET10 German Darts Open · Finaltag (Nachmittag) · SPORT1/DAZN
 LOCATION:Leverkusen\, Ostermann-Arena
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nSessi
- ons laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:0
- 0 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events 
- im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 Leverkusen\, Ostermann-Arena\n\nℹ️ Sessions laut PDC Europe-
+ Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ortszeit = deutsc
+ he Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Free-TV – welch
+ e\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:e6323ba19855@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270711T180000
 DTEND;TZID=Europe/Berlin:20270711T220000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET10 German Darts Open: Finaltag (Abend) – SPORT1/DAZN
+SUMMARY:🎯 ET10 German Darts Open · Finaltag (Abend) · SPORT1/DAZN
 LOCATION:Leverkusen\, Ostermann-Arena
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nSessi
- ons laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:0
- 0 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events 
- im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 Leverkusen\, Ostermann-Arena\n\nℹ️ Sessions laut PDC Europe-
+ Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ortszeit = deutsc
+ he Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Free-TV – welch
+ e\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:4c2a7e9f5582@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270717T140000
 DTEND;TZID=Europe/Berlin:20270717T180000
 TRANSP:OPAQUE
-SUMMARY:🎯 World Matchplay: 1. Runde (Nachmittag) – ProSieben/Joyn/DAZN
+SUMMARY:🎯 World Matchplay · 1. Runde (Nachmittag) · ProSieben/Joyn/DAZ
+ N
 LOCATION:Winter Gardens\, Blackpool
-DESCRIPTION:TV/Stream (DE): ProSiebenSat.1 / Joyn (Free-TV) · DAZN (alle S
- essions)\nUhrzeit vorläufig (übliches Session-Schema). Genauen Spielplan
-  kurz vor Turnierbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• ProSiebenSat.1 / Joyn (Free-TV)\n• DAZN
+  (alle Sessions)\n\n📍 Winter Gardens\, Blackpool\n\nℹ️ Uhrzeit vorl
+ äufig (übliches Session-Schema). Genauen Spielplan kurz vor Turnierbegin
+ n prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:a5ab1acada12@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270717T200000
 DTEND;TZID=Europe/Berlin:20270718T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 World Matchplay: 1. Runde (Abend) – ProSieben/Joyn/DAZN
+SUMMARY:🎯 World Matchplay · 1. Runde (Abend) · ProSieben/Joyn/DAZN
 LOCATION:Winter Gardens\, Blackpool
-DESCRIPTION:TV/Stream (DE): ProSiebenSat.1 / Joyn (Free-TV) · DAZN (alle S
- essions)\nUhrzeit vorläufig (übliches Session-Schema). Genauen Spielplan
-  kurz vor Turnierbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• ProSiebenSat.1 / Joyn (Free-TV)\n• DAZN
+  (alle Sessions)\n\n📍 Winter Gardens\, Blackpool\n\nℹ️ Uhrzeit vorl
+ äufig (übliches Session-Schema). Genauen Spielplan kurz vor Turnierbegin
+ n prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:9d3117bac798@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270718T140000
 DTEND;TZID=Europe/Berlin:20270718T180000
 TRANSP:OPAQUE
-SUMMARY:🎯 World Matchplay: 1. Runde (Nachmittag) – ProSieben/Joyn/DAZN
+SUMMARY:🎯 World Matchplay · 1. Runde (Nachmittag) · ProSieben/Joyn/DAZ
+ N
 LOCATION:Winter Gardens\, Blackpool
-DESCRIPTION:TV/Stream (DE): ProSiebenSat.1 / Joyn (Free-TV) · DAZN (alle S
- essions)\nUhrzeit vorläufig (übliches Session-Schema). Genauen Spielplan
-  kurz vor Turnierbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• ProSiebenSat.1 / Joyn (Free-TV)\n• DAZN
+  (alle Sessions)\n\n📍 Winter Gardens\, Blackpool\n\nℹ️ Uhrzeit vorl
+ äufig (übliches Session-Schema). Genauen Spielplan kurz vor Turnierbegin
+ n prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:28fc91ac540d@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270718T200000
 DTEND;TZID=Europe/Berlin:20270719T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 World Matchplay: 1. Runde (Abend) – ProSieben/Joyn/DAZN
+SUMMARY:🎯 World Matchplay · 1. Runde (Abend) · ProSieben/Joyn/DAZN
 LOCATION:Winter Gardens\, Blackpool
-DESCRIPTION:TV/Stream (DE): ProSiebenSat.1 / Joyn (Free-TV) · DAZN (alle S
- essions)\nUhrzeit vorläufig (übliches Session-Schema). Genauen Spielplan
-  kurz vor Turnierbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• ProSiebenSat.1 / Joyn (Free-TV)\n• DAZN
+  (alle Sessions)\n\n📍 Winter Gardens\, Blackpool\n\nℹ️ Uhrzeit vorl
+ äufig (übliches Session-Schema). Genauen Spielplan kurz vor Turnierbegin
+ n prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:a5057ca82377@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270719T200000
 DTEND;TZID=Europe/Berlin:20270720T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 World Matchplay: 1. Runde – ProSieben/Joyn/DAZN
+SUMMARY:🎯 World Matchplay · 1. Runde · ProSieben/Joyn/DAZN
 LOCATION:Winter Gardens\, Blackpool
-DESCRIPTION:TV/Stream (DE): ProSiebenSat.1 / Joyn (Free-TV) · DAZN (alle S
- essions)\nUhrzeit vorläufig (übliches Session-Schema). Genauen Spielplan
-  kurz vor Turnierbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• ProSiebenSat.1 / Joyn (Free-TV)\n• DAZN
+  (alle Sessions)\n\n📍 Winter Gardens\, Blackpool\n\nℹ️ Uhrzeit vorl
+ äufig (übliches Session-Schema). Genauen Spielplan kurz vor Turnierbegin
+ n prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:40b8534bcf60@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270720T200000
 DTEND;TZID=Europe/Berlin:20270721T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 World Matchplay: 1. Runde – ProSieben/Joyn/DAZN
+SUMMARY:🎯 World Matchplay · 1. Runde · ProSieben/Joyn/DAZN
 LOCATION:Winter Gardens\, Blackpool
-DESCRIPTION:TV/Stream (DE): ProSiebenSat.1 / Joyn (Free-TV) · DAZN (alle S
- essions)\nUhrzeit vorläufig (übliches Session-Schema). Genauen Spielplan
-  kurz vor Turnierbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• ProSiebenSat.1 / Joyn (Free-TV)\n• DAZN
+  (alle Sessions)\n\n📍 Winter Gardens\, Blackpool\n\nℹ️ Uhrzeit vorl
+ äufig (übliches Session-Schema). Genauen Spielplan kurz vor Turnierbegin
+ n prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:f333d722c889@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270721T200000
 DTEND;TZID=Europe/Berlin:20270722T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 World Matchplay: 2. Runde – ProSieben/Joyn/DAZN
+SUMMARY:🎯 World Matchplay · 2. Runde · ProSieben/Joyn/DAZN
 LOCATION:Winter Gardens\, Blackpool
-DESCRIPTION:TV/Stream (DE): ProSiebenSat.1 / Joyn (Free-TV) · DAZN (alle S
- essions)\nUhrzeit vorläufig (übliches Session-Schema). Genauen Spielplan
-  kurz vor Turnierbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• ProSiebenSat.1 / Joyn (Free-TV)\n• DAZN
+  (alle Sessions)\n\n📍 Winter Gardens\, Blackpool\n\nℹ️ Uhrzeit vorl
+ äufig (übliches Session-Schema). Genauen Spielplan kurz vor Turnierbegin
+ n prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:5da54dec8e1c@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270722T200000
 DTEND;TZID=Europe/Berlin:20270723T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 World Matchplay: 2. Runde – ProSieben/Joyn/DAZN
+SUMMARY:🎯 World Matchplay · 2. Runde · ProSieben/Joyn/DAZN
 LOCATION:Winter Gardens\, Blackpool
-DESCRIPTION:TV/Stream (DE): ProSiebenSat.1 / Joyn (Free-TV) · DAZN (alle S
- essions)\nUhrzeit vorläufig (übliches Session-Schema). Genauen Spielplan
-  kurz vor Turnierbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• ProSiebenSat.1 / Joyn (Free-TV)\n• DAZN
+  (alle Sessions)\n\n📍 Winter Gardens\, Blackpool\n\nℹ️ Uhrzeit vorl
+ äufig (übliches Session-Schema). Genauen Spielplan kurz vor Turnierbegin
+ n prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:c1b4da164179@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270723T200000
 DTEND;TZID=Europe/Berlin:20270724T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 World Matchplay: Viertelfinale – ProSieben/Joyn/DAZN
+SUMMARY:🎯 World Matchplay · Viertelfinale · ProSieben/Joyn/DAZN
 LOCATION:Winter Gardens\, Blackpool
-DESCRIPTION:TV/Stream (DE): ProSiebenSat.1 / Joyn (Free-TV) · DAZN (alle S
- essions)\nUhrzeit vorläufig (übliches Session-Schema). Genauen Spielplan
-  kurz vor Turnierbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• ProSiebenSat.1 / Joyn (Free-TV)\n• DAZN
+  (alle Sessions)\n\n📍 Winter Gardens\, Blackpool\n\nℹ️ Uhrzeit vorl
+ äufig (übliches Session-Schema). Genauen Spielplan kurz vor Turnierbegin
+ n prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:9a789aa38cb2@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270724T200000
 DTEND;TZID=Europe/Berlin:20270725T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 World Matchplay: Viertelfinale – ProSieben/Joyn/DAZN
+SUMMARY:🎯 World Matchplay · Viertelfinale · ProSieben/Joyn/DAZN
 LOCATION:Winter Gardens\, Blackpool
-DESCRIPTION:TV/Stream (DE): ProSiebenSat.1 / Joyn (Free-TV) · DAZN (alle S
- essions)\nUhrzeit vorläufig (übliches Session-Schema). Genauen Spielplan
-  kurz vor Turnierbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• ProSiebenSat.1 / Joyn (Free-TV)\n• DAZN
+  (alle Sessions)\n\n📍 Winter Gardens\, Blackpool\n\nℹ️ Uhrzeit vorl
+ äufig (übliches Session-Schema). Genauen Spielplan kurz vor Turnierbegin
+ n prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:3de3b164dd40@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270725T140000
 DTEND;TZID=Europe/Berlin:20270725T180000
 TRANSP:OPAQUE
-SUMMARY:🎯 World Matchplay: Halbfinale & Finale (Nachmittag) – ProSiebe
- n/Joyn/DAZN
+SUMMARY:🎯 World Matchplay · Halbfinale & Finale (Nachmittag) · ProSieb
+ en/Joyn/DAZN
 LOCATION:Winter Gardens\, Blackpool
-DESCRIPTION:TV/Stream (DE): ProSiebenSat.1 / Joyn (Free-TV) · DAZN (alle S
- essions)\nUhrzeit vorläufig (übliches Session-Schema). Genauen Spielplan
-  kurz vor Turnierbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• ProSiebenSat.1 / Joyn (Free-TV)\n• DAZN
+  (alle Sessions)\n\n📍 Winter Gardens\, Blackpool\n\nℹ️ Uhrzeit vorl
+ äufig (übliches Session-Schema). Genauen Spielplan kurz vor Turnierbegin
+ n prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:7054ced06b78@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270725T200000
 DTEND;TZID=Europe/Berlin:20270726T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 World Matchplay: Halbfinale & Finale (Abend) – ProSieben/Joy
- n/DAZN
+SUMMARY:🎯 World Matchplay · Halbfinale & Finale (Abend) · ProSieben/Jo
+ yn/DAZN
 LOCATION:Winter Gardens\, Blackpool
-DESCRIPTION:TV/Stream (DE): ProSiebenSat.1 / Joyn (Free-TV) · DAZN (alle S
- essions)\nUhrzeit vorläufig (übliches Session-Schema). Genauen Spielplan
-  kurz vor Turnierbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• ProSiebenSat.1 / Joyn (Free-TV)\n• DAZN
+  (alle Sessions)\n\n📍 Winter Gardens\, Blackpool\n\nℹ️ Uhrzeit vorl
+ äufig (übliches Session-Schema). Genauen Spielplan kurz vor Turnierbegin
+ n prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:347473701702@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270827T130000
 DTEND;TZID=Europe/Berlin:20270827T170000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET11 Slovak Darts Open: Tag 1 (Nachmittag) – DAZN
+SUMMARY:🎯 ET11 Slovak Darts Open · Tag 1 (Nachmittag) · DAZN
 LOCATION:Bratislava\, Incheba Expo
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Bratislava\, Incheba Expo\n\nℹ️ Sessions 
+ laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (O
+ rtszeit = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im F
+ ree-TV – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:20b50ab9d30e@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270827T190000
 DTEND;TZID=Europe/Berlin:20270827T230000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET11 Slovak Darts Open: Tag 1 (Abend) – DAZN
+SUMMARY:🎯 ET11 Slovak Darts Open · Tag 1 (Abend) · DAZN
 LOCATION:Bratislava\, Incheba Expo
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Bratislava\, Incheba Expo\n\nℹ️ Sessions 
+ laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (O
+ rtszeit = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im F
+ ree-TV – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:c0da2351c9e4@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270828T130000
 DTEND;TZID=Europe/Berlin:20270828T170000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET11 Slovak Darts Open: Tag 2 (Nachmittag) – DAZN
+SUMMARY:🎯 ET11 Slovak Darts Open · Tag 2 (Nachmittag) · DAZN
 LOCATION:Bratislava\, Incheba Expo
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Bratislava\, Incheba Expo\n\nℹ️ Sessions 
+ laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (O
+ rtszeit = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im F
+ ree-TV – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:58d7b3327a9c@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270828T190000
 DTEND;TZID=Europe/Berlin:20270828T230000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET11 Slovak Darts Open: Tag 2 (Abend) – DAZN
+SUMMARY:🎯 ET11 Slovak Darts Open · Tag 2 (Abend) · DAZN
 LOCATION:Bratislava\, Incheba Expo
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Bratislava\, Incheba Expo\n\nℹ️ Sessions 
+ laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (O
+ rtszeit = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im F
+ ree-TV – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:34ea661249ad@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270829T120000
 DTEND;TZID=Europe/Berlin:20270829T160000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET11 Slovak Darts Open: Finaltag (Nachmittag) – DAZN
+SUMMARY:🎯 ET11 Slovak Darts Open · Finaltag (Nachmittag) · DAZN
 LOCATION:Bratislava\, Incheba Expo
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Bratislava\, Incheba Expo\n\nℹ️ Sessions 
+ laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (O
+ rtszeit = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im F
+ ree-TV – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:978a2c451f17@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270829T180000
 DTEND;TZID=Europe/Berlin:20270829T220000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET11 Slovak Darts Open: Finaltag (Abend) – DAZN
+SUMMARY:🎯 ET11 Slovak Darts Open · Finaltag (Abend) · DAZN
 LOCATION:Bratislava\, Incheba Expo
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Bratislava\, Incheba Expo\n\nℹ️ Sessions 
+ laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (O
+ rtszeit = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im F
+ ree-TV – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:2a3f69e2a8bc@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270903T130000
 DTEND;TZID=Europe/Berlin:20270903T170000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET12 Belgian Darts Open: Tag 1 (Nachmittag) – DAZN
+SUMMARY:🎯 ET12 Belgian Darts Open · Tag 1 (Nachmittag) · DAZN
 LOCATION:Gent\, Flanders Expo
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Gent\, Flanders Expo\n\nℹ️ Sessions laut 
+ PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ortsze
+ it = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Free-T
+ V – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:384fc98e6edd@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270903T190000
 DTEND;TZID=Europe/Berlin:20270903T230000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET12 Belgian Darts Open: Tag 1 (Abend) – DAZN
+SUMMARY:🎯 ET12 Belgian Darts Open · Tag 1 (Abend) · DAZN
 LOCATION:Gent\, Flanders Expo
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Gent\, Flanders Expo\n\nℹ️ Sessions laut 
+ PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ortsze
+ it = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Free-T
+ V – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:bb1a2e9b3af9@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270904T130000
 DTEND;TZID=Europe/Berlin:20270904T170000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET12 Belgian Darts Open: Tag 2 (Nachmittag) – DAZN
+SUMMARY:🎯 ET12 Belgian Darts Open · Tag 2 (Nachmittag) · DAZN
 LOCATION:Gent\, Flanders Expo
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Gent\, Flanders Expo\n\nℹ️ Sessions laut 
+ PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ortsze
+ it = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Free-T
+ V – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:ee27a2253d24@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270904T190000
 DTEND;TZID=Europe/Berlin:20270904T230000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET12 Belgian Darts Open: Tag 2 (Abend) – DAZN
+SUMMARY:🎯 ET12 Belgian Darts Open · Tag 2 (Abend) · DAZN
 LOCATION:Gent\, Flanders Expo
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Gent\, Flanders Expo\n\nℹ️ Sessions laut 
+ PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ortsze
+ it = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Free-T
+ V – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:ae74c3d8e91e@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270905T120000
 DTEND;TZID=Europe/Berlin:20270905T160000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET12 Belgian Darts Open: Finaltag (Nachmittag) – DAZN
+SUMMARY:🎯 ET12 Belgian Darts Open · Finaltag (Nachmittag) · DAZN
 LOCATION:Gent\, Flanders Expo
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Gent\, Flanders Expo\n\nℹ️ Sessions laut 
+ PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ortsze
+ it = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Free-T
+ V – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:aef0a7ecff31@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270905T180000
 DTEND;TZID=Europe/Berlin:20270905T220000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET12 Belgian Darts Open: Finaltag (Abend) – DAZN
+SUMMARY:🎯 ET12 Belgian Darts Open · Finaltag (Abend) · DAZN
 LOCATION:Gent\, Flanders Expo
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Gent\, Flanders Expo\n\nℹ️ Sessions laut 
+ PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ortsze
+ it = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Free-T
+ V – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:f9ae1320bacc@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270910T130000
 DTEND;TZID=Europe/Berlin:20270910T170000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET13 Swiss Darts Trophy: Tag 1 (Nachmittag) – DAZN
+SUMMARY:🎯 ET13 Swiss Darts Trophy · Tag 1 (Nachmittag) · DAZN
 LOCATION:Basel\, St. Jakobshalle
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Basel\, St. Jakobshalle\n\nℹ️ Sessions la
+ ut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ort
+ szeit = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Fre
+ e-TV – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:2ab2b47b99fe@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270910T190000
 DTEND;TZID=Europe/Berlin:20270910T230000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET13 Swiss Darts Trophy: Tag 1 (Abend) – DAZN
+SUMMARY:🎯 ET13 Swiss Darts Trophy · Tag 1 (Abend) · DAZN
 LOCATION:Basel\, St. Jakobshalle
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Basel\, St. Jakobshalle\n\nℹ️ Sessions la
+ ut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ort
+ szeit = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Fre
+ e-TV – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:fce7ae87a4a2@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270911T130000
 DTEND;TZID=Europe/Berlin:20270911T170000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET13 Swiss Darts Trophy: Tag 2 (Nachmittag) – DAZN
+SUMMARY:🎯 ET13 Swiss Darts Trophy · Tag 2 (Nachmittag) · DAZN
 LOCATION:Basel\, St. Jakobshalle
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Basel\, St. Jakobshalle\n\nℹ️ Sessions la
+ ut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ort
+ szeit = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Fre
+ e-TV – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:1118ddf5f6b1@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270911T190000
 DTEND;TZID=Europe/Berlin:20270911T230000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET13 Swiss Darts Trophy: Tag 2 (Abend) – DAZN
+SUMMARY:🎯 ET13 Swiss Darts Trophy · Tag 2 (Abend) · DAZN
 LOCATION:Basel\, St. Jakobshalle
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Basel\, St. Jakobshalle\n\nℹ️ Sessions la
+ ut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ort
+ szeit = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Fre
+ e-TV – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:4420e5fa2fdd@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270912T120000
 DTEND;TZID=Europe/Berlin:20270912T160000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET13 Swiss Darts Trophy: Finaltag (Nachmittag) – DAZN
+SUMMARY:🎯 ET13 Swiss Darts Trophy · Finaltag (Nachmittag) · DAZN
 LOCATION:Basel\, St. Jakobshalle
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Basel\, St. Jakobshalle\n\nℹ️ Sessions la
+ ut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ort
+ szeit = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Fre
+ e-TV – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:3238b2250bff@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270912T180000
 DTEND;TZID=Europe/Berlin:20270912T220000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET13 Swiss Darts Trophy: Finaltag (Abend) – DAZN
+SUMMARY:🎯 ET13 Swiss Darts Trophy · Finaltag (Abend) · DAZN
 LOCATION:Basel\, St. Jakobshalle
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Basel\, St. Jakobshalle\n\nℹ️ Sessions la
+ ut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ort
+ szeit = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Fre
+ e-TV – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:640f714aeeaf@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270927T200000
 DTEND;TZID=Europe/Berlin:20270928T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 World Grand Prix: 1. Runde – SPORT1/DAZN
+SUMMARY:🎯 World Grand Prix · 1. Runde · SPORT1/DAZN
 LOCATION:Morningside Arena\, Leicester
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 Morningside Arena\, Leicester\n\nℹ️ Uhrzeit vorläufig (übl
+ iches Session-Schema). Genauen Spielplan kurz vor Turnierbeginn prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:c07f78effa85@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270928T200000
 DTEND;TZID=Europe/Berlin:20270929T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 World Grand Prix: 1. Runde – SPORT1/DAZN
+SUMMARY:🎯 World Grand Prix · 1. Runde · SPORT1/DAZN
 LOCATION:Morningside Arena\, Leicester
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 Morningside Arena\, Leicester\n\nℹ️ Uhrzeit vorläufig (übl
+ iches Session-Schema). Genauen Spielplan kurz vor Turnierbeginn prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:e6b0892487c2@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270929T200000
 DTEND;TZID=Europe/Berlin:20270930T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 World Grand Prix: 2. Runde – SPORT1/DAZN
+SUMMARY:🎯 World Grand Prix · 2. Runde · SPORT1/DAZN
 LOCATION:Morningside Arena\, Leicester
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 Morningside Arena\, Leicester\n\nℹ️ Uhrzeit vorläufig (übl
+ iches Session-Schema). Genauen Spielplan kurz vor Turnierbeginn prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:8d27f9fda825@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20270930T200000
 DTEND;TZID=Europe/Berlin:20271001T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 World Grand Prix: 2. Runde – SPORT1/DAZN
+SUMMARY:🎯 World Grand Prix · 2. Runde · SPORT1/DAZN
 LOCATION:Morningside Arena\, Leicester
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 Morningside Arena\, Leicester\n\nℹ️ Uhrzeit vorläufig (übl
+ iches Session-Schema). Genauen Spielplan kurz vor Turnierbeginn prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:fa73be096f8e@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20271001T200000
 DTEND;TZID=Europe/Berlin:20271002T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 World Grand Prix: Viertelfinale – SPORT1/DAZN
+SUMMARY:🎯 World Grand Prix · Viertelfinale · SPORT1/DAZN
 LOCATION:Morningside Arena\, Leicester
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 Morningside Arena\, Leicester\n\nℹ️ Uhrzeit vorläufig (übl
+ iches Session-Schema). Genauen Spielplan kurz vor Turnierbeginn prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:34ad5a1a678f@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20271002T200000
 DTEND;TZID=Europe/Berlin:20271003T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 World Grand Prix: Halbfinale – SPORT1/DAZN
+SUMMARY:🎯 World Grand Prix · Halbfinale · SPORT1/DAZN
 LOCATION:Morningside Arena\, Leicester
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 Morningside Arena\, Leicester\n\nℹ️ Uhrzeit vorläufig (übl
+ iches Session-Schema). Genauen Spielplan kurz vor Turnierbeginn prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:da6649335b3e@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20271003T200000
 DTEND;TZID=Europe/Berlin:20271004T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 World Grand Prix: FINALE – SPORT1/DAZN
+SUMMARY:🏆 World Grand Prix · FINALE · SPORT1/DAZN
 LOCATION:Morningside Arena\, Leicester
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 Morningside Arena\, Leicester\n\nℹ️ Uhrzeit vorläufig (übl
+ iches Session-Schema). Genauen Spielplan kurz vor Turnierbeginn prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:f375b69a586c@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20271008T130000
 DTEND;TZID=Europe/Berlin:20271008T170000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET14 Hungarian Darts Trophy: Tag 1 (Nachmittag) – DAZN
+SUMMARY:🎯 ET14 Hungarian Darts Trophy · Tag 1 (Nachmittag) · DAZN
 LOCATION:Budapest\, MVM Dome
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Budapest\, MVM Dome\n\nℹ️ Sessions laut P
+ DC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ortszei
+ t = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Free-TV
+  – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:caa181503226@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20271008T190000
 DTEND;TZID=Europe/Berlin:20271008T230000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET14 Hungarian Darts Trophy: Tag 1 (Abend) – DAZN
+SUMMARY:🎯 ET14 Hungarian Darts Trophy · Tag 1 (Abend) · DAZN
 LOCATION:Budapest\, MVM Dome
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Budapest\, MVM Dome\n\nℹ️ Sessions laut P
+ DC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ortszei
+ t = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Free-TV
+  – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:88a11df3ed73@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20271009T130000
 DTEND;TZID=Europe/Berlin:20271009T170000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET14 Hungarian Darts Trophy: Tag 2 (Nachmittag) – DAZN
+SUMMARY:🎯 ET14 Hungarian Darts Trophy · Tag 2 (Nachmittag) · DAZN
 LOCATION:Budapest\, MVM Dome
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Budapest\, MVM Dome\n\nℹ️ Sessions laut P
+ DC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ortszei
+ t = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Free-TV
+  – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:78162191bc26@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20271009T190000
 DTEND;TZID=Europe/Berlin:20271009T230000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET14 Hungarian Darts Trophy: Tag 2 (Abend) – DAZN
+SUMMARY:🎯 ET14 Hungarian Darts Trophy · Tag 2 (Abend) · DAZN
 LOCATION:Budapest\, MVM Dome
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Budapest\, MVM Dome\n\nℹ️ Sessions laut P
+ DC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ortszei
+ t = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Free-TV
+  – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:fe5eabf5cb2b@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20271010T120000
 DTEND;TZID=Europe/Berlin:20271010T160000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET14 Hungarian Darts Trophy: Finaltag (Nachmittag) – DAZN
+SUMMARY:🎯 ET14 Hungarian Darts Trophy · Finaltag (Nachmittag) · DAZN
 LOCATION:Budapest\, MVM Dome
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Budapest\, MVM Dome\n\nℹ️ Sessions laut P
+ DC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ortszei
+ t = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Free-TV
+  – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:c306c0e4af93@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20271010T180000
 DTEND;TZID=Europe/Berlin:20271010T220000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET14 Hungarian Darts Trophy: Finaltag (Abend) – DAZN
+SUMMARY:🎯 ET14 Hungarian Darts Trophy · Finaltag (Abend) · DAZN
 LOCATION:Budapest\, MVM Dome
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Budapest\, MVM Dome\n\nℹ️ Sessions laut P
+ DC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ortszei
+ t = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Free-TV
+  – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:74bce98fcbb7@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20271015T130000
 DTEND;TZID=Europe/Berlin:20271015T170000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET15 Dutch Darts Championship: Tag 1 (Nachmittag) – DAZN
+SUMMARY:🎯 ET15 Dutch Darts Championship · Tag 1 (Nachmittag) · DAZN
 LOCATION:Maastricht\, MECC
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Maastricht\, MECC\n\nℹ️ Sessions laut PDC
+  Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ortszeit 
+ = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Free-TV 
+ – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:a27d6d1fb9bd@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20271015T190000
 DTEND;TZID=Europe/Berlin:20271015T230000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET15 Dutch Darts Championship: Tag 1 (Abend) – DAZN
+SUMMARY:🎯 ET15 Dutch Darts Championship · Tag 1 (Abend) · DAZN
 LOCATION:Maastricht\, MECC
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Maastricht\, MECC\n\nℹ️ Sessions laut PDC
+  Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ortszeit 
+ = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Free-TV 
+ – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:f278bf0997c0@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20271016T130000
 DTEND;TZID=Europe/Berlin:20271016T170000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET15 Dutch Darts Championship: Tag 2 (Nachmittag) – DAZN
+SUMMARY:🎯 ET15 Dutch Darts Championship · Tag 2 (Nachmittag) · DAZN
 LOCATION:Maastricht\, MECC
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Maastricht\, MECC\n\nℹ️ Sessions laut PDC
+  Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ortszeit 
+ = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Free-TV 
+ – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:5393ee72939b@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20271016T190000
 DTEND;TZID=Europe/Berlin:20271016T230000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET15 Dutch Darts Championship: Tag 2 (Abend) – DAZN
+SUMMARY:🎯 ET15 Dutch Darts Championship · Tag 2 (Abend) · DAZN
 LOCATION:Maastricht\, MECC
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Maastricht\, MECC\n\nℹ️ Sessions laut PDC
+  Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ortszeit 
+ = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Free-TV 
+ – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:2f07bc6fafc2@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20271017T120000
 DTEND;TZID=Europe/Berlin:20271017T160000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET15 Dutch Darts Championship: Finaltag (Nachmittag) – DAZN
+SUMMARY:🎯 ET15 Dutch Darts Championship · Finaltag (Nachmittag) · DAZN
 LOCATION:Maastricht\, MECC
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Maastricht\, MECC\n\nℹ️ Sessions laut PDC
+  Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ortszeit 
+ = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Free-TV 
+ – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:dd821d98bf41@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20271017T180000
 DTEND;TZID=Europe/Berlin:20271017T220000
 TRANSP:OPAQUE
-SUMMARY:🎯 ET15 Dutch Darts Championship: Finaltag (Abend) – DAZN
+SUMMARY:🎯 ET15 Dutch Darts Championship · Finaltag (Abend) · DAZN
 LOCATION:Maastricht\, MECC
-DESCRIPTION:TV/Stream (DE): DAZN (alle Sessions) · ggf. SPORT1 (4 Events\,
-  noch offen)\nSessions laut PDC Europe-Schema: Fr/Sa 13:00 + 19:00\, letzt
- er Tag 12:00 + 18:00 (Ortszeit = deutsche Zeit). SPORT1 zeigt 2027 vier Eu
- ropean-Tour-Events im Free-TV – welche\, ist noch nicht veröffentlicht.
+DESCRIPTION:📺 TV & STREAM\n• DAZN (alle Sessions)\n• ggf. SPORT1 (4 
+ Events\, noch offen)\n\n📍 Maastricht\, MECC\n\nℹ️ Sessions laut PDC
+  Europe-Schema: Fr/Sa 13:00 + 19:00\, letzter Tag 12:00 + 18:00 (Ortszeit 
+ = deutsche Zeit). SPORT1 zeigt 2027 vier European-Tour-Events im Free-TV 
+ – welche\, ist noch nicht veröffentlicht.
 END:VEVENT
 BEGIN:VEVENT
 UID:e5b44f7df5ff@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20271026T190000
 DTEND;TZID=Europe/Berlin:20271026T230000
 TRANSP:OPAQUE
-SUMMARY:🎯 European Championship: Tag 1 – ProSieben/Joyn/DAZN
+SUMMARY:🎯 European Championship · Tag 1 · ProSieben/Joyn/DAZN
 LOCATION:Westfalenhalle\, Dortmund
-DESCRIPTION:TV/Stream (DE): ProSiebenSat.1 / Joyn (Free-TV) · DAZN (alle S
- essions)\nUhrzeit vorläufig (übliches Session-Schema). Genauen Spielplan
-  kurz vor Turnierbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• ProSiebenSat.1 / Joyn (Free-TV)\n• DAZN
+  (alle Sessions)\n\n📍 Westfalenhalle\, Dortmund\n\nℹ️ Uhrzeit vorl
+ äufig (übliches Session-Schema). Genauen Spielplan kurz vor Turnierbegin
+ n prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:2735f875d0b9@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20271027T190000
 DTEND;TZID=Europe/Berlin:20271027T230000
 TRANSP:OPAQUE
-SUMMARY:🎯 European Championship: Tag 2 – ProSieben/Joyn/DAZN
+SUMMARY:🎯 European Championship · Tag 2 · ProSieben/Joyn/DAZN
 LOCATION:Westfalenhalle\, Dortmund
-DESCRIPTION:TV/Stream (DE): ProSiebenSat.1 / Joyn (Free-TV) · DAZN (alle S
- essions)\nUhrzeit vorläufig (übliches Session-Schema). Genauen Spielplan
-  kurz vor Turnierbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• ProSiebenSat.1 / Joyn (Free-TV)\n• DAZN
+  (alle Sessions)\n\n📍 Westfalenhalle\, Dortmund\n\nℹ️ Uhrzeit vorl
+ äufig (übliches Session-Schema). Genauen Spielplan kurz vor Turnierbegin
+ n prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:61ccb9d981dc@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20271028T190000
 DTEND;TZID=Europe/Berlin:20271028T230000
 TRANSP:OPAQUE
-SUMMARY:🎯 European Championship: Tag 3 – ProSieben/Joyn/DAZN
+SUMMARY:🎯 European Championship · Tag 3 · ProSieben/Joyn/DAZN
 LOCATION:Westfalenhalle\, Dortmund
-DESCRIPTION:TV/Stream (DE): ProSiebenSat.1 / Joyn (Free-TV) · DAZN (alle S
- essions)\nUhrzeit vorläufig (übliches Session-Schema). Genauen Spielplan
-  kurz vor Turnierbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• ProSiebenSat.1 / Joyn (Free-TV)\n• DAZN
+  (alle Sessions)\n\n📍 Westfalenhalle\, Dortmund\n\nℹ️ Uhrzeit vorl
+ äufig (übliches Session-Schema). Genauen Spielplan kurz vor Turnierbegin
+ n prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:98cdd4f40f31@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20271029T190000
 DTEND;TZID=Europe/Berlin:20271029T230000
 TRANSP:OPAQUE
-SUMMARY:🎯 European Championship: Tag 4 – ProSieben/Joyn/DAZN
+SUMMARY:🎯 European Championship · Tag 4 · ProSieben/Joyn/DAZN
 LOCATION:Westfalenhalle\, Dortmund
-DESCRIPTION:TV/Stream (DE): ProSiebenSat.1 / Joyn (Free-TV) · DAZN (alle S
- essions)\nUhrzeit vorläufig (übliches Session-Schema). Genauen Spielplan
-  kurz vor Turnierbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• ProSiebenSat.1 / Joyn (Free-TV)\n• DAZN
+  (alle Sessions)\n\n📍 Westfalenhalle\, Dortmund\n\nℹ️ Uhrzeit vorl
+ äufig (übliches Session-Schema). Genauen Spielplan kurz vor Turnierbegin
+ n prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:fa20cfda9ed3@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20271030T130000
 DTEND;TZID=Europe/Berlin:20271030T170000
 TRANSP:OPAQUE
-SUMMARY:🎯 European Championship: Viertelfinale (Nachmittag) – ProSiebe
- n/Joyn/DAZN
+SUMMARY:🎯 European Championship · Viertelfinale (Nachmittag) · ProSieb
+ en/Joyn/DAZN
 LOCATION:Westfalenhalle\, Dortmund
-DESCRIPTION:TV/Stream (DE): ProSiebenSat.1 / Joyn (Free-TV) · DAZN (alle S
- essions)\nUhrzeit vorläufig (übliches Session-Schema). Genauen Spielplan
-  kurz vor Turnierbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• ProSiebenSat.1 / Joyn (Free-TV)\n• DAZN
+  (alle Sessions)\n\n📍 Westfalenhalle\, Dortmund\n\nℹ️ Uhrzeit vorl
+ äufig (übliches Session-Schema). Genauen Spielplan kurz vor Turnierbegin
+ n prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:287e2200126f@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20271030T190000
 DTEND;TZID=Europe/Berlin:20271030T230000
 TRANSP:OPAQUE
-SUMMARY:🎯 European Championship: Viertelfinale (Abend) – ProSieben/Joy
- n/DAZN
+SUMMARY:🎯 European Championship · Viertelfinale (Abend) · ProSieben/Jo
+ yn/DAZN
 LOCATION:Westfalenhalle\, Dortmund
-DESCRIPTION:TV/Stream (DE): ProSiebenSat.1 / Joyn (Free-TV) · DAZN (alle S
- essions)\nUhrzeit vorläufig (übliches Session-Schema). Genauen Spielplan
-  kurz vor Turnierbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• ProSiebenSat.1 / Joyn (Free-TV)\n• DAZN
+  (alle Sessions)\n\n📍 Westfalenhalle\, Dortmund\n\nℹ️ Uhrzeit vorl
+ äufig (übliches Session-Schema). Genauen Spielplan kurz vor Turnierbegin
+ n prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:de3247994a1b@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20271031T130000
 DTEND;TZID=Europe/Berlin:20271031T170000
 TRANSP:OPAQUE
-SUMMARY:🎯 European Championship: Halbfinale & Finale (Nachmittag) – Pr
- oSieben/Joyn/DAZN
+SUMMARY:🎯 European Championship · Halbfinale & Finale (Nachmittag) · P
+ roSieben/Joyn/DAZN
 LOCATION:Westfalenhalle\, Dortmund
-DESCRIPTION:TV/Stream (DE): ProSiebenSat.1 / Joyn (Free-TV) · DAZN (alle S
- essions)\nUhrzeit vorläufig (übliches Session-Schema). Genauen Spielplan
-  kurz vor Turnierbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• ProSiebenSat.1 / Joyn (Free-TV)\n• DAZN
+  (alle Sessions)\n\n📍 Westfalenhalle\, Dortmund\n\nℹ️ Uhrzeit vorl
+ äufig (übliches Session-Schema). Genauen Spielplan kurz vor Turnierbegin
+ n prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:9f804ad6db95@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20271031T190000
 DTEND;TZID=Europe/Berlin:20271031T230000
 TRANSP:OPAQUE
-SUMMARY:🎯 European Championship: Halbfinale & Finale (Abend) – ProSieb
- en/Joyn/DAZN
+SUMMARY:🎯 European Championship · Halbfinale & Finale (Abend) · ProSie
+ ben/Joyn/DAZN
 LOCATION:Westfalenhalle\, Dortmund
-DESCRIPTION:TV/Stream (DE): ProSiebenSat.1 / Joyn (Free-TV) · DAZN (alle S
- essions)\nUhrzeit vorläufig (übliches Session-Schema). Genauen Spielplan
-  kurz vor Turnierbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• ProSiebenSat.1 / Joyn (Free-TV)\n• DAZN
+  (alle Sessions)\n\n📍 Westfalenhalle\, Dortmund\n\nℹ️ Uhrzeit vorl
+ äufig (übliches Session-Schema). Genauen Spielplan kurz vor Turnierbegin
+ n prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:6400a17287ad@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20271106T140000
 DTEND;TZID=Europe/Berlin:20271106T180000
 TRANSP:OPAQUE
-SUMMARY:🎯 Grand Slam: Gruppenphase (Nachmittag) – SPORT1/DAZN
+SUMMARY:🎯 Grand Slam · Gruppenphase (Nachmittag) · SPORT1/DAZN
 LOCATION:WV Active Aldersley\, Wolverhampton
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 WV Active Aldersley\, Wolverhampton\n\nℹ️ Uhrzeit vorläufig
+  (übliches Session-Schema). Genauen Spielplan kurz vor Turnierbeginn prü
+ fen.
 END:VEVENT
 BEGIN:VEVENT
 UID:67b4f373ba0c@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20271106T200000
 DTEND;TZID=Europe/Berlin:20271107T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 Grand Slam: Gruppenphase (Abend) – SPORT1/DAZN
+SUMMARY:🎯 Grand Slam · Gruppenphase (Abend) · SPORT1/DAZN
 LOCATION:WV Active Aldersley\, Wolverhampton
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 WV Active Aldersley\, Wolverhampton\n\nℹ️ Uhrzeit vorläufig
+  (übliches Session-Schema). Genauen Spielplan kurz vor Turnierbeginn prü
+ fen.
 END:VEVENT
 BEGIN:VEVENT
 UID:753baaa7bf83@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20271107T140000
 DTEND;TZID=Europe/Berlin:20271107T180000
 TRANSP:OPAQUE
-SUMMARY:🎯 Grand Slam: Gruppenphase (Nachmittag) – SPORT1/DAZN
+SUMMARY:🎯 Grand Slam · Gruppenphase (Nachmittag) · SPORT1/DAZN
 LOCATION:WV Active Aldersley\, Wolverhampton
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 WV Active Aldersley\, Wolverhampton\n\nℹ️ Uhrzeit vorläufig
+  (übliches Session-Schema). Genauen Spielplan kurz vor Turnierbeginn prü
+ fen.
 END:VEVENT
 BEGIN:VEVENT
 UID:f9c52a7a184e@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20271107T200000
 DTEND;TZID=Europe/Berlin:20271108T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 Grand Slam: Gruppenphase (Abend) – SPORT1/DAZN
+SUMMARY:🎯 Grand Slam · Gruppenphase (Abend) · SPORT1/DAZN
 LOCATION:WV Active Aldersley\, Wolverhampton
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 WV Active Aldersley\, Wolverhampton\n\nℹ️ Uhrzeit vorläufig
+  (übliches Session-Schema). Genauen Spielplan kurz vor Turnierbeginn prü
+ fen.
 END:VEVENT
 BEGIN:VEVENT
 UID:d59e8498251b@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20271108T200000
 DTEND;TZID=Europe/Berlin:20271109T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 Grand Slam: Gruppenphase – SPORT1/DAZN
+SUMMARY:🎯 Grand Slam · Gruppenphase · SPORT1/DAZN
 LOCATION:WV Active Aldersley\, Wolverhampton
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 WV Active Aldersley\, Wolverhampton\n\nℹ️ Uhrzeit vorläufig
+  (übliches Session-Schema). Genauen Spielplan kurz vor Turnierbeginn prü
+ fen.
 END:VEVENT
 BEGIN:VEVENT
 UID:5f4fc9838f43@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20271109T200000
 DTEND;TZID=Europe/Berlin:20271110T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 Grand Slam: Gruppenphase – SPORT1/DAZN
+SUMMARY:🎯 Grand Slam · Gruppenphase · SPORT1/DAZN
 LOCATION:WV Active Aldersley\, Wolverhampton
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 WV Active Aldersley\, Wolverhampton\n\nℹ️ Uhrzeit vorläufig
+  (übliches Session-Schema). Genauen Spielplan kurz vor Turnierbeginn prü
+ fen.
 END:VEVENT
 BEGIN:VEVENT
 UID:83a69df3807b@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20271110T200000
 DTEND;TZID=Europe/Berlin:20271111T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 Grand Slam: Gruppenphase – SPORT1/DAZN
+SUMMARY:🎯 Grand Slam · Gruppenphase · SPORT1/DAZN
 LOCATION:WV Active Aldersley\, Wolverhampton
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 WV Active Aldersley\, Wolverhampton\n\nℹ️ Uhrzeit vorläufig
+  (übliches Session-Schema). Genauen Spielplan kurz vor Turnierbeginn prü
+ fen.
 END:VEVENT
 BEGIN:VEVENT
 UID:860db89154a5@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20271111T200000
 DTEND;TZID=Europe/Berlin:20271112T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 Grand Slam: Achtelfinale – SPORT1/DAZN
+SUMMARY:🎯 Grand Slam · Achtelfinale · SPORT1/DAZN
 LOCATION:WV Active Aldersley\, Wolverhampton
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 WV Active Aldersley\, Wolverhampton\n\nℹ️ Uhrzeit vorläufig
+  (übliches Session-Schema). Genauen Spielplan kurz vor Turnierbeginn prü
+ fen.
 END:VEVENT
 BEGIN:VEVENT
 UID:e6148c0e22fc@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20271112T200000
 DTEND;TZID=Europe/Berlin:20271113T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 Grand Slam: Achtelfinale – SPORT1/DAZN
+SUMMARY:🎯 Grand Slam · Achtelfinale · SPORT1/DAZN
 LOCATION:WV Active Aldersley\, Wolverhampton
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 WV Active Aldersley\, Wolverhampton\n\nℹ️ Uhrzeit vorläufig
+  (übliches Session-Schema). Genauen Spielplan kurz vor Turnierbeginn prü
+ fen.
 END:VEVENT
 BEGIN:VEVENT
 UID:1e5ab7b671d6@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20271113T200000
 DTEND;TZID=Europe/Berlin:20271114T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 Grand Slam: Viertelfinale – SPORT1/DAZN
+SUMMARY:🎯 Grand Slam · Viertelfinale · SPORT1/DAZN
 LOCATION:WV Active Aldersley\, Wolverhampton
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 WV Active Aldersley\, Wolverhampton\n\nℹ️ Uhrzeit vorläufig
+  (übliches Session-Schema). Genauen Spielplan kurz vor Turnierbeginn prü
+ fen.
 END:VEVENT
 BEGIN:VEVENT
 UID:799937c8b2af@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20271114T140000
 DTEND;TZID=Europe/Berlin:20271114T180000
 TRANSP:OPAQUE
-SUMMARY:🎯 Grand Slam: Halbfinale & Finale (Nachmittag) – SPORT1/DAZN
+SUMMARY:🎯 Grand Slam · Halbfinale & Finale (Nachmittag) · SPORT1/DAZN
 LOCATION:WV Active Aldersley\, Wolverhampton
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 WV Active Aldersley\, Wolverhampton\n\nℹ️ Uhrzeit vorläufig
+  (übliches Session-Schema). Genauen Spielplan kurz vor Turnierbeginn prü
+ fen.
 END:VEVENT
 BEGIN:VEVENT
 UID:f00de963daf4@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20271114T200000
 DTEND;TZID=Europe/Berlin:20271115T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 Grand Slam: Halbfinale & Finale (Abend) – SPORT1/DAZN
+SUMMARY:🎯 Grand Slam · Halbfinale & Finale (Abend) · SPORT1/DAZN
 LOCATION:WV Active Aldersley\, Wolverhampton
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 WV Active Aldersley\, Wolverhampton\n\nℹ️ Uhrzeit vorläufig
+  (übliches Session-Schema). Genauen Spielplan kurz vor Turnierbeginn prü
+ fen.
 END:VEVENT
 BEGIN:VEVENT
 UID:20774f92d666@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20271126T130000
 DTEND;TZID=Europe/Berlin:20271126T170000
 TRANSP:OPAQUE
-SUMMARY:🎯 PC Finals: 1. & 2. Runde (Nachmittag) – SPORT1/DAZN
+SUMMARY:🎯 PC Finals · 1. & 2. Runde (Nachmittag) · SPORT1/DAZN
 LOCATION:Butlin's Resort\, Minehead
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 Butlin's Resort\, Minehead\n\nℹ️ Uhrzeit vorläufig (üblich
+ es Session-Schema). Genauen Spielplan kurz vor Turnierbeginn prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:c4610a4839a5@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20271126T200000
 DTEND;TZID=Europe/Berlin:20271127T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 PC Finals: 1. & 2. Runde (Abend) – SPORT1/DAZN
+SUMMARY:🎯 PC Finals · 1. & 2. Runde (Abend) · SPORT1/DAZN
 LOCATION:Butlin's Resort\, Minehead
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 Butlin's Resort\, Minehead\n\nℹ️ Uhrzeit vorläufig (üblich
+ es Session-Schema). Genauen Spielplan kurz vor Turnierbeginn prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:5c37403e8294@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20271127T130000
 DTEND;TZID=Europe/Berlin:20271127T170000
 TRANSP:OPAQUE
-SUMMARY:🎯 PC Finals: 3. Runde & Achtelfinale (Nachmittag) – SPORT1/DAZ
- N
+SUMMARY:🎯 PC Finals · 3. Runde & Achtelfinale (Nachmittag) · SPORT1/DA
+ ZN
 LOCATION:Butlin's Resort\, Minehead
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 Butlin's Resort\, Minehead\n\nℹ️ Uhrzeit vorläufig (üblich
+ es Session-Schema). Genauen Spielplan kurz vor Turnierbeginn prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:4a0ab39a769d@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20271127T200000
 DTEND;TZID=Europe/Berlin:20271128T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 PC Finals: 3. Runde & Achtelfinale (Abend) – SPORT1/DAZN
+SUMMARY:🎯 PC Finals · 3. Runde & Achtelfinale (Abend) · SPORT1/DAZN
 LOCATION:Butlin's Resort\, Minehead
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 Butlin's Resort\, Minehead\n\nℹ️ Uhrzeit vorläufig (üblich
+ es Session-Schema). Genauen Spielplan kurz vor Turnierbeginn prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:f8f260d58f05@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20271128T130000
 DTEND;TZID=Europe/Berlin:20271128T170000
 TRANSP:OPAQUE
-SUMMARY:🎯 PC Finals: Viertelfinale bis Finale (Nachmittag) – SPORT1/DA
- ZN
+SUMMARY:🎯 PC Finals · Viertelfinale bis Finale (Nachmittag) · SPORT1/D
+ AZN
 LOCATION:Butlin's Resort\, Minehead
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 Butlin's Resort\, Minehead\n\nℹ️ Uhrzeit vorläufig (üblich
+ es Session-Schema). Genauen Spielplan kurz vor Turnierbeginn prüfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:4ee9d7399281@pdc-darts-saschagrimm
-DTSTAMP:20261211T133344Z
+DTSTAMP:20261211T133922Z
 DTSTART;TZID=Europe/Berlin:20271128T200000
 DTEND;TZID=Europe/Berlin:20271129T000000
 TRANSP:OPAQUE
-SUMMARY:🎯 PC Finals: Viertelfinale bis Finale (Abend) – SPORT1/DAZN
+SUMMARY:🎯 PC Finals · Viertelfinale bis Finale (Abend) · SPORT1/DAZN
 LOCATION:Butlin's Resort\, Minehead
-DESCRIPTION:TV/Stream (DE): SPORT1 (Free-TV) · DAZN (alle Sessions)\nUhrze
- it vorläufig (übliches Session-Schema). Genauen Spielplan kurz vor Turni
- erbeginn prüfen.
+DESCRIPTION:📺 TV & STREAM\n• SPORT1 (Free-TV)\n• DAZN (alle Sessions
+ )\n\n📍 Butlin's Resort\, Minehead\n\nℹ️ Uhrzeit vorläufig (üblich
+ es Session-Schema). Genauen Spielplan kurz vor Turnierbeginn prüfen.
 END:VEVENT
 END:VCALENDAR

@@ -88,28 +88,28 @@
    "Joyn (Stream)"
   ],
   "note": "Spielplan laut PDC, Stand 11.12.2026.",
-  "status": "geplant",
+  "status": "gespielt",
   "details": "",
   "matches": [
    {
     "p1": "Maik Kuivenhoven",
     "p2": "Adam Sevada",
-    "score": ""
+    "score": "2:3"
    },
    {
     "p1": "Niels Zonneveld",
     "p2": "Gary Mawson",
-    "score": ""
+    "score": "3:0"
    },
    {
     "p1": "James Wade",
     "p2": "Beau Greaves",
-    "score": ""
+    "score": "0:3"
    },
    {
     "p1": "Gabriel Clemens",
     "p2": "Mal Cuming",
-    "score": ""
+    "score": "3:2"
    }
   ]
  },
@@ -624,13 +624,13 @@
   "details": "",
   "matches": [
    {
-    "p1": "Littler/Kist",
-    "p2": "Kuivenhoven/Sevada",
+    "p1": "Luke Littler",
+    "p2": "Adam Sevada",
     "score": ""
    },
    {
-    "p1": "Cullen/Morris",
-    "p2": "Williams/de Zwaan",
+    "p1": "Joe Cullen",
+    "p2": "Scott Williams",
     "score": ""
    },
    {
@@ -662,18 +662,18 @@
   "details": "",
   "matches": [
    {
-    "p1": "Wade/Greaves",
-    "p2": "Clemens/Cuming",
+    "p1": "Beau Greaves",
+    "p2": "Gabriel Clemens",
     "score": ""
    },
    {
-    "p1": "Menzies/Drayton",
-    "p2": "de Graaf/Fidler",
+    "p1": "Jack Drayton",
+    "p2": "Jeffrey de Graaf",
     "score": ""
    },
    {
     "p1": "Aspinall/van Schie",
-    "p2": "Rydz/Baysal",
+    "p2": "Callan Rydz",
     "score": ""
    },
    {
@@ -819,7 +819,7 @@
     "score": ""
    },
    {
-    "p1": "Zonneveld/Mawson",
+    "p1": "Niels Zonneveld",
     "p2": "Razma/Nebrida",
     "score": ""
    },
@@ -900,8 +900,8 @@
     "score": ""
    },
    {
-    "p1": "Nijman/van den Herik",
-    "p2": "Hopp/Ritchie",
+    "p1": "Wessel Nijman",
+    "p2": "Max Hopp",
     "score": ""
    },
    {

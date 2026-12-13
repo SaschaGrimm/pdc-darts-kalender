@@ -117,7 +117,7 @@
   "id": "9779324d0ade",
   "title": "Darts-WM · 1. Runde (Nachmittag) · SPORT1/DAZN",
   "start": "2026-12-13T13:30",
-  "end": "2026-12-13T17:30",
+  "end": "2026-12-13T17:40",
   "location": "Alexandra Palace, London",
   "tv": [
    "SPORT1 (Free-TV, Vorberichte ca. 30 Min. vorher)",
@@ -126,28 +126,28 @@
    "Joyn (Stream)"
   ],
   "note": "Spielplan laut PDC, Stand 11.12.2026.",
-  "status": "geplant",
+  "status": "gespielt",
   "details": "",
   "matches": [
    {
     "p1": "Ian White",
     "p2": "Kam Weng Cheng",
-    "score": ""
+    "score": "3:0"
    },
    {
     "p1": "Connor Scutt",
     "p2": "Carl Wilson",
-    "score": ""
+    "score": "3:1"
    },
    {
     "p1": "Andrew Gilding",
     "p2": "Lok Yin Lee",
-    "score": ""
+    "score": "3:0"
    },
    {
     "p1": "Chris Dobey",
     "p2": "Cor Dekker",
-    "score": ""
+    "score": "2:3"
    }
   ]
  },
@@ -634,13 +634,13 @@
     "score": ""
    },
    {
-    "p1": "Dobey/Dekker",
-    "p2": "White/Cheng",
+    "p1": "Cor Dekker",
+    "p2": "Ian White",
     "score": ""
    },
    {
     "p1": "Doets/Herberg",
-    "p2": "Scutt/Wilson",
+    "p2": "Connor Scutt",
     "score": ""
    }
   ]
@@ -743,7 +743,7 @@
     "score": ""
    },
    {
-    "p1": "Gilding/Lee",
+    "p1": "Andrew Gilding",
     "p2": "Huybrechts/Muramatsu",
     "score": ""
    },

@@ -193,7 +193,7 @@
   "id": "0adf557e8cc2",
   "title": "Darts-WM · 1. Runde (Abend) · SPORT1/DAZN",
   "start": "2026-12-14T20:00",
-  "end": "2026-12-15T00:00",
+  "end": "2026-12-14T23:30",
   "location": "Alexandra Palace, London",
   "tv": [
    "SPORT1 (Free-TV, Vorberichte ca. 30 Min. vorher)",
@@ -202,28 +202,28 @@
    "Joyn (Stream)"
   ],
   "note": "Spielplan laut PDC, Stand 11.12.2026.",
-  "status": "geplant",
+  "status": "gespielt",
   "details": "",
   "matches": [
    {
     "p1": "Kim Huybrechts",
     "p2": "Haruki Muramatsu",
-    "score": ""
+    "score": "0:3"
    },
    {
     "p1": "Rob Cross",
     "p2": "Derek Coulson",
-    "score": ""
+    "score": "3:0"
    },
    {
     "p1": "Ross Smith",
     "p2": "Rusty-Jake Rodriguez",
-    "score": ""
+    "score": "3:1"
    },
    {
     "p1": "Michael Smith",
     "p2": "Brody Klinge",
-    "score": ""
+    "score": "3:0"
    }
   ]
  },
@@ -677,7 +677,7 @@
     "score": ""
    },
    {
-    "p1": "Cross/Coulson",
+    "p1": "Rob Cross",
     "p2": "Pietreczko/Klose",
     "score": ""
    }
@@ -744,7 +744,7 @@
    },
    {
     "p1": "Andrew Gilding",
-    "p2": "Huybrechts/Muramatsu",
+    "p2": "Haruki Muramatsu",
     "score": ""
    },
    {
@@ -792,7 +792,7 @@
    },
    {
     "p1": "Gary Anderson",
-    "p2": "M. Smith/Klinge",
+    "p2": "Michael Smith",
     "score": ""
    }
   ]
@@ -814,7 +814,7 @@
   "details": "",
   "matches": [
    {
-    "p1": "Ro. Smith/Rodriguez",
+    "p1": "Ross Smith",
     "p2": "Owen/Cameron",
     "score": ""
    },

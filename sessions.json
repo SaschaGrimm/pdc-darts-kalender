@@ -240,28 +240,28 @@
    "Joyn (Stream)"
   ],
   "note": "Spielplan laut PDC, Stand 11.12.2026.",
-  "status": "geplant",
+  "status": "gespielt",
   "details": "",
   "matches": [
    {
     "p1": "Justin Hood",
     "p2": "Daniel Larsson",
-    "score": ""
+    "score": "3:1"
    },
    {
     "p1": "Daryl Gurney",
     "p2": "Andras Borbely",
-    "score": ""
+    "score": "3:0"
    },
    {
     "p1": "Alan Soutar",
     "p2": "Alexander Merkx",
-    "score": ""
+    "score": "3:0"
    },
    {
     "p1": "Ryan Searle",
     "p2": "Tom Sykes",
-    "score": ""
+    "score": "3:2"
    }
   ]
  },

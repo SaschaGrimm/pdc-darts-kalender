@@ -345,7 +345,7 @@
   "id": "9f84910cafdf",
   "title": "Darts-WM · 1. Runde (Abend) · SPORT1/DAZN",
   "start": "2026-12-16T20:00",
-  "end": "2026-12-17T00:00",
+  "end": "2026-12-16T23:50",
   "location": "Alexandra Palace, London",
   "tv": [
    "SPORT1 (Free-TV, Vorberichte ca. 30 Min. vorher)",
@@ -354,28 +354,28 @@
    "Joyn (Stream)"
   ],
   "note": "Spielplan laut PDC, Stand 11.12.2026.",
-  "status": "geplant",
+  "status": "gespielt",
   "details": "",
   "matches": [
    {
     "p1": "Karel Sedlacek",
     "p2": "David Munyua",
-    "score": ""
+    "score": "3:0"
    },
    {
     "p1": "Raymond van Barneveld",
     "p2": "Gemma Hayter",
-    "score": ""
+    "score": "3:1"
    },
    {
     "p1": "Luke Humphries",
     "p2": "Owen Bates",
-    "score": ""
+    "score": "3:0"
    },
    {
     "p1": "Niko Springer",
     "p2": "Tom Bissell",
-    "score": ""
+    "score": "3:2"
    }
   ]
  },
@@ -488,7 +488,7 @@
    },
    {
     "p1": "Martin Schindler",
-    "p2": "Mike Vandenbogaerde",
+    "p2": "Mario Vandenbogaerde",
     "score": ""
    }
   ]
@@ -700,7 +700,7 @@
   "details": "",
   "matches": [
    {
-    "p1": "Humphries/Bates",
+    "p1": "Luke Humphries",
     "p2": "Brooks/Krohne",
     "score": ""
    },
@@ -749,7 +749,7 @@
    },
    {
     "p1": "Schindler/Vandenbogaerde",
-    "p2": "Sedlacek/Munyua",
+    "p2": "Karel Sedlacek",
     "score": ""
    },
    {
@@ -830,7 +830,7 @@
    },
    {
     "p1": "van Duijvenbode/van Staden",
-    "p2": "van Barneveld/Hayter",
+    "p2": "Raymond van Barneveld",
     "score": ""
    }
   ]
@@ -857,7 +857,7 @@
     "score": ""
    },
    {
-    "p1": "Springer/Bissell",
+    "p1": "Niko Springer",
     "p2": "Dolan/Arihara",
     "score": ""
    },

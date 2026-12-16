@@ -316,28 +316,28 @@
    "Joyn (Stream)"
   ],
   "note": "Spielplan laut PDC, Stand 11.12.2026.",
-  "status": "geplant",
+  "status": "gespielt",
   "details": "",
   "matches": [
    {
     "p1": "Sebastian Bialecki",
     "p2": "Christian Perez",
-    "score": ""
+    "score": "1:3"
    },
    {
     "p1": "Rob Owen",
     "p2": "David Cameron",
-    "score": ""
+    "score": "3:0"
    },
    {
     "p1": "Kevin Doets",
     "p2": "Dawid Herberg",
-    "score": ""
+    "score": "3:0"
    },
    {
     "p1": "Josh Rock",
     "p2": "Adam Gawlas",
-    "score": ""
+    "score": "1:3"
    }
   ]
  },
@@ -639,7 +639,7 @@
     "score": ""
    },
    {
-    "p1": "Doets/Herberg",
+    "p1": "Kevin Doets",
     "p2": "Connor Scutt",
     "score": ""
    }
@@ -710,8 +710,8 @@
     "score": ""
    },
    {
-    "p1": "Rock/Gawlas",
-    "p2": "Hurrell/Manby",
+    "p1": "Adam Gawlas",
+    "p2": "Charlie Manby",
     "score": ""
    },
    {
@@ -738,8 +738,8 @@
   "details": "",
   "matches": [
    {
-    "p1": "Clayton/Hunt",
-    "p2": "Reyes/Self",
+    "p1": "Joe Hunt",
+    "p2": "Archie Self",
     "score": ""
    },
    {
@@ -754,7 +754,7 @@
    },
    {
     "p1": "Ratajski/Long",
-    "p2": "Bialecki/Perez",
+    "p2": "Christian Perez",
     "score": ""
    }
   ]
@@ -781,13 +781,13 @@
     "score": ""
    },
    {
-    "p1": "Gurney/Borbely",
+    "p1": "Daryl Gurney",
     "p2": "Suljovic/Kosters",
     "score": ""
    },
    {
     "p1": "Noppert/Hall",
-    "p2": "Hood/Larsson",
+    "p2": "Justin Hood",
     "score": ""
    },
    {
@@ -815,7 +815,7 @@
   "matches": [
    {
     "p1": "Ross Smith",
-    "p2": "Owen/Cameron",
+    "p2": "Rob Owen",
     "score": ""
    },
    {
@@ -853,7 +853,7 @@
   "matches": [
    {
     "p1": "Price/Ra. Smith",
-    "p2": "Soutar/Merkx",
+    "p2": "Alan Soutar",
     "score": ""
    },
    {
@@ -862,7 +862,7 @@
     "score": ""
    },
    {
-    "p1": "Searle/Sykes",
+    "p1": "Ryan Searle",
     "p2": "Mansell/Crabtree",
     "score": ""
    },
@@ -905,7 +905,7 @@
     "score": ""
    },
    {
-    "p1": "Heta/Östlund",
+    "p1": "Damon Heta",
     "p2": "Chisnall/Ashton",
     "score": ""
    }

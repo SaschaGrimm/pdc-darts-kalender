@@ -269,7 +269,7 @@
   "id": "535d8cc7ae37",
   "title": "Darts-WM · 1. Runde (Abend) · SPORT1/DAZN",
   "start": "2026-12-15T20:00",
-  "end": "2026-12-16T00:00",
+  "end": "2026-12-16T00:15",
   "location": "Alexandra Palace, London",
   "tv": [
    "SPORT1 (Free-TV, Vorberichte ca. 30 Min. vorher)",
@@ -278,7 +278,7 @@
    "Joyn (Stream)"
   ],
   "note": "Spielplan laut PDC, Stand 11.12.2026.",
-  "status": "geplant",
+  "status": "gespielt",
   "details": "",
   "matches": [
    {
@@ -299,7 +299,7 @@
    {
     "p1": "Damon Heta",
     "p2": "Anton Östlund",
-    "score": ""
+    "score": "3:2"
    }
   ]
  },

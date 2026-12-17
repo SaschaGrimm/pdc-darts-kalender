@@ -421,7 +421,7 @@
   "id": "72bb763f0907",
   "title": "Darts-WM · 1. Runde (Abend) · SPORT1/DAZN",
   "start": "2026-12-17T20:00",
-  "end": "2026-12-18T00:00",
+  "end": "2026-12-17T23:30",
   "location": "Alexandra Palace, London",
   "tv": [
    "SPORT1 (Free-TV, Vorberichte ca. 30 Min. vorher)",
@@ -430,28 +430,28 @@
    "Joyn (Stream)"
   ],
   "note": "Spielplan laut PDC, Stand 11.12.2026.",
-  "status": "geplant",
+  "status": "gespielt",
   "details": "",
   "matches": [
    {
     "p1": "Bradley Brooks",
     "p2": "Paul Krohne",
-    "score": ""
+    "score": "3:2"
    },
    {
     "p1": "Jermaine Wattimena",
     "p2": "Jesus Salate",
-    "score": ""
+    "score": "3:0"
    },
    {
     "p1": "Gerwyn Price",
     "p2": "Raymond Smith",
-    "score": ""
+    "score": "2:3"
    },
    {
     "p1": "Ricky Evans",
     "p2": "Darryl Pilgrim",
-    "score": ""
+    "score": "3:0"
    }
   ]
  },
@@ -701,7 +701,7 @@
   "matches": [
    {
     "p1": "Luke Humphries",
-    "p2": "Brooks/Krohne",
+    "p2": "Bradley Brooks",
     "score": ""
    },
    {
@@ -715,8 +715,8 @@
     "score": ""
    },
    {
-    "p1": "Wattimena/Salate",
-    "p2": "Evans/Pilgrim",
+    "p1": "Jermaine Wattimena",
+    "p2": "Ricky Evans",
     "score": ""
    }
   ]
@@ -852,7 +852,7 @@
   "details": "",
   "matches": [
    {
-    "p1": "Price/Ra. Smith",
+    "p1": "Raymond Smith",
     "p2": "Alan Soutar",
     "score": ""
    },

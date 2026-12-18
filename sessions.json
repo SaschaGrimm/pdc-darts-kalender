@@ -497,7 +497,7 @@
   "id": "81a79ca3c91a",
   "title": "Darts-WM · 1. Runde (Abend) · SPORT1/DAZN",
   "start": "2026-12-18T20:00",
-  "end": "2026-12-19T00:00",
+  "end": "2026-12-18T23:50",
   "location": "Alexandra Palace, London",
   "tv": [
    "SPORT1 (Free-TV, Vorberichte ca. 30 Min. vorher)",
@@ -506,28 +506,28 @@
    "Joyn (Stream)"
   ],
   "note": "Spielplan laut PDC, Stand 11.12.2026.",
-  "status": "geplant",
+  "status": "gespielt",
   "details": "",
   "matches": [
    {
     "p1": "Mickey Mansell",
     "p2": "Cam Crabtree",
-    "score": ""
+    "score": "0:3"
    },
    {
     "p1": "Keane Barry",
     "p2": "Fallon Sherrock",
-    "score": ""
+    "score": "3:1"
    },
    {
     "p1": "Michael van Gerwen",
     "p2": "Jose Marques",
-    "score": ""
+    "score": "3:0"
    },
    {
     "p1": "William O'Connor",
     "p2": "Lihao Wen",
-    "score": ""
+    "score": "3:0"
    }
   ]
  },
@@ -619,28 +619,28 @@
    "Pluto TV (DAZN-Darts-Kanal, gratis)",
    "Joyn (Stream)"
   ],
-  "note": "Spielplan laut PDC, Stand 11.12.2026.",
+  "note": "Spielplan laut PDC, Stand 18.12.2026.",
   "status": "geplant",
   "details": "",
   "matches": [
-   {
-    "p1": "Luke Littler",
-    "p2": "Adam Sevada",
-    "score": ""
-   },
-   {
-    "p1": "Joe Cullen",
-    "p2": "Scott Williams",
-    "score": ""
-   },
    {
     "p1": "Cor Dekker",
     "p2": "Ian White",
     "score": ""
    },
    {
-    "p1": "Kevin Doets",
-    "p2": "Connor Scutt",
+    "p1": "Andrew Gilding",
+    "p2": "Haruki Muramatsu",
+    "score": ""
+   },
+   {
+    "p1": "Jack Drayton",
+    "p2": "Jeffrey de Graaf",
+    "score": ""
+   },
+   {
+    "p1": "Joe Cullen",
+    "p2": "Scott Williams",
     "score": ""
    }
   ]
@@ -657,28 +657,28 @@
    "Pluto TV (DAZN-Darts-Kanal, gratis)",
    "Joyn (Stream)"
   ],
-  "note": "Spielplan laut PDC, Stand 11.12.2026.",
+  "note": "Spielplan laut PDC, Stand 18.12.2026.",
   "status": "geplant",
   "details": "",
   "matches": [
+   {
+    "p1": "Kevin Doets",
+    "p2": "Connor Scutt",
+    "score": ""
+   },
    {
     "p1": "Beau Greaves",
     "p2": "Gabriel Clemens",
     "score": ""
    },
    {
-    "p1": "Jack Drayton",
-    "p2": "Jeffrey de Graaf",
+    "p1": "Luke Littler",
+    "p2": "Adam Sevada",
     "score": ""
    },
    {
-    "p1": "Aspinall/van Schie",
-    "p2": "Callan Rydz",
-    "score": ""
-   },
-   {
-    "p1": "Rob Cross",
-    "p2": "Pietreczko/Klose",
+    "p1": "Jermaine Wattimena",
+    "p2": "Ricky Evans",
     "score": ""
    }
   ]
@@ -697,7 +697,7 @@
   ],
   "note": "Spielplan laut PDC, Stand 11.12.2026.",
   "status": "geplant",
-  "details": "",
+  "details": "Paarungen vorläufig – offizieller Spielplan für 21.–23.12. folgt.",
   "matches": [
    {
     "p1": "Luke Humphries",
@@ -705,18 +705,13 @@
     "score": ""
    },
    {
-    "p1": "O'Connor/Wen",
+    "p1": "William O'Connor",
     "p2": "Ritchie Edhouse",
     "score": ""
    },
    {
     "p1": "Adam Gawlas",
     "p2": "Charlie Manby",
-    "score": ""
-   },
-   {
-    "p1": "Jermaine Wattimena",
-    "p2": "Ricky Evans",
     "score": ""
    }
   ]
@@ -735,16 +730,11 @@
   ],
   "note": "Spielplan laut PDC, Stand 11.12.2026.",
   "status": "geplant",
-  "details": "",
+  "details": "Paarungen vorläufig – offizieller Spielplan für 21.–23.12. folgt.",
   "matches": [
    {
     "p1": "Joe Hunt",
     "p2": "Archie Self",
-    "score": ""
-   },
-   {
-    "p1": "Andrew Gilding",
-    "p2": "Haruki Muramatsu",
     "score": ""
    },
    {
@@ -863,7 +853,7 @@
    },
    {
     "p1": "Ryan Searle",
-    "p2": "Mansell/Crabtree",
+    "p2": "Cam Crabtree",
     "score": ""
    },
    {
@@ -890,8 +880,8 @@
   "details": "",
   "matches": [
    {
-    "p1": "van Gerwen/Marques",
-    "p2": "Barry/Sherrock",
+    "p1": "Michael van Gerwen",
+    "p2": "Keane Barry",
     "score": ""
    },
    {

@@ -544,28 +544,28 @@
    "Joyn (Stream)"
   ],
   "note": "Spielplan laut PDC, Stand 11.12.2026.",
-  "status": "geplant",
+  "status": "gespielt",
   "details": "",
   "matches": [
    {
     "p1": "Richard Veenstra",
     "p2": "Man Lok Leung",
-    "score": ""
+    "score": "0:3"
    },
    {
     "p1": "Dave Chisnall",
     "p2": "Lisa Ashton",
-    "score": ""
+    "score": "3:0"
    },
    {
     "p1": "Krzysztof Ratajski",
     "p2": "Jim Long",
-    "score": ""
+    "score": "3:0"
    },
    {
     "p1": "Danny Noppert",
     "p2": "Brayden Hall",
-    "score": ""
+    "score": "3:2"
    }
   ]
  },
@@ -743,7 +743,7 @@
     "score": ""
    },
    {
-    "p1": "Ratajski/Long",
+    "p1": "Krzysztof Ratajski",
     "p2": "Christian Perez",
     "score": ""
    }
@@ -776,7 +776,7 @@
     "score": ""
    },
    {
-    "p1": "Noppert/Hall",
+    "p1": "Danny Noppert",
     "p2": "Justin Hood",
     "score": ""
    },
@@ -858,7 +858,7 @@
    },
    {
     "p1": "Woodhouse/Robb",
-    "p2": "Veenstra/Leung",
+    "p2": "Man Lok Leung",
     "score": ""
    }
   ]
@@ -896,7 +896,7 @@
    },
    {
     "p1": "Damon Heta",
-    "p2": "Chisnall/Ashton",
+    "p2": "Dave Chisnall",
     "score": ""
    }
   ]

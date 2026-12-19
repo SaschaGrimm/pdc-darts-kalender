@@ -583,22 +583,22 @@
   ],
   "note": "Spielplan laut PDC, Stand 11.12.2026.",
   "status": "geplant",
-  "details": "",
+  "details": "Ergebnis Woodhouse – Robb folgt.",
   "matches": [
    {
     "p1": "Mike De Decker",
     "p2": "Nitin Kumar",
-    "score": ""
+    "score": "2:3"
    },
    {
     "p1": "Ricardo Pietreczko",
     "p2": "Daniel Klose",
-    "score": ""
+    "score": "3:0"
    },
    {
     "p1": "Nathan Aspinall",
     "p2": "Jimmy van Schie",
-    "score": ""
+    "score": "3:1"
    },
    {
     "p1": "Luke Woodhouse",
@@ -695,23 +695,28 @@
    "Pluto TV (DAZN-Darts-Kanal, gratis)",
    "Joyn (Stream)"
   ],
-  "note": "Spielplan laut PDC, Stand 11.12.2026.",
+  "note": "Spielplan laut PDC, Stand 19.12.2026.",
   "status": "geplant",
-  "details": "Paarungen vorläufig – offizieller Spielplan für 21.–23.12. folgt.",
+  "details": "",
   "matches": [
-   {
-    "p1": "Luke Humphries",
-    "p2": "Bradley Brooks",
-    "score": ""
-   },
    {
     "p1": "William O'Connor",
     "p2": "Ritchie Edhouse",
     "score": ""
    },
    {
+    "p1": "Krzysztof Ratajski",
+    "p2": "Christian Perez",
+    "score": ""
+   },
+   {
     "p1": "Adam Gawlas",
     "p2": "Charlie Manby",
+    "score": ""
+   },
+   {
+    "p1": "Rob Cross",
+    "p2": "Ricardo Pietreczko",
     "score": ""
    }
   ]
@@ -728,23 +733,28 @@
    "Pluto TV (DAZN-Darts-Kanal, gratis)",
    "Joyn (Stream)"
   ],
-  "note": "Spielplan laut PDC, Stand 11.12.2026.",
+  "note": "Spielplan laut PDC, Stand 19.12.2026.",
   "status": "geplant",
-  "details": "Paarungen vorläufig – offizieller Spielplan für 21.–23.12. folgt.",
+  "details": "",
   "matches": [
-   {
-    "p1": "Joe Hunt",
-    "p2": "Archie Self",
-    "score": ""
-   },
    {
     "p1": "Martin Schindler",
     "p2": "Karel Sedlacek",
     "score": ""
    },
    {
-    "p1": "Krzysztof Ratajski",
-    "p2": "Christian Perez",
+    "p1": "Joe Hunt",
+    "p2": "Archie Self",
+    "score": ""
+   },
+   {
+    "p1": "Luke Humphries",
+    "p2": "Bradley Brooks",
+    "score": ""
+   },
+   {
+    "p1": "Nathan Aspinall",
+    "p2": "Callan Rydz",
     "score": ""
    }
   ]
@@ -886,7 +896,7 @@
    },
    {
     "p1": "Ryan Joyce",
-    "p2": "De Decker/Kumar",
+    "p2": "Nitin Kumar",
     "score": ""
    },
    {

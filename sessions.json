@@ -573,7 +573,7 @@
   "id": "3e5fadd48b70",
   "title": "Darts-WM · 1. Runde (Abend) · SPORT1/DAZN",
   "start": "2026-12-19T20:00",
-  "end": "2026-12-20T00:00",
+  "end": "2026-12-20T00:30",
   "location": "Alexandra Palace, London",
   "tv": [
    "SPORT1 (Free-TV, Vorberichte ca. 30 Min. vorher)",
@@ -582,8 +582,8 @@
    "Joyn (Stream)"
   ],
   "note": "Spielplan laut PDC, Stand 11.12.2026.",
-  "status": "geplant",
-  "details": "Ergebnis Woodhouse – Robb folgt.",
+  "status": "gespielt",
+  "details": "",
   "matches": [
    {
     "p1": "Mike De Decker",
@@ -603,7 +603,7 @@
    {
     "p1": "Luke Woodhouse",
     "p2": "Ben Robb",
-    "score": ""
+    "score": "3:1"
    }
   ]
  },
@@ -867,7 +867,7 @@
     "score": ""
    },
    {
-    "p1": "Woodhouse/Robb",
+    "p1": "Luke Woodhouse",
     "p2": "Man Lok Leung",
     "score": ""
    }

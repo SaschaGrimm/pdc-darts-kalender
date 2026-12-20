@@ -620,28 +620,28 @@
    "Joyn (Stream)"
   ],
   "note": "Spielplan laut PDC, Stand 18.12.2026.",
-  "status": "geplant",
+  "status": "gespielt",
   "details": "",
   "matches": [
    {
     "p1": "Cor Dekker",
     "p2": "Ian White",
-    "score": ""
+    "score": "3:1"
    },
    {
     "p1": "Andrew Gilding",
     "p2": "Haruki Muramatsu",
-    "score": ""
+    "score": "3:1"
    },
    {
     "p1": "Jack Drayton",
     "p2": "Jeffrey de Graaf",
-    "score": ""
+    "score": "3:2"
    },
    {
     "p1": "Joe Cullen",
     "p2": "Scott Williams",
-    "score": ""
+    "score": "0:3"
    }
   ]
  },
@@ -658,28 +658,28 @@
    "Joyn (Stream)"
   ],
   "note": "Spielplan laut PDC, Stand 18.12.2026.",
-  "status": "geplant",
+  "status": "gespielt",
   "details": "",
   "matches": [
    {
     "p1": "Kevin Doets",
     "p2": "Connor Scutt",
-    "score": ""
+    "score": "3:1"
    },
    {
     "p1": "Beau Greaves",
     "p2": "Gabriel Clemens",
-    "score": ""
+    "score": "3:2"
    },
    {
     "p1": "Luke Littler",
     "p2": "Adam Sevada",
-    "score": ""
+    "score": "3:0"
    },
    {
     "p1": "Jermaine Wattimena",
     "p2": "Ricky Evans",
-    "score": ""
+    "score": "3:0"
    }
   ]
  },
@@ -771,18 +771,18 @@
    "Pluto TV (DAZN-Darts-Kanal, gratis)",
    "Joyn (Stream)"
   ],
-  "note": "Spielplan laut PDC, Stand 11.12.2026.",
+  "note": "Spielplan laut PDC, Stand 20.12.2026.",
   "status": "geplant",
   "details": "",
   "matches": [
    {
-    "p1": "Gian van Veen",
-    "p2": "Henry Coates",
+    "p1": "Daryl Gurney",
+    "p2": "Mensur Suljovic",
     "score": ""
    },
    {
-    "p1": "Daryl Gurney",
-    "p2": "Mensur Suljovic",
+    "p1": "Niels Zonneveld",
+    "p2": "Paolo Nebrida",
     "score": ""
    },
    {
@@ -791,8 +791,8 @@
     "score": ""
    },
    {
-    "p1": "Gary Anderson",
-    "p2": "Michael Smith",
+    "p1": "Stephen Bunting",
+    "p2": "Lukas Wenig",
     "score": ""
    }
   ]
@@ -809,28 +809,28 @@
    "Pluto TV (DAZN-Darts-Kanal, gratis)",
    "Joyn (Stream)"
   ],
-  "note": "Spielplan laut PDC, Stand 11.12.2026.",
+  "note": "Spielplan laut PDC, Stand 20.12.2026.",
   "status": "geplant",
   "details": "",
   "matches": [
    {
-    "p1": "Ross Smith",
-    "p2": "Rob Owen",
-    "score": ""
-   },
-   {
-    "p1": "Niels Zonneveld",
-    "p2": "Paolo Nebrida",
-    "score": ""
-   },
-   {
-    "p1": "Stephen Bunting",
-    "p2": "Lukas Wenig",
-    "score": ""
-   },
-   {
     "p1": "Dirk van Duijvenbode",
     "p2": "Raymond van Barneveld",
+    "score": ""
+   },
+   {
+    "p1": "Gary Anderson",
+    "p2": "Michael Smith",
+    "score": ""
+   },
+   {
+    "p1": "Gian van Veen",
+    "p2": "Henry Coates",
+    "score": ""
+   },
+   {
+    "p1": "Ross Smith",
+    "p2": "Rob Owen",
     "score": ""
    }
   ]
@@ -847,23 +847,23 @@
    "Pluto TV (DAZN-Darts-Kanal, gratis)",
    "Joyn (Stream)"
   ],
-  "note": "Spielplan laut PDC, Stand 11.12.2026.",
+  "note": "Spielplan laut PDC, Stand 20.12.2026.",
   "status": "geplant",
   "details": "",
   "matches": [
-   {
-    "p1": "Raymond Smith",
-    "p2": "Alan Soutar",
-    "score": ""
-   },
    {
     "p1": "Niko Springer",
     "p2": "Ryuta Arihara",
     "score": ""
    },
    {
-    "p1": "Ryan Searle",
-    "p2": "Cam Crabtree",
+    "p1": "Ryan Joyce",
+    "p2": "Nitin Kumar",
+    "score": ""
+   },
+   {
+    "p1": "Raymond Smith",
+    "p2": "Alan Soutar",
     "score": ""
    },
    {
@@ -885,23 +885,23 @@
    "Pluto TV (DAZN-Darts-Kanal, gratis)",
    "Joyn (Stream)"
   ],
-  "note": "Spielplan laut PDC, Stand 11.12.2026.",
+  "note": "Spielplan laut PDC, Stand 20.12.2026.",
   "status": "geplant",
   "details": "",
   "matches": [
    {
-    "p1": "Michael van Gerwen",
-    "p2": "Keane Barry",
-    "score": ""
-   },
-   {
-    "p1": "Ryan Joyce",
-    "p2": "Nitin Kumar",
-    "score": ""
-   },
-   {
     "p1": "Wessel Nijman",
     "p2": "Max Hopp",
+    "score": ""
+   },
+   {
+    "p1": "Ryan Searle",
+    "p2": "Cam Crabtree",
+    "score": ""
+   },
+   {
+    "p1": "Michael van Gerwen",
+    "p2": "Keane Barry",
     "score": ""
    },
    {

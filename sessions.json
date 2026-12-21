@@ -734,28 +734,28 @@
    "Joyn (Stream)"
   ],
   "note": "Spielplan laut PDC, Stand 19.12.2026.",
-  "status": "geplant",
+  "status": "gespielt",
   "details": "",
   "matches": [
    {
     "p1": "Martin Schindler",
     "p2": "Karel Sedlacek",
-    "score": ""
+    "score": "3:0"
    },
    {
     "p1": "Joe Hunt",
     "p2": "Archie Self",
-    "score": ""
+    "score": "2:3"
    },
    {
     "p1": "Luke Humphries",
     "p2": "Bradley Brooks",
-    "score": ""
+    "score": "3:0"
    },
    {
     "p1": "Nathan Aspinall",
     "p2": "Callan Rydz",
-    "score": ""
+    "score": "1:3"
    }
   ]
  },

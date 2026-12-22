@@ -772,28 +772,28 @@
    "Joyn (Stream)"
   ],
   "note": "Spielplan laut PDC, Stand 20.12.2026.",
-  "status": "geplant",
+  "status": "gespielt",
   "details": "",
   "matches": [
    {
     "p1": "Daryl Gurney",
     "p2": "Mensur Suljovic",
-    "score": ""
+    "score": "3:2"
    },
    {
     "p1": "Niels Zonneveld",
     "p2": "Paolo Nebrida",
-    "score": ""
+    "score": "3:2"
    },
    {
     "p1": "Danny Noppert",
     "p2": "Justin Hood",
-    "score": ""
+    "score": "1:3"
    },
    {
     "p1": "Stephen Bunting",
     "p2": "Lukas Wenig",
-    "score": ""
+    "score": "3:0"
    }
   ]
  },

@@ -839,7 +839,7 @@
   "id": "b460727703dc",
   "title": "Darts-WM · 2. Runde (Nachmittag) · SPORT1/DAZN",
   "start": "2026-12-23T13:30",
-  "end": "2026-12-23T17:30",
+  "end": "2026-12-23T17:45",
   "location": "Alexandra Palace, London",
   "tv": [
    "SPORT1 (Free-TV, Vorberichte ca. 30 Min. vorher)",
@@ -848,28 +848,28 @@
    "Joyn (Stream)"
   ],
   "note": "Spielplan laut PDC, Stand 20.12.2026.",
-  "status": "geplant",
+  "status": "gespielt",
   "details": "",
   "matches": [
    {
     "p1": "Niko Springer",
     "p2": "Ryuta Arihara",
-    "score": ""
+    "score": "3:1"
    },
    {
     "p1": "Ryan Joyce",
     "p2": "Nitin Kumar",
-    "score": ""
+    "score": "3:0"
    },
    {
     "p1": "Raymond Smith",
     "p2": "Alan Soutar",
-    "score": ""
+    "score": "2:3"
    },
    {
     "p1": "Luke Woodhouse",
     "p2": "Man Lok Leung",
-    "score": ""
+    "score": "2:3"
    }
   ]
  },

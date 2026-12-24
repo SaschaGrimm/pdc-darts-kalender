@@ -989,10 +989,26 @@
    "Pluto TV (DAZN-Darts-Kanal, gratis)",
    "Joyn (Stream)"
   ],
-  "note": "Spielplan laut PDC, Stand 11.12.2026.",
+  "note": "Spielplan laut PDC, Stand 24.12.2026.",
   "status": "geplant",
-  "details": "Paarungen ergeben sich aus den Vorrunden und werden laufend ergänzt.",
-  "matches": []
+  "details": "",
+  "matches": [
+   {
+    "p1": "Alan Soutar",
+    "p2": "Niko Springer",
+    "score": ""
+   },
+   {
+    "p1": "Archie Self",
+    "p2": "Andrew Gilding",
+    "score": ""
+   },
+   {
+    "p1": "Justin Hood",
+    "p2": "Gary Anderson",
+    "score": ""
+   }
+  ]
  },
  {
   "id": "c106a5ec60ab",
@@ -1006,10 +1022,26 @@
    "Pluto TV (DAZN-Darts-Kanal, gratis)",
    "Joyn (Stream)"
   ],
-  "note": "Spielplan laut PDC, Stand 11.12.2026.",
+  "note": "Spielplan laut PDC, Stand 24.12.2026.",
   "status": "geplant",
-  "details": "Paarungen ergeben sich aus den Vorrunden und werden laufend ergänzt.",
-  "matches": []
+  "details": "",
+  "matches": [
+   {
+    "p1": "Ross Smith",
+    "p2": "Niels Zonneveld",
+    "score": ""
+   },
+   {
+    "p1": "Luke Humphries",
+    "p2": "Ritchie Edhouse",
+    "score": ""
+   },
+   {
+    "p1": "Gian van Veen",
+    "p2": "Daryl Gurney",
+    "score": ""
+   }
+  ]
  },
  {
   "id": "5bcc0bde868d",
@@ -1023,10 +1055,26 @@
    "Pluto TV (DAZN-Darts-Kanal, gratis)",
    "Joyn (Stream)"
   ],
-  "note": "Spielplan laut PDC, Stand 11.12.2026.",
+  "note": "Spielplan laut PDC, Stand 24.12.2026.",
   "status": "geplant",
-  "details": "Paarungen ergeben sich aus den Vorrunden und werden laufend ergänzt.",
-  "matches": []
+  "details": "",
+  "matches": [
+   {
+    "p1": "Cam Crabtree",
+    "p2": "Man Lok Leung",
+    "score": ""
+   },
+   {
+    "p1": "Max Hopp",
+    "p2": "Dave Chisnall",
+    "score": ""
+   },
+   {
+    "p1": "Stephen Bunting",
+    "p2": "Raymond van Barneveld",
+    "score": ""
+   }
+  ]
  },
  {
   "id": "42c71a996310",
@@ -1040,10 +1088,16 @@
    "Pluto TV (DAZN-Darts-Kanal, gratis)",
    "Joyn (Stream)"
   ],
-  "note": "Spielplan laut PDC, Stand 11.12.2026.",
+  "note": "Spielplan laut PDC, Stand 24.12.2026.",
   "status": "geplant",
-  "details": "Paarungen ergeben sich aus den Vorrunden und werden laufend ergänzt.",
-  "matches": []
+  "details": "Danach 2 Achtelfinal-Matches, Paarungen folgen.",
+  "matches": [
+   {
+    "p1": "Michael van Gerwen",
+    "p2": "Ryan Joyce",
+    "score": ""
+   }
+  ]
  },
  {
   "id": "3ba5d79f517f",

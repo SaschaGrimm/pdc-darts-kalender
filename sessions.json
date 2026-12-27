@@ -924,23 +924,23 @@
    "Joyn (Stream)"
   ],
   "note": "Spielplan laut PDC, Stand 24.12.2026.",
-  "status": "geplant",
+  "status": "gespielt",
   "details": "",
   "matches": [
    {
     "p1": "Adam Gawlas",
     "p2": "Jermaine Wattimena",
-    "score": ""
+    "score": "2:4"
    },
    {
     "p1": "Cor Dekker",
     "p2": "Kevin Doets",
-    "score": ""
+    "score": "4:1"
    },
    {
     "p1": "Callan Rydz",
     "p2": "Rob Cross",
-    "score": ""
+    "score": "0:4"
    }
   ]
  },

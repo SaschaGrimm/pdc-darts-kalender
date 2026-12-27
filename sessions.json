@@ -957,23 +957,23 @@
    "Joyn (Stream)"
   ],
   "note": "Spielplan laut PDC, Stand 24.12.2026.",
-  "status": "geplant",
+  "status": "gespielt",
   "details": "",
   "matches": [
    {
     "p1": "Martin Schindler",
     "p2": "Krzysztof Ratajski",
-    "score": ""
+    "score": "4:2"
    },
    {
     "p1": "Beau Greaves",
     "p2": "Jack Drayton",
-    "score": ""
+    "score": "4:2"
    },
    {
     "p1": "Luke Littler",
     "p2": "Scott Williams",
-    "score": ""
+    "score": "4:2"
    }
   ]
  },

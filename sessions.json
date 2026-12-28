@@ -990,23 +990,23 @@
    "Joyn (Stream)"
   ],
   "note": "Spielplan laut PDC, Stand 24.12.2026.",
-  "status": "geplant",
+  "status": "gespielt",
   "details": "",
   "matches": [
    {
     "p1": "Alan Soutar",
     "p2": "Niko Springer",
-    "score": ""
+    "score": "4:1"
    },
    {
     "p1": "Archie Self",
     "p2": "Andrew Gilding",
-    "score": ""
+    "score": "2:4"
    },
    {
     "p1": "Justin Hood",
     "p2": "Gary Anderson",
-    "score": ""
+    "score": "1:4"
    }
   ]
  },

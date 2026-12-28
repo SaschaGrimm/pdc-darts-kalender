@@ -1014,7 +1014,7 @@
   "id": "c106a5ec60ab",
   "title": "Darts-WM · 3. Runde (Abend) · SPORT1/DAZN",
   "start": "2026-12-28T20:00",
-  "end": "2026-12-29T00:00",
+  "end": "2026-12-28T23:15",
   "location": "Alexandra Palace, London",
   "tv": [
    "SPORT1 (Free-TV, Vorberichte ca. 30 Min. vorher)",
@@ -1023,23 +1023,23 @@
    "Joyn (Stream)"
   ],
   "note": "Spielplan laut PDC, Stand 24.12.2026.",
-  "status": "geplant",
+  "status": "gespielt",
   "details": "",
   "matches": [
    {
     "p1": "Ross Smith",
     "p2": "Niels Zonneveld",
-    "score": ""
+    "score": "4:1"
    },
    {
     "p1": "Luke Humphries",
     "p2": "Ritchie Edhouse",
-    "score": ""
+    "score": "4:0"
    },
    {
     "p1": "Gian van Veen",
     "p2": "Daryl Gurney",
-    "score": ""
+    "score": "3:4"
    }
   ]
  },
@@ -1088,13 +1088,23 @@
    "Pluto TV (DAZN-Darts-Kanal, gratis)",
    "Joyn (Stream)"
   ],
-  "note": "Spielplan laut PDC, Stand 24.12.2026.",
+  "note": "Spielplan laut PDC, Stand 29.12.2026.",
   "status": "geplant",
-  "details": "Danach 2 Achtelfinal-Matches, Paarungen folgen.",
+  "details": "",
   "matches": [
    {
     "p1": "Michael van Gerwen",
     "p2": "Ryan Joyce",
+    "score": ""
+   },
+   {
+    "p1": "Rob Cross",
+    "p2": "Beau Greaves",
+    "score": ""
+   },
+   {
+    "p1": "Luke Littler",
+    "p2": "Cor Dekker",
     "score": ""
    }
   ]

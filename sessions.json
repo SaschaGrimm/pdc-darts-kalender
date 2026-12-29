@@ -1089,23 +1089,23 @@
    "Joyn (Stream)"
   ],
   "note": "Spielplan laut PDC, Stand 29.12.2026.",
-  "status": "geplant",
+  "status": "gespielt",
   "details": "",
   "matches": [
    {
     "p1": "Michael van Gerwen",
     "p2": "Ryan Joyce",
-    "score": ""
+    "score": "2:4"
    },
    {
     "p1": "Rob Cross",
     "p2": "Beau Greaves",
-    "score": ""
+    "score": "4:2"
    },
    {
     "p1": "Luke Littler",
     "p2": "Cor Dekker",
-    "score": ""
+    "score": "4:1"
    }
   ]
  },
@@ -1154,22 +1154,22 @@
    "Pluto TV (DAZN-Darts-Kanal, gratis)",
    "Joyn (Stream)"
   ],
-  "note": "Spielplan laut PDC, Stand 29.12.2026.",
+  "note": "Spielplan laut PDC, Stand 30.12.2026.",
   "status": "geplant",
-  "details": "Reihenfolge der Matches noch offen.",
+  "details": "",
   "matches": [
-   {
-    "p1": "Luke Humphries",
-    "p2": "Jermaine Wattimena",
-    "score": ""
-   },
    {
     "p1": "Ross Smith",
     "p2": "Stephen Bunting",
     "score": ""
    },
    {
-    "p1": "van Gerwen/Joyce",
+    "p1": "Luke Humphries",
+    "p2": "Jermaine Wattimena",
+    "score": ""
+   },
+   {
+    "p1": "Ryan Joyce",
     "p2": "Dave Chisnall",
     "score": ""
    }

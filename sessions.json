@@ -1056,23 +1056,23 @@
    "Joyn (Stream)"
   ],
   "note": "Spielplan laut PDC, Stand 24.12.2026.",
-  "status": "geplant",
+  "status": "gespielt",
   "details": "",
   "matches": [
    {
     "p1": "Cam Crabtree",
     "p2": "Man Lok Leung",
-    "score": ""
+    "score": "4:2"
    },
    {
     "p1": "Max Hopp",
     "p2": "Dave Chisnall",
-    "score": ""
+    "score": "2:4"
    },
    {
     "p1": "Stephen Bunting",
     "p2": "Raymond van Barneveld",
-    "score": ""
+    "score": "4:1"
    }
   ]
  },
@@ -1121,10 +1121,26 @@
    "Pluto TV (DAZN-Darts-Kanal, gratis)",
    "Joyn (Stream)"
   ],
-  "note": "Spielplan laut PDC, Stand 11.12.2026.",
+  "note": "Spielplan laut PDC, Stand 29.12.2026.",
   "status": "geplant",
-  "details": "Paarungen ergeben sich aus den Vorrunden und werden laufend ergänzt.",
-  "matches": []
+  "details": "",
+  "matches": [
+   {
+    "p1": "Alan Soutar",
+    "p2": "Cam Crabtree",
+    "score": ""
+   },
+   {
+    "p1": "Andrew Gilding",
+    "p2": "Martin Schindler",
+    "score": ""
+   },
+   {
+    "p1": "Daryl Gurney",
+    "p2": "Gary Anderson",
+    "score": ""
+   }
+  ]
  },
  {
   "id": "2b57bb05a707",
@@ -1138,10 +1154,26 @@
    "Pluto TV (DAZN-Darts-Kanal, gratis)",
    "Joyn (Stream)"
   ],
-  "note": "Spielplan laut PDC, Stand 11.12.2026.",
+  "note": "Spielplan laut PDC, Stand 29.12.2026.",
   "status": "geplant",
-  "details": "Paarungen ergeben sich aus den Vorrunden und werden laufend ergänzt.",
-  "matches": []
+  "details": "Reihenfolge der Matches noch offen.",
+  "matches": [
+   {
+    "p1": "Luke Humphries",
+    "p2": "Jermaine Wattimena",
+    "score": ""
+   },
+   {
+    "p1": "Ross Smith",
+    "p2": "Stephen Bunting",
+    "score": ""
+   },
+   {
+    "p1": "van Gerwen/Joyce",
+    "p2": "Dave Chisnall",
+    "score": ""
+   }
+  ]
  },
  {
   "id": "b749bfe1e000",

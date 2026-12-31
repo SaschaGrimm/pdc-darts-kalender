@@ -1155,7 +1155,7 @@
    "Joyn (Stream)"
   ],
   "note": "Spielplan laut PDC, Stand 30.12.2026.",
-  "status": "geplant",
+  "status": "gespielt",
   "details": "",
   "matches": [
    {
@@ -1171,7 +1171,7 @@
    {
     "p1": "Ryan Joyce",
     "p2": "Dave Chisnall",
-    "score": ""
+    "score": "4:3"
    }
   ]
  },
@@ -1187,10 +1187,21 @@
    "Pluto TV (DAZN-Darts-Kanal, gratis)",
    "Joyn (Stream)"
   ],
-  "note": "Spielplan laut PDC, Stand 11.12.2026.",
+  "note": "Spielplan laut PDC, Stand 31.12.2026.",
   "status": "geplant",
-  "details": "Paarungen ergeben sich aus den Vorrunden und werden laufend ergänzt.",
-  "matches": []
+  "details": "",
+  "matches": [
+   {
+    "p1": "Alan Soutar",
+    "p2": "Ryan Joyce",
+    "score": ""
+   },
+   {
+    "p1": "Gary Anderson",
+    "p2": "Ross Smith",
+    "score": ""
+   }
+  ]
  },
  {
   "id": "d7b84edb26fd",
@@ -1204,10 +1215,21 @@
    "Pluto TV (DAZN-Darts-Kanal, gratis)",
    "Joyn (Stream)"
   ],
-  "note": "Spielplan laut PDC, Stand 11.12.2026.",
+  "note": "Spielplan laut PDC, Stand 31.12.2026.",
   "status": "geplant",
-  "details": "Paarungen ergeben sich aus den Vorrunden und werden laufend ergänzt.",
-  "matches": []
+  "details": "",
+  "matches": [
+   {
+    "p1": "Luke Humphries",
+    "p2": "Andrew Gilding",
+    "score": ""
+   },
+   {
+    "p1": "Luke Littler",
+    "p2": "Rob Cross",
+    "score": ""
+   }
+  ]
  },
  {
   "id": "94f37f58838b",

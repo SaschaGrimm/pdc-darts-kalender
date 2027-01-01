@@ -1207,7 +1207,7 @@
   "id": "d7b84edb26fd",
   "title": "Darts-WM · Viertelfinale (Abend) · SPORT1/DAZN",
   "start": "2027-01-01T20:00",
-  "end": "2027-01-02T00:00",
+  "end": "2027-01-01T23:25",
   "location": "Alexandra Palace, London",
   "tv": [
    "SPORT1 (Free-TV, Vorberichte ca. 30 Min. vorher)",
@@ -1216,18 +1216,18 @@
    "Joyn (Stream)"
   ],
   "note": "Spielplan laut PDC, Stand 31.12.2026.",
-  "status": "geplant",
+  "status": "gespielt",
   "details": "",
   "matches": [
    {
     "p1": "Luke Humphries",
     "p2": "Andrew Gilding",
-    "score": ""
+    "score": "5:1"
    },
    {
     "p1": "Luke Littler",
     "p2": "Rob Cross",
-    "score": ""
+    "score": "5:3"
    }
   ]
  },
@@ -1253,8 +1253,8 @@
     "score": ""
    },
    {
-    "p1": "Humphries/Gilding",
-    "p2": "Littler/Cross",
+    "p1": "Luke Humphries",
+    "p2": "Luke Littler",
     "score": ""
    }
   ]

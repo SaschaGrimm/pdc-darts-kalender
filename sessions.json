@@ -1188,18 +1188,18 @@
    "Joyn (Stream)"
   ],
   "note": "Spielplan laut PDC, Stand 31.12.2026.",
-  "status": "geplant",
+  "status": "gespielt",
   "details": "",
   "matches": [
    {
     "p1": "Alan Soutar",
     "p2": "Ryan Joyce",
-    "score": ""
+    "score": "1:5"
    },
    {
     "p1": "Gary Anderson",
     "p2": "Ross Smith",
-    "score": ""
+    "score": "2:5"
    }
   ]
  },
@@ -1245,8 +1245,19 @@
   ],
   "note": "Spielplan laut PDC, Stand 11.12.2026.",
   "status": "geplant",
-  "details": "Paarungen ergeben sich aus den Vorrunden und werden laufend ergänzt.",
-  "matches": []
+  "details": "Reihenfolge der Halbfinals noch nicht offiziell.",
+  "matches": [
+   {
+    "p1": "Ryan Joyce",
+    "p2": "Ross Smith",
+    "score": ""
+   },
+   {
+    "p1": "Humphries/Gilding",
+    "p2": "Littler/Cross",
+    "score": ""
+   }
+  ]
  },
  {
   "id": "607513aa667b",
